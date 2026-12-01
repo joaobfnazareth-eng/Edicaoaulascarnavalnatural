@@ -14,10 +14,13 @@ import numpy as np
 FPS = 30
 SR = 48000
 SPF = SR // FPS            # amostras por quadro
-ALVO = {"junta": 0.12, "lista": 0.20, "frase": 0.40}
+ALVO = {"junta": 0.10, "lista": 0.18, "frase": 0.28}
 LIMIAR_PAUSA = 1.0         # pausas até isso ficam como estão
 PRE, POS = 0.20, 0.25      # folga mínima antes/depois da fala
 XF = 0.020                 # crossfade de áudio em cada junção
+PAUSA_INTERNA_MAX = 0.45   # silêncio entre falas dentro de um trecho acima disso é comprimido
+PAUSA_INTERNA = 0.30       # ... para este valor
+ZOOM_SALTO_MIN = 0.8       # só alterna o enquadramento se o corte removeu pelo menos isso (s)
 
 TONEMAP = ("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,"
            "tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p")
@@ -47,7 +50,7 @@ def montar_trechos(cfg):
             pos = alvo * 0.55
         if pos_max is not None:
             pos = pos_max
-        pre = max(0.05, alvo - pos)
+        pre = max(0.05 if pos_max is None else 0.12, alvo - pos)
         if gap >= 0:
             pos = min(pos, gap / 2 + 0.001)
             pre = min(pre, gap / 2)
@@ -59,6 +62,40 @@ def montar_trechos(cfg):
         ka, kb = q(a), q(b)
         if kb > ka:
             out.append((ka, kb))
+    return out
+
+def comprimir(cfg, quadros, wav16):
+    """Encurta silêncios longos entre falas dentro de cada trecho mantido."""
+    w = wave.open(wav16); sr = w.getframerate()
+    a = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+    hop = int(sr * 0.01); n = len(a) // hop
+    db = 20 * np.log10(np.sqrt(np.mean(a[:n * hop].reshape(n, hop) ** 2, axis=1)) + 1e-9)
+    floor, p95 = np.percentile(db, 10), np.percentile(db, 95)
+    fala = db > floor + (p95 - floor) * 0.50
+    proteger = cfg.get("sem_comprimir", [])
+    out = []
+    for ka, kb in quadros:
+        ta, tb = ka / FPS, kb / FPS
+        ia, ib = int(ta * 100), min(int(tb * 100), n)
+        idx = np.where(fala[ia:ib])[0]
+        if len(idx) == 0:
+            out.append((ka, kb)); continue
+        primeira, ultima = ia + idx[0], ia + idx[-1]
+        cur = ka
+        i = primeira
+        while i < ultima:
+            if not fala[i]:
+                j = i
+                while j < ultima and not fala[j]: j += 1
+                s0, s1 = i / 100, j / 100
+                if s1 - s0 > PAUSA_INTERNA_MAX and not any(p[0] < s1 and p[1] > s0 for p in proteger):
+                    fim = q(s0 + PAUSA_INTERNA * 0.55); ini = q(s1 - PAUSA_INTERNA * 0.45)
+                    if fim > cur and ini > fim:
+                        out.append((cur, fim)); cur = ini
+                i = j
+            else:
+                i += 1
+        out.append((cur, kb))
     return out
 
 def edl(cfg, quadros, dur_fonte):
@@ -125,11 +162,28 @@ def audio(fonte, quadros, tmp):
     ww.writeframes(np.clip(out, -32768, 32767).astype(np.int16).tobytes()); ww.close()
     return o
 
-def video(fonte, quadros, tmp):
+def video(fonte, quadros, tmp, cfg):
     sel = "+".join(f"between(n,{a},{b-1})" for a, b in quadros)
     o = os.path.join(tmp, "video.mp4")
     vf = f"fps={FPS},select='{sel}',setpts=N/{FPS}/TB,{TONEMAP}"
-    subprocess.run(["ffmpeg", "-v", "error", "-stats", "-y", "-i", fonte, "-an", "-vf", vf,
+    z = cfg.get("zoom", 1.15)
+    if z and z > 1:
+        # alterna aberto / fechado a cada corte com salto real (disfarça jump cut)
+        zw, zh = int(1920 / z) // 2 * 2, int(1080 / z) // 2 * 2
+        cx, cy = cfg.get("zoom_centro", [0.54, 0.5])
+        x = int(min(max(cx * 1920 - zw / 2, 0), 1920 - zw)); y = int(min(max(cy * 1080 - zh / 2, 0), 1080 - zh))
+        fechado, estado, pos = [], False, 0
+        for i, (a, b) in enumerate(quadros):
+            if i > 0 and (a - quadros[i - 1][1]) / FPS >= ZOOM_SALTO_MIN:
+                estado = not estado
+            if estado:
+                fechado.append((pos, pos + (b - a) - 1))
+            pos += b - a
+        if fechado:
+            en = "+".join(f"between(n,{a},{b})" for a, b in fechado)
+            vf += (f",split[a][b];[b]crop={zw}:{zh}:{x}:{y},scale=1920:1080:flags=lanczos[z];"
+                   f"[a][z]overlay=0:0:enable='{en}',format=yuv420p")
+    subprocess.run(["ffmpeg", "-v", "error", "-stats", "-y", "-i", fonte, "-an", "-filter_complex", f"[0:v]{vf}",
                     "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-profile:v", "high",
                     "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709",
                     "-colorspace", "bt709", "-r", str(FPS), o], check=True)
@@ -143,6 +197,8 @@ def main():
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                          "-of", "csv=p=0", fonte]))
     quadros = montar_trechos(cfg)
+    wav16 = os.path.join(raiz, "audio", os.path.splitext(os.path.basename(cfg["fonte"]))[0] + ".wav")
+    quadros = comprimir(cfg, quadros, wav16)
     keep, linhas = edl(cfg, quadros, dur)
     nome = os.path.splitext(cfg["saida"])[0]
     json.dump({"fonte": cfg["fonte"], "duracao_fonte": round(dur, 3),
@@ -158,7 +214,7 @@ def main():
         return
     tmp = os.path.join(raiz, "tmp", nome); os.makedirs(tmp, exist_ok=True)
     a = audio(fonte, quadros, tmp)
-    v = video(fonte, quadros, tmp)
+    v = video(fonte, quadros, tmp, cfg)
     final = os.path.join(raiz, "finais", cfg["saida"])
     af = "loudnorm=I=-16:TP=-1.5:LRA=11" if cfg.get("normalizar", True) else "anull"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", v, "-i", a, "-map", "0:v", "-map", "1:a",

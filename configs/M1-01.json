@@ -12,7 +12,8 @@
   [
    30.44,
    34.1,
-   "frase"
+   "frase",
+   3.0
   ],
   [
    45.56,
@@ -295,5 +296,11 @@
    "justificativa": "depois de 'Vamos começar?': 'Vamos lá.' falado baixinho para si mesma e desligando a gravação (ver dúvidas)",
    "texto": "Vamos lá."
   }
+ ],
+ "sem_comprimir": [
+  [
+   34.0,
+   37.2
+  ]
  ]
 }

@@ -1,28 +1,34 @@
 inicio,fim,duracao,inicio_tc,fim_tc,tipo,justificativa,texto_removido
 0.0,26.533,26.533,00:00.000,00:26.533,espera; inicio; refeita,"antes da aula: sentando e ajustando (ruídos de manuseio) | primeira tentativa da saudação, abandonada; refeita em 26.8s | ajustando microfone/cabelo entre tentativas",Seja muito bem-vindo!
-34.333,45.367,11.033,00:34.333,00:45.367,pausa,pausa de 11.03s encurtada (sem fala),
-52.033,107.833,55.8,00:52.033,01:47.833,refeita,3 tentativas da frase dos microplásticos; mantida a 4ª (108.0s),São milhões de pequenas partículas de plástico | São milhões de pequenas partículas de plástico que acabam indo parar na natureza e demoram milhares de anos | São milhões de partículas de plástico que acabam indo parar na natureza
-116.0,120.867,4.867,01:56.000,02:00.867,pausa,pausa de 4.87s encurtada (sem fala),
-124.4,128.233,3.833,02:04.400,02:08.233,refeita,primeira versão; refeita completa em 128.4s,"Não sei se vocês já sabem, mas já foi encontrado."
-132.767,142.933,10.167,02:12.767,02:22.933,pausa,pausa de 10.17s encurtada (sem fala),
+30.067,30.3,0.233,00:30.067,00:30.300,pausa,pausa de 0.23s encurtada (sem fala),
+37.1,45.433,8.333,00:37.100,00:45.433,pausa,pausa de 8.33s encurtada (sem fala),
+51.967,107.867,55.9,00:51.967,01:47.867,refeita,3 tentativas da frase dos microplásticos; mantida a 4ª (108.0s),São milhões de pequenas partículas de plástico | São milhões de pequenas partículas de plástico que acabam indo parar na natureza e demoram milhares de anos | São milhões de partículas de plástico que acabam indo parar na natureza
+116.0,120.9,4.9,01:56.000,02:00.900,pausa,pausa de 4.90s encurtada (sem fala),
+124.4,128.3,3.9,02:04.400,02:08.300,refeita,primeira versão; refeita completa em 128.4s,"Não sei se vocês já sabem, mas já foi encontrado."
+132.667,142.967,10.3,02:12.667,02:22.967,pausa,pausa de 10.30s encurtada (sem fala),
 146.767,154.733,7.967,02:26.767,02:34.733,pausa,pausa de 7.97s encurtada (sem fala),
-159.167,192.8,33.633,02:39.167,03:12.800,refeita; ruido,versão anterior da frase; refeita em 187.9s | ruído curto na pausa | versão interrompida; refeita em 193.0s,"Nesse minicurso a gente vai aprender cosméticos para usar no carnaval, com muito brilho, muita cor. | Nesse curso a gente vai aprender cosméticos."
-202.833,210.033,7.2,03:22.833,03:30.033,refeita,início abandonado; refeito em 210.1s,Mas que você…
-214.0,232.967,18.967,03:34.000,03:52.967,refeita,primeira versão interrompida em 'para conseguir…'; refeita completa em 233.2s,"Você vai ver que a gente não precisa recorrer a ingredientes que fazem mal para o nosso corpo e para o planeta, para conseguir…"
-241.633,246.133,4.5,04:01.633,04:06.133,pausa,pausa de 4.50s encurtada (sem fala),
-256.533,266.3,9.767,04:16.533,04:26.300,pausa,pausa de 9.77s encurtada (sem fala),
-270.333,285.1,14.767,04:30.333,04:45.100,refeita,versão interrompida; refeita completa em 285.3s,Eu vou explicar tudo o que você precisa saber para…
-293.067,303.533,10.467,04:53.067,05:03.533,refeita; ruido,som curto na pausa (respiração/estalo) | início abandonado; refeito em 303.7s,E você vai ver que…
-306.533,331.167,24.633,05:06.533,05:31.167,refeita,'Aliás…' abandonado; refeito em 320.1s | 2 tentativas parciais; mantida a completa de 331.4s,"Aliás… | Aliás, se você gosta desse universo… | Aliás, se você gosta desse universo e tem interesse…"
-339.333,353.133,13.8,05:39.333,05:53.133,refeita,tropeço na palavra 'cosmética'; refeita em 353.3s,Nele eu ensino os conceitos básicos da comé…
-359.633,362.833,3.2,05:59.633,06:02.833,refeita,início abandonado; refeito em 362.9s,O shampoo…
-373.133,379.067,5.933,06:13.133,06:19.067,pausa,pausa de 5.93s encurtada (sem fala),
-393.633,403.233,9.6,06:33.633,06:43.233,pausa,pausa de 9.60s encurtada (sem fala),
-411.767,415.833,4.067,06:51.767,06:55.833,pausa,pausa de 4.07s encurtada (sem fala),
-421.133,425.067,3.933,07:01.133,07:05.067,pausa,pausa de 3.93s encurtada (sem fala),
+159.1,192.833,33.733,02:39.100,03:12.833,refeita; ruido,versão anterior da frase; refeita em 187.9s | ruído curto na pausa | versão interrompida; refeita em 193.0s,"Nesse minicurso a gente vai aprender cosméticos para usar no carnaval, com muito brilho, muita cor. | Nesse curso a gente vai aprender cosméticos."
+202.8,210.033,7.233,03:22.800,03:30.033,refeita,início abandonado; refeito em 210.1s,Mas que você…
+213.933,233.033,19.1,03:33.933,03:53.033,refeita,primeira versão interrompida em 'para conseguir…'; refeita completa em 233.2s,"Você vai ver que a gente não precisa recorrer a ingredientes que fazem mal para o nosso corpo e para o planeta, para conseguir…"
+241.567,246.167,4.6,04:01.567,04:06.167,pausa,pausa de 4.60s encurtada (sem fala),
+251.0,251.233,0.233,04:11.000,04:11.233,pausa,pausa de 0.23s encurtada (sem fala),
+253.833,254.067,0.233,04:13.833,04:14.067,pausa,pausa de 0.23s encurtada (sem fala),
+256.433,266.333,9.9,04:16.433,04:26.333,pausa,pausa de 9.90s encurtada (sem fala),
+270.267,285.133,14.867,04:30.267,04:45.133,refeita,versão interrompida; refeita completa em 285.3s,Eu vou explicar tudo o que você precisa saber para…
+292.967,303.567,10.6,04:52.967,05:03.567,refeita; ruido,som curto na pausa (respiração/estalo) | início abandonado; refeito em 303.7s,E você vai ver que…
+306.467,331.233,24.767,05:06.467,05:31.233,refeita,'Aliás…' abandonado; refeito em 320.1s | 2 tentativas parciais; mantida a completa de 331.4s,"Aliás… | Aliás, se você gosta desse universo… | Aliás, se você gosta desse universo e tem interesse…"
+339.267,353.167,13.9,05:39.267,05:53.167,refeita,tropeço na palavra 'cosmética'; refeita em 353.3s,Nele eu ensino os conceitos básicos da comé…
+359.6,362.867,3.267,05:59.600,06:02.867,refeita,início abandonado; refeito em 362.9s,O shampoo…
+370.333,370.633,0.3,06:10.333,06:10.633,pausa,pausa de 0.30s encurtada (sem fala),
+373.033,379.1,6.067,06:13.033,06:19.100,pausa,pausa de 6.07s encurtada (sem fala),
+393.567,403.267,9.7,06:33.567,06:43.267,pausa,pausa de 9.70s encurtada (sem fala),
+411.7,415.867,4.167,06:51.700,06:55.867,pausa,pausa de 4.17s encurtada (sem fala),
+418.667,418.967,0.3,06:58.667,06:58.967,pausa,pausa de 0.30s encurtada (sem fala),
+421.033,425.133,4.1,07:01.033,07:05.133,pausa,pausa de 4.10s encurtada (sem fala),
 431.0,435.367,4.367,07:11.000,07:15.367,refeita,primeira versão da frase; refeita em 435.5s,"e não… | copiando a… (1ª versão, interrompida)"
-438.433,453.567,15.133,07:18.433,07:33.567,pausa,pausa de 15.13s encurtada (sem fala),
-471.4,476.233,4.833,07:51.400,07:56.233,pausa,pausa de 4.83s encurtada (sem fala),
+438.333,453.6,15.267,07:18.333,07:33.600,pausa,pausa de 15.27s encurtada (sem fala),
+471.333,476.267,4.933,07:51.333,07:56.267,pausa,pausa de 4.93s encurtada (sem fala),
 483.7,486.533,2.833,08:03.700,08:06.533,pausa,pausa de 2.83s encurtada (sem fala),
 487.933,498.6,10.667,08:07.933,08:18.600,refeita,"primeira versão de 'para dar tempo…'; mantido 'Bem direto ao ponto,' + a versão de 498.7s",para dar tempo de fazer seus cosméticos daqui até o carnaval.
+502.367,502.8,0.433,08:22.367,08:22.800,pausa,pausa de 0.43s encurtada (sem fala),
 504.967,518.063,13.097,08:24.967,08:38.063,fim,depois de 'Vamos começar?': 'Vamos lá.' falado baixinho para si mesma e desligando a gravação (ver dúvidas),Vamos lá.
