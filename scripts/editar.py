@@ -14,8 +14,8 @@ import numpy as np
 FPS = 30
 SR = 48000
 SPF = SR // FPS            # amostras por quadro
-ALVO = {"junta": 0.35, "meio": 0.45, "virgula": 0.55, "frase": 0.65}
-LIMIAR_PAUSA = 1.2         # pausas até isso ficam como estão
+ALVO = {"junta": 0.12, "lista": 0.20, "frase": 0.40}
+LIMIAR_PAUSA = 1.0         # pausas até isso ficam como estão
 PRE, POS = 0.20, 0.25      # folga mínima antes/depois da fala
 XF = 0.020                 # crossfade de áudio em cada junção
 
@@ -40,11 +40,14 @@ def montar_trechos(cfg):
         contiguo = gap >= 0 and rot == "manter"
         if contiguo or (gap <= LIMIAR_PAUSA and gap >= 0 and rot != "corte"):
             continue  # mantém a pausa inteira, trecho segue
-        alvo = ALVO.get(rot, 0.45)
-        pos = max(POS, alvo * 0.55)
+        alvo = ALVO[rot]
+        if alvo < 0.3:          # mesma frase: emenda colada, folga mínima dos dois lados
+            pos = alvo / 2
+        else:
+            pos = alvo * 0.55
         if pos_max is not None:
             pos = pos_max
-        pre = max(0.15, alvo - pos)
+        pre = max(0.05, alvo - pos)
         if gap >= 0:
             pos = min(pos, gap / 2 + 0.001)
             pre = min(pre, gap / 2)

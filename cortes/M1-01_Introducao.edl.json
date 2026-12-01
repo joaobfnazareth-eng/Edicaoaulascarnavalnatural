@@ -1,162 +1,162 @@
 {
  "fonte": "brutos/0CE79673-112C-47E4-BD6D-27242E2EDFF6.MP4",
  "duracao_fonte": 518.063,
- "duracao_final": 189.567,
+ "duracao_final": 182.467,
  "trechos_mantidos": [
   {
    "inicio": 26.533,
-   "fim": 34.467,
+   "fim": 34.333,
    "inicio_tc": "00:26.533",
-   "fim_tc": "00:34.467"
+   "fim_tc": "00:34.333"
   },
   {
-   "inicio": 45.267,
-   "fim": 52.167,
-   "inicio_tc": "00:45.267",
-   "fim_tc": "00:52.167"
+   "inicio": 45.367,
+   "fim": 52.033,
+   "inicio_tc": "00:45.367",
+   "fim_tc": "00:52.033"
   },
   {
-   "inicio": 107.7,
-   "fim": 116.3,
-   "inicio_tc": "01:47.700",
-   "fim_tc": "01:56.300"
+   "inicio": 107.833,
+   "fim": 116.0,
+   "inicio_tc": "01:47.833",
+   "fim_tc": "01:56.000"
   },
   {
-   "inicio": 120.633,
+   "inicio": 120.867,
    "fim": 124.4,
-   "inicio_tc": "02:00.633",
+   "inicio_tc": "02:00.867",
    "fim_tc": "02:04.400"
   },
   {
-   "inicio": 127.967,
-   "fim": 132.9,
-   "inicio_tc": "02:07.967",
-   "fim_tc": "02:12.900"
+   "inicio": 128.233,
+   "fim": 132.767,
+   "inicio_tc": "02:08.233",
+   "fim_tc": "02:12.767"
   },
   {
-   "inicio": 142.833,
-   "fim": 146.967,
-   "inicio_tc": "02:22.833",
-   "fim_tc": "02:26.967"
+   "inicio": 142.933,
+   "fim": 146.767,
+   "inicio_tc": "02:22.933",
+   "fim_tc": "02:26.767"
   },
   {
-   "inicio": 154.6,
-   "fim": 159.333,
-   "inicio_tc": "02:34.600",
-   "fim_tc": "02:39.333"
+   "inicio": 154.733,
+   "fim": 159.167,
+   "inicio_tc": "02:34.733",
+   "fim_tc": "02:39.167"
   },
   {
-   "inicio": 192.7,
-   "fim": 203.067,
-   "inicio_tc": "03:12.700",
-   "fim_tc": "03:23.067"
+   "inicio": 192.8,
+   "fim": 202.833,
+   "inicio_tc": "03:12.800",
+   "fim_tc": "03:22.833"
   },
   {
-   "inicio": 209.867,
-   "fim": 214.133,
-   "inicio_tc": "03:29.867",
-   "fim_tc": "03:34.133"
+   "inicio": 210.033,
+   "fim": 214.0,
+   "inicio_tc": "03:30.033",
+   "fim_tc": "03:34.000"
   },
   {
-   "inicio": 232.867,
-   "fim": 241.767,
-   "inicio_tc": "03:52.867",
-   "fim_tc": "04:01.767"
+   "inicio": 232.967,
+   "fim": 241.633,
+   "inicio_tc": "03:52.967",
+   "fim_tc": "04:01.633"
   },
   {
-   "inicio": 246.033,
-   "fim": 256.667,
-   "inicio_tc": "04:06.033",
-   "fim_tc": "04:16.667"
+   "inicio": 246.133,
+   "fim": 256.533,
+   "inicio_tc": "04:06.133",
+   "fim_tc": "04:16.533"
   },
   {
-   "inicio": 266.2,
-   "fim": 270.467,
-   "inicio_tc": "04:26.200",
-   "fim_tc": "04:30.467"
+   "inicio": 266.3,
+   "fim": 270.333,
+   "inicio_tc": "04:26.300",
+   "fim_tc": "04:30.333"
   },
   {
-   "inicio": 285.0,
-   "fim": 293.2,
-   "inicio_tc": "04:45.000",
-   "fim_tc": "04:53.200"
+   "inicio": 285.1,
+   "fim": 293.067,
+   "inicio_tc": "04:45.100",
+   "fim_tc": "04:53.067"
   },
   {
-   "inicio": 303.4,
-   "fim": 306.667,
-   "inicio_tc": "05:03.400",
-   "fim_tc": "05:06.667"
+   "inicio": 303.533,
+   "fim": 306.533,
+   "inicio_tc": "05:03.533",
+   "fim_tc": "05:06.533"
   },
   {
-   "inicio": 331.067,
-   "fim": 339.467,
-   "inicio_tc": "05:31.067",
-   "fim_tc": "05:39.467"
+   "inicio": 331.167,
+   "fim": 339.333,
+   "inicio_tc": "05:31.167",
+   "fim_tc": "05:39.333"
   },
   {
-   "inicio": 353.033,
-   "fim": 359.833,
-   "inicio_tc": "05:53.033",
-   "fim_tc": "05:59.833"
+   "inicio": 353.133,
+   "fim": 359.633,
+   "inicio_tc": "05:53.133",
+   "fim_tc": "05:59.633"
   },
   {
-   "inicio": 362.7,
-   "fim": 373.267,
-   "inicio_tc": "06:02.700",
-   "fim_tc": "06:13.267"
+   "inicio": 362.833,
+   "fim": 373.133,
+   "inicio_tc": "06:02.833",
+   "fim_tc": "06:13.133"
   },
   {
-   "inicio": 378.933,
-   "fim": 393.767,
-   "inicio_tc": "06:18.933",
-   "fim_tc": "06:33.767"
+   "inicio": 379.067,
+   "fim": 393.633,
+   "inicio_tc": "06:19.067",
+   "fim_tc": "06:33.633"
   },
   {
-   "inicio": 403.133,
-   "fim": 411.933,
-   "inicio_tc": "06:43.133",
-   "fim_tc": "06:51.933"
+   "inicio": 403.233,
+   "fim": 411.767,
+   "inicio_tc": "06:43.233",
+   "fim_tc": "06:51.767"
   },
   {
-   "inicio": 415.7,
-   "fim": 421.267,
-   "inicio_tc": "06:55.700",
-   "fim_tc": "07:01.267"
+   "inicio": 415.833,
+   "fim": 421.133,
+   "inicio_tc": "06:55.833",
+   "fim_tc": "07:01.133"
   },
   {
-   "inicio": 424.967,
+   "inicio": 425.067,
    "fim": 431.0,
-   "inicio_tc": "07:04.967",
+   "inicio_tc": "07:05.067",
    "fim_tc": "07:11.000"
   },
   {
-   "inicio": 435.133,
-   "fim": 438.567,
-   "inicio_tc": "07:15.133",
-   "fim_tc": "07:18.567"
+   "inicio": 435.367,
+   "fim": 438.433,
+   "inicio_tc": "07:15.367",
+   "fim_tc": "07:18.433"
   },
   {
-   "inicio": 453.433,
-   "fim": 471.533,
-   "inicio_tc": "07:33.433",
-   "fim_tc": "07:51.533"
+   "inicio": 453.567,
+   "fim": 471.4,
+   "inicio_tc": "07:33.567",
+   "fim_tc": "07:51.400"
   },
   {
-   "inicio": 476.133,
-   "fim": 483.9,
-   "inicio_tc": "07:56.133",
-   "fim_tc": "08:03.900"
+   "inicio": 476.233,
+   "fim": 483.7,
+   "inicio_tc": "07:56.233",
+   "fim_tc": "08:03.700"
   },
   {
-   "inicio": 486.367,
+   "inicio": 486.533,
    "fim": 487.933,
-   "inicio_tc": "08:06.367",
+   "inicio_tc": "08:06.533",
    "fim_tc": "08:07.933"
   },
   {
-   "inicio": 498.167,
+   "inicio": 498.6,
    "fim": 504.967,
-   "inicio_tc": "08:18.167",
+   "inicio_tc": "08:18.600",
    "fim_tc": "08:24.967"
   }
  ],
@@ -172,251 +172,251 @@
    "texto_removido": "Seja muito bem-vindo!"
   },
   {
-   "inicio": 34.467,
-   "fim": 45.267,
-   "duracao": 10.8,
-   "inicio_tc": "00:34.467",
-   "fim_tc": "00:45.267",
+   "inicio": 34.333,
+   "fim": 45.367,
+   "duracao": 11.033,
+   "inicio_tc": "00:34.333",
+   "fim_tc": "00:45.367",
    "tipo": "pausa",
-   "justificativa": "pausa de 10.80s encurtada (sem fala)",
+   "justificativa": "pausa de 11.03s encurtada (sem fala)",
    "texto_removido": ""
   },
   {
-   "inicio": 52.167,
-   "fim": 107.7,
-   "duracao": 55.533,
-   "inicio_tc": "00:52.167",
-   "fim_tc": "01:47.700",
+   "inicio": 52.033,
+   "fim": 107.833,
+   "duracao": 55.8,
+   "inicio_tc": "00:52.033",
+   "fim_tc": "01:47.833",
    "tipo": "refeita",
    "justificativa": "3 tentativas da frase dos microplásticos; mantida a 4ª (108.0s)",
    "texto_removido": "São milhões de pequenas partículas de plástico | São milhões de pequenas partículas de plástico que acabam indo parar na natureza e demoram milhares de anos | São milhões de partículas de plástico que acabam indo parar na natureza"
   },
   {
-   "inicio": 116.3,
-   "fim": 120.633,
-   "duracao": 4.333,
-   "inicio_tc": "01:56.300",
-   "fim_tc": "02:00.633",
+   "inicio": 116.0,
+   "fim": 120.867,
+   "duracao": 4.867,
+   "inicio_tc": "01:56.000",
+   "fim_tc": "02:00.867",
    "tipo": "pausa",
-   "justificativa": "pausa de 4.33s encurtada (sem fala)",
+   "justificativa": "pausa de 4.87s encurtada (sem fala)",
    "texto_removido": ""
   },
   {
    "inicio": 124.4,
-   "fim": 127.967,
-   "duracao": 3.567,
+   "fim": 128.233,
+   "duracao": 3.833,
    "inicio_tc": "02:04.400",
-   "fim_tc": "02:07.967",
+   "fim_tc": "02:08.233",
    "tipo": "refeita",
    "justificativa": "primeira versão; refeita completa em 128.4s",
    "texto_removido": "Não sei se vocês já sabem, mas já foi encontrado."
   },
   {
-   "inicio": 132.9,
-   "fim": 142.833,
-   "duracao": 9.933,
-   "inicio_tc": "02:12.900",
-   "fim_tc": "02:22.833",
+   "inicio": 132.767,
+   "fim": 142.933,
+   "duracao": 10.167,
+   "inicio_tc": "02:12.767",
+   "fim_tc": "02:22.933",
    "tipo": "pausa",
-   "justificativa": "pausa de 9.93s encurtada (sem fala)",
+   "justificativa": "pausa de 10.17s encurtada (sem fala)",
    "texto_removido": ""
   },
   {
-   "inicio": 146.967,
-   "fim": 154.6,
-   "duracao": 7.633,
-   "inicio_tc": "02:26.967",
-   "fim_tc": "02:34.600",
+   "inicio": 146.767,
+   "fim": 154.733,
+   "duracao": 7.967,
+   "inicio_tc": "02:26.767",
+   "fim_tc": "02:34.733",
    "tipo": "pausa",
-   "justificativa": "pausa de 7.63s encurtada (sem fala)",
+   "justificativa": "pausa de 7.97s encurtada (sem fala)",
    "texto_removido": ""
   },
   {
-   "inicio": 159.333,
-   "fim": 192.7,
-   "duracao": 33.367,
-   "inicio_tc": "02:39.333",
-   "fim_tc": "03:12.700",
+   "inicio": 159.167,
+   "fim": 192.8,
+   "duracao": 33.633,
+   "inicio_tc": "02:39.167",
+   "fim_tc": "03:12.800",
    "tipo": "refeita; ruido",
    "justificativa": "versão anterior da frase; refeita em 187.9s | ruído curto na pausa | versão interrompida; refeita em 193.0s",
    "texto_removido": "Nesse minicurso a gente vai aprender cosméticos para usar no carnaval, com muito brilho, muita cor. | Nesse curso a gente vai aprender cosméticos."
   },
   {
-   "inicio": 203.067,
-   "fim": 209.867,
-   "duracao": 6.8,
-   "inicio_tc": "03:23.067",
-   "fim_tc": "03:29.867",
+   "inicio": 202.833,
+   "fim": 210.033,
+   "duracao": 7.2,
+   "inicio_tc": "03:22.833",
+   "fim_tc": "03:30.033",
    "tipo": "refeita",
    "justificativa": "início abandonado; refeito em 210.1s",
    "texto_removido": "Mas que você…"
   },
   {
-   "inicio": 214.133,
-   "fim": 232.867,
-   "duracao": 18.733,
-   "inicio_tc": "03:34.133",
-   "fim_tc": "03:52.867",
+   "inicio": 214.0,
+   "fim": 232.967,
+   "duracao": 18.967,
+   "inicio_tc": "03:34.000",
+   "fim_tc": "03:52.967",
    "tipo": "refeita",
    "justificativa": "primeira versão interrompida em 'para conseguir…'; refeita completa em 233.2s",
    "texto_removido": "Você vai ver que a gente não precisa recorrer a ingredientes que fazem mal para o nosso corpo e para o planeta, para conseguir…"
   },
   {
-   "inicio": 241.767,
-   "fim": 246.033,
-   "duracao": 4.267,
-   "inicio_tc": "04:01.767",
-   "fim_tc": "04:06.033",
+   "inicio": 241.633,
+   "fim": 246.133,
+   "duracao": 4.5,
+   "inicio_tc": "04:01.633",
+   "fim_tc": "04:06.133",
    "tipo": "pausa",
-   "justificativa": "pausa de 4.27s encurtada (sem fala)",
+   "justificativa": "pausa de 4.50s encurtada (sem fala)",
    "texto_removido": ""
   },
   {
-   "inicio": 256.667,
-   "fim": 266.2,
-   "duracao": 9.533,
-   "inicio_tc": "04:16.667",
-   "fim_tc": "04:26.200",
+   "inicio": 256.533,
+   "fim": 266.3,
+   "duracao": 9.767,
+   "inicio_tc": "04:16.533",
+   "fim_tc": "04:26.300",
    "tipo": "pausa",
-   "justificativa": "pausa de 9.53s encurtada (sem fala)",
+   "justificativa": "pausa de 9.77s encurtada (sem fala)",
    "texto_removido": ""
   },
   {
-   "inicio": 270.467,
-   "fim": 285.0,
-   "duracao": 14.533,
-   "inicio_tc": "04:30.467",
-   "fim_tc": "04:45.000",
+   "inicio": 270.333,
+   "fim": 285.1,
+   "duracao": 14.767,
+   "inicio_tc": "04:30.333",
+   "fim_tc": "04:45.100",
    "tipo": "refeita",
    "justificativa": "versão interrompida; refeita completa em 285.3s",
    "texto_removido": "Eu vou explicar tudo o que você precisa saber para…"
   },
   {
-   "inicio": 293.2,
-   "fim": 303.4,
-   "duracao": 10.2,
-   "inicio_tc": "04:53.200",
-   "fim_tc": "05:03.400",
+   "inicio": 293.067,
+   "fim": 303.533,
+   "duracao": 10.467,
+   "inicio_tc": "04:53.067",
+   "fim_tc": "05:03.533",
    "tipo": "refeita; ruido",
    "justificativa": "som curto na pausa (respiração/estalo) | início abandonado; refeito em 303.7s",
    "texto_removido": "E você vai ver que…"
   },
   {
-   "inicio": 306.667,
-   "fim": 331.067,
-   "duracao": 24.4,
-   "inicio_tc": "05:06.667",
-   "fim_tc": "05:31.067",
+   "inicio": 306.533,
+   "fim": 331.167,
+   "duracao": 24.633,
+   "inicio_tc": "05:06.533",
+   "fim_tc": "05:31.167",
    "tipo": "refeita",
    "justificativa": "'Aliás…' abandonado; refeito em 320.1s | 2 tentativas parciais; mantida a completa de 331.4s",
    "texto_removido": "Aliás… | Aliás, se você gosta desse universo… | Aliás, se você gosta desse universo e tem interesse…"
   },
   {
-   "inicio": 339.467,
-   "fim": 353.033,
-   "duracao": 13.567,
-   "inicio_tc": "05:39.467",
-   "fim_tc": "05:53.033",
+   "inicio": 339.333,
+   "fim": 353.133,
+   "duracao": 13.8,
+   "inicio_tc": "05:39.333",
+   "fim_tc": "05:53.133",
    "tipo": "refeita",
    "justificativa": "tropeço na palavra 'cosmética'; refeita em 353.3s",
    "texto_removido": "Nele eu ensino os conceitos básicos da comé…"
   },
   {
-   "inicio": 359.833,
-   "fim": 362.7,
-   "duracao": 2.867,
-   "inicio_tc": "05:59.833",
-   "fim_tc": "06:02.700",
+   "inicio": 359.633,
+   "fim": 362.833,
+   "duracao": 3.2,
+   "inicio_tc": "05:59.633",
+   "fim_tc": "06:02.833",
    "tipo": "refeita",
    "justificativa": "início abandonado; refeito em 362.9s",
    "texto_removido": "O shampoo…"
   },
   {
-   "inicio": 373.267,
-   "fim": 378.933,
-   "duracao": 5.667,
-   "inicio_tc": "06:13.267",
-   "fim_tc": "06:18.933",
+   "inicio": 373.133,
+   "fim": 379.067,
+   "duracao": 5.933,
+   "inicio_tc": "06:13.133",
+   "fim_tc": "06:19.067",
    "tipo": "pausa",
-   "justificativa": "pausa de 5.67s encurtada (sem fala)",
+   "justificativa": "pausa de 5.93s encurtada (sem fala)",
    "texto_removido": ""
   },
   {
-   "inicio": 393.767,
-   "fim": 403.133,
-   "duracao": 9.367,
-   "inicio_tc": "06:33.767",
-   "fim_tc": "06:43.133",
+   "inicio": 393.633,
+   "fim": 403.233,
+   "duracao": 9.6,
+   "inicio_tc": "06:33.633",
+   "fim_tc": "06:43.233",
    "tipo": "pausa",
-   "justificativa": "pausa de 9.37s encurtada (sem fala)",
+   "justificativa": "pausa de 9.60s encurtada (sem fala)",
    "texto_removido": ""
   },
   {
-   "inicio": 411.933,
-   "fim": 415.7,
-   "duracao": 3.767,
-   "inicio_tc": "06:51.933",
-   "fim_tc": "06:55.700",
+   "inicio": 411.767,
+   "fim": 415.833,
+   "duracao": 4.067,
+   "inicio_tc": "06:51.767",
+   "fim_tc": "06:55.833",
    "tipo": "pausa",
-   "justificativa": "pausa de 3.77s encurtada (sem fala)",
+   "justificativa": "pausa de 4.07s encurtada (sem fala)",
    "texto_removido": ""
   },
   {
-   "inicio": 421.267,
-   "fim": 424.967,
-   "duracao": 3.7,
-   "inicio_tc": "07:01.267",
-   "fim_tc": "07:04.967",
+   "inicio": 421.133,
+   "fim": 425.067,
+   "duracao": 3.933,
+   "inicio_tc": "07:01.133",
+   "fim_tc": "07:05.067",
    "tipo": "pausa",
-   "justificativa": "pausa de 3.70s encurtada (sem fala)",
+   "justificativa": "pausa de 3.93s encurtada (sem fala)",
    "texto_removido": ""
   },
   {
    "inicio": 431.0,
-   "fim": 435.133,
-   "duracao": 4.133,
+   "fim": 435.367,
+   "duracao": 4.367,
    "inicio_tc": "07:11.000",
-   "fim_tc": "07:15.133",
+   "fim_tc": "07:15.367",
    "tipo": "refeita",
    "justificativa": "primeira versão da frase; refeita em 435.5s",
    "texto_removido": "e não… | copiando a… (1ª versão, interrompida)"
   },
   {
-   "inicio": 438.567,
-   "fim": 453.433,
-   "duracao": 14.867,
-   "inicio_tc": "07:18.567",
-   "fim_tc": "07:33.433",
+   "inicio": 438.433,
+   "fim": 453.567,
+   "duracao": 15.133,
+   "inicio_tc": "07:18.433",
+   "fim_tc": "07:33.567",
    "tipo": "pausa",
-   "justificativa": "pausa de 14.87s encurtada (sem fala)",
+   "justificativa": "pausa de 15.13s encurtada (sem fala)",
    "texto_removido": ""
   },
   {
-   "inicio": 471.533,
-   "fim": 476.133,
-   "duracao": 4.6,
-   "inicio_tc": "07:51.533",
-   "fim_tc": "07:56.133",
+   "inicio": 471.4,
+   "fim": 476.233,
+   "duracao": 4.833,
+   "inicio_tc": "07:51.400",
+   "fim_tc": "07:56.233",
    "tipo": "pausa",
-   "justificativa": "pausa de 4.60s encurtada (sem fala)",
+   "justificativa": "pausa de 4.83s encurtada (sem fala)",
    "texto_removido": ""
   },
   {
-   "inicio": 483.9,
-   "fim": 486.367,
-   "duracao": 2.467,
-   "inicio_tc": "08:03.900",
-   "fim_tc": "08:06.367",
+   "inicio": 483.7,
+   "fim": 486.533,
+   "duracao": 2.833,
+   "inicio_tc": "08:03.700",
+   "fim_tc": "08:06.533",
    "tipo": "pausa",
-   "justificativa": "pausa de 2.47s encurtada (sem fala)",
+   "justificativa": "pausa de 2.83s encurtada (sem fala)",
    "texto_removido": ""
   },
   {
    "inicio": 487.933,
-   "fim": 498.167,
-   "duracao": 10.233,
+   "fim": 498.6,
+   "duracao": 10.667,
    "inicio_tc": "08:07.933",
-   "fim_tc": "08:18.167",
+   "fim_tc": "08:18.600",
    "tipo": "refeita",
    "justificativa": "primeira versão de 'para dar tempo…'; mantido 'Bem direto ao ponto,' + a versão de 498.7s",
    "texto_removido": "para dar tempo de fazer seus cosméticos daqui até o carnaval."
