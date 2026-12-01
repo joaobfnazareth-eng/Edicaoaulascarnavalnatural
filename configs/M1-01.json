@@ -1,0 +1,299 @@
+{
+ "fonte": "brutos/0CE79673-112C-47E4-BD6D-27242E2EDFF6.MP4",
+ "saida": "M1-01_Introducao.mp4",
+ "cabeca": 0.3,
+ "cauda": 0.9,
+ "falas": [
+  [
+   26.82,
+   30.02,
+   "manter"
+  ],
+  [
+   30.44,
+   34.1,
+   "frase"
+  ],
+  [
+   45.56,
+   51.82,
+   "frase"
+  ],
+  [
+   108.0,
+   115.94,
+   "frase"
+  ],
+  [
+   120.94,
+   124.2,
+   "frase",
+   0.2
+  ],
+  [
+   128.42,
+   132.54,
+   "frase"
+  ],
+  [
+   143.12,
+   146.72,
+   "meio"
+  ],
+  [
+   154.8,
+   158.96,
+   "frase"
+  ],
+  [
+   192.98,
+   202.76,
+   "virgula"
+  ],
+  [
+   210.1,
+   213.78,
+   "frase"
+  ],
+  [
+   233.16,
+   241.42,
+   "frase"
+  ],
+  [
+   246.32,
+   253.86,
+   "manter"
+  ],
+  [
+   254.2,
+   256.3,
+   "frase"
+  ],
+  [
+   266.48,
+   270.12,
+   "frase"
+  ],
+  [
+   285.28,
+   292.84,
+   "frase"
+  ],
+  [
+   303.7,
+   306.32,
+   "frase"
+  ],
+  [
+   331.36,
+   339.12,
+   "frase"
+  ],
+  [
+   353.32,
+   359.52,
+   "virgula"
+  ],
+  [
+   362.94,
+   372.9,
+   "frase"
+  ],
+  [
+   379.24,
+   393.42,
+   "frase"
+  ],
+  [
+   403.42,
+   411.56,
+   "frase"
+  ],
+  [
+   416.0,
+   418.78,
+   "manter"
+  ],
+  [
+   419.1,
+   420.9,
+   "frase"
+  ],
+  [
+   425.26,
+   431.0,
+   "junta",
+   0.0
+  ],
+  [
+   435.48,
+   438.2,
+   "frase"
+  ],
+  [
+   453.74,
+   471.18,
+   "frase"
+  ],
+  [
+   476.42,
+   483.6,
+   "virgula"
+  ],
+  [
+   486.62,
+   487.95,
+   "virgula",
+   0.0
+  ],
+  [
+   498.72,
+   502.3,
+   "manter"
+  ],
+  [
+   502.92,
+   504.08,
+   "fim"
+  ]
+ ],
+ "remocoes": [
+  {
+   "inicio": 0,
+   "fim": 12.6,
+   "tipo": "inicio",
+   "justificativa": "antes da aula: sentando e ajustando (ruídos de manuseio)"
+  },
+  {
+   "inicio": 13.2,
+   "fim": 14.7,
+   "tipo": "refeita",
+   "justificativa": "primeira tentativa da saudação, abandonada; refeita em 26.8s",
+   "texto": "Seja muito bem-vindo!"
+  },
+  {
+   "inicio": 15.4,
+   "fim": 26.3,
+   "tipo": "espera",
+   "justificativa": "ajustando microfone/cabelo entre tentativas"
+  },
+  {
+   "inicio": 76.2,
+   "fim": 98.3,
+   "tipo": "refeita",
+   "justificativa": "3 tentativas da frase dos microplásticos; mantida a 4ª (108.0s)",
+   "texto": "São milhões de pequenas partículas de plástico | São milhões de pequenas partículas de plástico que acabam indo parar na natureza e demoram milhares de anos | São milhões de partículas de plástico que acabam indo parar na natureza"
+  },
+  {
+   "inicio": 124.4,
+   "fim": 126.9,
+   "tipo": "refeita",
+   "justificativa": "primeira versão; refeita completa em 128.4s",
+   "texto": "Não sei se vocês já sabem, mas já foi encontrado."
+  },
+  {
+   "inicio": 169.4,
+   "fim": 175.7,
+   "tipo": "refeita",
+   "justificativa": "versão anterior da frase; refeita em 187.9s",
+   "texto": "Nesse minicurso a gente vai aprender cosméticos para usar no carnaval, com muito brilho, muita cor."
+  },
+  {
+   "inicio": 179.4,
+   "fim": 179.8,
+   "tipo": "ruido",
+   "justificativa": "ruído curto na pausa"
+  },
+  {
+   "inicio": 187.6,
+   "fim": 190.9,
+   "tipo": "refeita",
+   "justificativa": "versão interrompida; refeita em 193.0s",
+   "texto": "Nesse curso a gente vai aprender cosméticos."
+  },
+  {
+   "inicio": 207.1,
+   "fim": 208.8,
+   "tipo": "refeita",
+   "justificativa": "início abandonado; refeito em 210.1s",
+   "texto": "Mas que você…"
+  },
+  {
+   "inicio": 219.3,
+   "fim": 230.3,
+   "tipo": "refeita",
+   "justificativa": "primeira versão interrompida em 'para conseguir…'; refeita completa em 233.2s",
+   "texto": "Você vai ver que a gente não precisa recorrer a ingredientes que fazem mal para o nosso corpo e para o planeta, para conseguir…"
+  },
+  {
+   "inicio": 280.4,
+   "fim": 283.5,
+   "tipo": "refeita",
+   "justificativa": "versão interrompida; refeita completa em 285.3s",
+   "texto": "Eu vou explicar tudo o que você precisa saber para…"
+  },
+  {
+   "inicio": 296.2,
+   "fim": 296.9,
+   "tipo": "ruido",
+   "justificativa": "som curto na pausa (respiração/estalo)"
+  },
+  {
+   "inicio": 299.2,
+   "fim": 301.5,
+   "tipo": "refeita",
+   "justificativa": "início abandonado; refeito em 303.7s",
+   "texto": "E você vai ver que…"
+  },
+  {
+   "inicio": 316.0,
+   "fim": 317.3,
+   "tipo": "refeita",
+   "justificativa": "'Aliás…' abandonado; refeito em 320.1s",
+   "texto": "Aliás…"
+  },
+  {
+   "inicio": 319.8,
+   "fim": 329.2,
+   "tipo": "refeita",
+   "justificativa": "2 tentativas parciais; mantida a completa de 331.4s",
+   "texto": "Aliás, se você gosta desse universo… | Aliás, se você gosta desse universo e tem interesse…"
+  },
+  {
+   "inicio": 348.7,
+   "fim": 351.8,
+   "tipo": "refeita",
+   "justificativa": "tropeço na palavra 'cosmética'; refeita em 353.3s",
+   "texto": "Nele eu ensino os conceitos básicos da comé…"
+  },
+  {
+   "inicio": 359.9,
+   "fim": 361.7,
+   "tipo": "refeita",
+   "justificativa": "início abandonado; refeito em 362.9s",
+   "texto": "O shampoo…"
+  },
+  {
+   "inicio": 431.0,
+   "fim": 435.4,
+   "tipo": "refeita",
+   "justificativa": "primeira versão da frase; refeita em 435.5s",
+   "texto": "e não… | copiando a… (1ª versão, interrompida)"
+  },
+  {
+   "inicio": 488.0,
+   "fim": 498.5,
+   "tipo": "refeita",
+   "justificativa": "primeira versão de 'para dar tempo…'; mantido 'Bem direto ao ponto,' + a versão de 498.7s",
+   "texto": "para dar tempo de fazer seus cosméticos daqui até o carnaval."
+  },
+  {
+   "inicio": 505.0,
+   "fim": 518.1,
+   "tipo": "fim",
+   "justificativa": "depois de 'Vamos começar?': 'Vamos lá.' falado baixinho para si mesma e desligando a gravação (ver dúvidas)",
+   "texto": "Vamos lá."
+  }
+ ]
+}

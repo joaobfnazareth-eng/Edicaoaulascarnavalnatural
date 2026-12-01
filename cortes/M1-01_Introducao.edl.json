@@ -1,0 +1,435 @@
+{
+ "fonte": "brutos/0CE79673-112C-47E4-BD6D-27242E2EDFF6.MP4",
+ "duracao_fonte": 518.063,
+ "duracao_final": 189.567,
+ "trechos_mantidos": [
+  {
+   "inicio": 26.533,
+   "fim": 34.467,
+   "inicio_tc": "00:26.533",
+   "fim_tc": "00:34.467"
+  },
+  {
+   "inicio": 45.267,
+   "fim": 52.167,
+   "inicio_tc": "00:45.267",
+   "fim_tc": "00:52.167"
+  },
+  {
+   "inicio": 107.7,
+   "fim": 116.3,
+   "inicio_tc": "01:47.700",
+   "fim_tc": "01:56.300"
+  },
+  {
+   "inicio": 120.633,
+   "fim": 124.4,
+   "inicio_tc": "02:00.633",
+   "fim_tc": "02:04.400"
+  },
+  {
+   "inicio": 127.967,
+   "fim": 132.9,
+   "inicio_tc": "02:07.967",
+   "fim_tc": "02:12.900"
+  },
+  {
+   "inicio": 142.833,
+   "fim": 146.967,
+   "inicio_tc": "02:22.833",
+   "fim_tc": "02:26.967"
+  },
+  {
+   "inicio": 154.6,
+   "fim": 159.333,
+   "inicio_tc": "02:34.600",
+   "fim_tc": "02:39.333"
+  },
+  {
+   "inicio": 192.7,
+   "fim": 203.067,
+   "inicio_tc": "03:12.700",
+   "fim_tc": "03:23.067"
+  },
+  {
+   "inicio": 209.867,
+   "fim": 214.133,
+   "inicio_tc": "03:29.867",
+   "fim_tc": "03:34.133"
+  },
+  {
+   "inicio": 232.867,
+   "fim": 241.767,
+   "inicio_tc": "03:52.867",
+   "fim_tc": "04:01.767"
+  },
+  {
+   "inicio": 246.033,
+   "fim": 256.667,
+   "inicio_tc": "04:06.033",
+   "fim_tc": "04:16.667"
+  },
+  {
+   "inicio": 266.2,
+   "fim": 270.467,
+   "inicio_tc": "04:26.200",
+   "fim_tc": "04:30.467"
+  },
+  {
+   "inicio": 285.0,
+   "fim": 293.2,
+   "inicio_tc": "04:45.000",
+   "fim_tc": "04:53.200"
+  },
+  {
+   "inicio": 303.4,
+   "fim": 306.667,
+   "inicio_tc": "05:03.400",
+   "fim_tc": "05:06.667"
+  },
+  {
+   "inicio": 331.067,
+   "fim": 339.467,
+   "inicio_tc": "05:31.067",
+   "fim_tc": "05:39.467"
+  },
+  {
+   "inicio": 353.033,
+   "fim": 359.833,
+   "inicio_tc": "05:53.033",
+   "fim_tc": "05:59.833"
+  },
+  {
+   "inicio": 362.7,
+   "fim": 373.267,
+   "inicio_tc": "06:02.700",
+   "fim_tc": "06:13.267"
+  },
+  {
+   "inicio": 378.933,
+   "fim": 393.767,
+   "inicio_tc": "06:18.933",
+   "fim_tc": "06:33.767"
+  },
+  {
+   "inicio": 403.133,
+   "fim": 411.933,
+   "inicio_tc": "06:43.133",
+   "fim_tc": "06:51.933"
+  },
+  {
+   "inicio": 415.7,
+   "fim": 421.267,
+   "inicio_tc": "06:55.700",
+   "fim_tc": "07:01.267"
+  },
+  {
+   "inicio": 424.967,
+   "fim": 431.0,
+   "inicio_tc": "07:04.967",
+   "fim_tc": "07:11.000"
+  },
+  {
+   "inicio": 435.133,
+   "fim": 438.567,
+   "inicio_tc": "07:15.133",
+   "fim_tc": "07:18.567"
+  },
+  {
+   "inicio": 453.433,
+   "fim": 471.533,
+   "inicio_tc": "07:33.433",
+   "fim_tc": "07:51.533"
+  },
+  {
+   "inicio": 476.133,
+   "fim": 483.9,
+   "inicio_tc": "07:56.133",
+   "fim_tc": "08:03.900"
+  },
+  {
+   "inicio": 486.367,
+   "fim": 487.933,
+   "inicio_tc": "08:06.367",
+   "fim_tc": "08:07.933"
+  },
+  {
+   "inicio": 498.167,
+   "fim": 504.967,
+   "inicio_tc": "08:18.167",
+   "fim_tc": "08:24.967"
+  }
+ ],
+ "remocoes": [
+  {
+   "inicio": 0.0,
+   "fim": 26.533,
+   "duracao": 26.533,
+   "inicio_tc": "00:00.000",
+   "fim_tc": "00:26.533",
+   "tipo": "espera; inicio; refeita",
+   "justificativa": "antes da aula: sentando e ajustando (ruídos de manuseio) | primeira tentativa da saudação, abandonada; refeita em 26.8s | ajustando microfone/cabelo entre tentativas",
+   "texto_removido": "Seja muito bem-vindo!"
+  },
+  {
+   "inicio": 34.467,
+   "fim": 45.267,
+   "duracao": 10.8,
+   "inicio_tc": "00:34.467",
+   "fim_tc": "00:45.267",
+   "tipo": "pausa",
+   "justificativa": "pausa de 10.80s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 52.167,
+   "fim": 107.7,
+   "duracao": 55.533,
+   "inicio_tc": "00:52.167",
+   "fim_tc": "01:47.700",
+   "tipo": "refeita",
+   "justificativa": "3 tentativas da frase dos microplásticos; mantida a 4ª (108.0s)",
+   "texto_removido": "São milhões de pequenas partículas de plástico | São milhões de pequenas partículas de plástico que acabam indo parar na natureza e demoram milhares de anos | São milhões de partículas de plástico que acabam indo parar na natureza"
+  },
+  {
+   "inicio": 116.3,
+   "fim": 120.633,
+   "duracao": 4.333,
+   "inicio_tc": "01:56.300",
+   "fim_tc": "02:00.633",
+   "tipo": "pausa",
+   "justificativa": "pausa de 4.33s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 124.4,
+   "fim": 127.967,
+   "duracao": 3.567,
+   "inicio_tc": "02:04.400",
+   "fim_tc": "02:07.967",
+   "tipo": "refeita",
+   "justificativa": "primeira versão; refeita completa em 128.4s",
+   "texto_removido": "Não sei se vocês já sabem, mas já foi encontrado."
+  },
+  {
+   "inicio": 132.9,
+   "fim": 142.833,
+   "duracao": 9.933,
+   "inicio_tc": "02:12.900",
+   "fim_tc": "02:22.833",
+   "tipo": "pausa",
+   "justificativa": "pausa de 9.93s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 146.967,
+   "fim": 154.6,
+   "duracao": 7.633,
+   "inicio_tc": "02:26.967",
+   "fim_tc": "02:34.600",
+   "tipo": "pausa",
+   "justificativa": "pausa de 7.63s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 159.333,
+   "fim": 192.7,
+   "duracao": 33.367,
+   "inicio_tc": "02:39.333",
+   "fim_tc": "03:12.700",
+   "tipo": "refeita; ruido",
+   "justificativa": "versão anterior da frase; refeita em 187.9s | ruído curto na pausa | versão interrompida; refeita em 193.0s",
+   "texto_removido": "Nesse minicurso a gente vai aprender cosméticos para usar no carnaval, com muito brilho, muita cor. | Nesse curso a gente vai aprender cosméticos."
+  },
+  {
+   "inicio": 203.067,
+   "fim": 209.867,
+   "duracao": 6.8,
+   "inicio_tc": "03:23.067",
+   "fim_tc": "03:29.867",
+   "tipo": "refeita",
+   "justificativa": "início abandonado; refeito em 210.1s",
+   "texto_removido": "Mas que você…"
+  },
+  {
+   "inicio": 214.133,
+   "fim": 232.867,
+   "duracao": 18.733,
+   "inicio_tc": "03:34.133",
+   "fim_tc": "03:52.867",
+   "tipo": "refeita",
+   "justificativa": "primeira versão interrompida em 'para conseguir…'; refeita completa em 233.2s",
+   "texto_removido": "Você vai ver que a gente não precisa recorrer a ingredientes que fazem mal para o nosso corpo e para o planeta, para conseguir…"
+  },
+  {
+   "inicio": 241.767,
+   "fim": 246.033,
+   "duracao": 4.267,
+   "inicio_tc": "04:01.767",
+   "fim_tc": "04:06.033",
+   "tipo": "pausa",
+   "justificativa": "pausa de 4.27s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 256.667,
+   "fim": 266.2,
+   "duracao": 9.533,
+   "inicio_tc": "04:16.667",
+   "fim_tc": "04:26.200",
+   "tipo": "pausa",
+   "justificativa": "pausa de 9.53s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 270.467,
+   "fim": 285.0,
+   "duracao": 14.533,
+   "inicio_tc": "04:30.467",
+   "fim_tc": "04:45.000",
+   "tipo": "refeita",
+   "justificativa": "versão interrompida; refeita completa em 285.3s",
+   "texto_removido": "Eu vou explicar tudo o que você precisa saber para…"
+  },
+  {
+   "inicio": 293.2,
+   "fim": 303.4,
+   "duracao": 10.2,
+   "inicio_tc": "04:53.200",
+   "fim_tc": "05:03.400",
+   "tipo": "refeita; ruido",
+   "justificativa": "som curto na pausa (respiração/estalo) | início abandonado; refeito em 303.7s",
+   "texto_removido": "E você vai ver que…"
+  },
+  {
+   "inicio": 306.667,
+   "fim": 331.067,
+   "duracao": 24.4,
+   "inicio_tc": "05:06.667",
+   "fim_tc": "05:31.067",
+   "tipo": "refeita",
+   "justificativa": "'Aliás…' abandonado; refeito em 320.1s | 2 tentativas parciais; mantida a completa de 331.4s",
+   "texto_removido": "Aliás… | Aliás, se você gosta desse universo… | Aliás, se você gosta desse universo e tem interesse…"
+  },
+  {
+   "inicio": 339.467,
+   "fim": 353.033,
+   "duracao": 13.567,
+   "inicio_tc": "05:39.467",
+   "fim_tc": "05:53.033",
+   "tipo": "refeita",
+   "justificativa": "tropeço na palavra 'cosmética'; refeita em 353.3s",
+   "texto_removido": "Nele eu ensino os conceitos básicos da comé…"
+  },
+  {
+   "inicio": 359.833,
+   "fim": 362.7,
+   "duracao": 2.867,
+   "inicio_tc": "05:59.833",
+   "fim_tc": "06:02.700",
+   "tipo": "refeita",
+   "justificativa": "início abandonado; refeito em 362.9s",
+   "texto_removido": "O shampoo…"
+  },
+  {
+   "inicio": 373.267,
+   "fim": 378.933,
+   "duracao": 5.667,
+   "inicio_tc": "06:13.267",
+   "fim_tc": "06:18.933",
+   "tipo": "pausa",
+   "justificativa": "pausa de 5.67s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 393.767,
+   "fim": 403.133,
+   "duracao": 9.367,
+   "inicio_tc": "06:33.767",
+   "fim_tc": "06:43.133",
+   "tipo": "pausa",
+   "justificativa": "pausa de 9.37s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 411.933,
+   "fim": 415.7,
+   "duracao": 3.767,
+   "inicio_tc": "06:51.933",
+   "fim_tc": "06:55.700",
+   "tipo": "pausa",
+   "justificativa": "pausa de 3.77s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 421.267,
+   "fim": 424.967,
+   "duracao": 3.7,
+   "inicio_tc": "07:01.267",
+   "fim_tc": "07:04.967",
+   "tipo": "pausa",
+   "justificativa": "pausa de 3.70s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 431.0,
+   "fim": 435.133,
+   "duracao": 4.133,
+   "inicio_tc": "07:11.000",
+   "fim_tc": "07:15.133",
+   "tipo": "refeita",
+   "justificativa": "primeira versão da frase; refeita em 435.5s",
+   "texto_removido": "e não… | copiando a… (1ª versão, interrompida)"
+  },
+  {
+   "inicio": 438.567,
+   "fim": 453.433,
+   "duracao": 14.867,
+   "inicio_tc": "07:18.567",
+   "fim_tc": "07:33.433",
+   "tipo": "pausa",
+   "justificativa": "pausa de 14.87s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 471.533,
+   "fim": 476.133,
+   "duracao": 4.6,
+   "inicio_tc": "07:51.533",
+   "fim_tc": "07:56.133",
+   "tipo": "pausa",
+   "justificativa": "pausa de 4.60s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 483.9,
+   "fim": 486.367,
+   "duracao": 2.467,
+   "inicio_tc": "08:03.900",
+   "fim_tc": "08:06.367",
+   "tipo": "pausa",
+   "justificativa": "pausa de 2.47s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 487.933,
+   "fim": 498.167,
+   "duracao": 10.233,
+   "inicio_tc": "08:07.933",
+   "fim_tc": "08:18.167",
+   "tipo": "refeita",
+   "justificativa": "primeira versão de 'para dar tempo…'; mantido 'Bem direto ao ponto,' + a versão de 498.7s",
+   "texto_removido": "para dar tempo de fazer seus cosméticos daqui até o carnaval."
+  },
+  {
+   "inicio": 504.967,
+   "fim": 518.063,
+   "duracao": 13.097,
+   "inicio_tc": "08:24.967",
+   "fim_tc": "08:38.063",
+   "tipo": "fim",
+   "justificativa": "depois de 'Vamos começar?': 'Vamos lá.' falado baixinho para si mesma e desligando a gravação (ver dúvidas)",
+   "texto_removido": "Vamos lá."
+  }
+ ]
+}
