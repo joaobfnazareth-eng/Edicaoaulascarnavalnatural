@@ -1,0 +1,1412 @@
+{
+ "duration": 122.7933125,
+ "segments": [
+  {
+   "start": 9.940000000000001,
+   "end": 21.84,
+   "text": "E a gente tem também um grupo de Whatsapp para a gente compartilhar o que a gente está fazendo, colocar dúvidas, então é um espaço bem legal de troca entre todos os alunos do curso,",
+   "words": [
+    {
+     "start": 9.940000000000001,
+     "end": 10.5,
+     "word": " E",
+     "p": 0.771
+    },
+    {
+     "start": 10.5,
+     "end": 10.64,
+     "word": " a",
+     "p": 0.974
+    },
+    {
+     "start": 10.64,
+     "end": 10.82,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 10.82,
+     "end": 11.1,
+     "word": " tem",
+     "p": 0.999
+    },
+    {
+     "start": 11.1,
+     "end": 11.4,
+     "word": " também",
+     "p": 0.996
+    },
+    {
+     "start": 11.4,
+     "end": 11.6,
+     "word": " um",
+     "p": 0.971
+    },
+    {
+     "start": 11.6,
+     "end": 11.92,
+     "word": " grupo",
+     "p": 1.0
+    },
+    {
+     "start": 11.92,
+     "end": 12.22,
+     "word": " de",
+     "p": 0.998
+    },
+    {
+     "start": 12.22,
+     "end": 12.72,
+     "word": " Whatsapp",
+     "p": 0.502
+    },
+    {
+     "start": 12.72,
+     "end": 13.62,
+     "word": " para",
+     "p": 0.452
+    },
+    {
+     "start": 13.62,
+     "end": 13.76,
+     "word": " a",
+     "p": 0.99
+    },
+    {
+     "start": 13.76,
+     "end": 13.96,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 13.96,
+     "end": 14.82,
+     "word": " compartilhar",
+     "p": 1.0
+    },
+    {
+     "start": 14.82,
+     "end": 15.0,
+     "word": " o",
+     "p": 0.994
+    },
+    {
+     "start": 15.0,
+     "end": 15.12,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 15.12,
+     "end": 15.24,
+     "word": " a",
+     "p": 0.983
+    },
+    {
+     "start": 15.24,
+     "end": 15.3,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 15.3,
+     "end": 15.5,
+     "word": " está",
+     "p": 0.979
+    },
+    {
+     "start": 15.5,
+     "end": 15.9,
+     "word": " fazendo,",
+     "p": 1.0
+    },
+    {
+     "start": 16.18,
+     "end": 16.7,
+     "word": " colocar",
+     "p": 0.998
+    },
+    {
+     "start": 16.7,
+     "end": 17.54,
+     "word": " dúvidas,",
+     "p": 1.0
+    },
+    {
+     "start": 17.56,
+     "end": 18.0,
+     "word": " então",
+     "p": 0.994
+    },
+    {
+     "start": 18.0,
+     "end": 18.22,
+     "word": " é",
+     "p": 0.984
+    },
+    {
+     "start": 18.22,
+     "end": 18.34,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 18.34,
+     "end": 18.66,
+     "word": " espaço",
+     "p": 1.0
+    },
+    {
+     "start": 18.66,
+     "end": 19.0,
+     "word": " bem",
+     "p": 0.999
+    },
+    {
+     "start": 19.0,
+     "end": 19.28,
+     "word": " legal",
+     "p": 1.0
+    },
+    {
+     "start": 19.28,
+     "end": 19.5,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 19.5,
+     "end": 20.04,
+     "word": " troca",
+     "p": 1.0
+    },
+    {
+     "start": 20.04,
+     "end": 20.26,
+     "word": " entre",
+     "p": 0.998
+    },
+    {
+     "start": 20.26,
+     "end": 20.68,
+     "word": " todos",
+     "p": 0.998
+    },
+    {
+     "start": 20.68,
+     "end": 20.88,
+     "word": " os",
+     "p": 1.0
+    },
+    {
+     "start": 20.88,
+     "end": 21.3,
+     "word": " alunos",
+     "p": 1.0
+    },
+    {
+     "start": 21.3,
+     "end": 21.44,
+     "word": " do",
+     "p": 0.999
+    },
+    {
+     "start": 21.44,
+     "end": 21.84,
+     "word": " curso,",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 21.84,
+   "end": 25.2,
+   "text": "Eu recomendo que vocês entrem e que vocês participem",
+   "words": [
+    {
+     "start": 21.84,
+     "end": 21.92,
+     "word": " Eu",
+     "p": 0.517
+    },
+    {
+     "start": 21.92,
+     "end": 22.46,
+     "word": " recomendo",
+     "p": 0.901
+    },
+    {
+     "start": 22.46,
+     "end": 22.58,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 22.58,
+     "end": 22.84,
+     "word": " vocês",
+     "p": 0.999
+    },
+    {
+     "start": 22.84,
+     "end": 23.46,
+     "word": " entrem",
+     "p": 1.0
+    },
+    {
+     "start": 23.46,
+     "end": 23.76,
+     "word": " e",
+     "p": 0.781
+    },
+    {
+     "start": 23.76,
+     "end": 23.9,
+     "word": " que",
+     "p": 0.997
+    },
+    {
+     "start": 23.9,
+     "end": 24.22,
+     "word": " vocês",
+     "p": 0.993
+    },
+    {
+     "start": 24.22,
+     "end": 25.2,
+     "word": " participem",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 25.2,
+   "end": 30.12,
+   "text": "E sempre que possível, mandem as perguntas diretamente lá",
+   "words": [
+    {
+     "start": 25.2,
+     "end": 25.32,
+     "word": " E",
+     "p": 0.13
+    },
+    {
+     "start": 25.32,
+     "end": 25.66,
+     "word": " sempre",
+     "p": 0.99
+    },
+    {
+     "start": 25.66,
+     "end": 25.94,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 25.94,
+     "end": 26.82,
+     "word": " possível,",
+     "p": 1.0
+    },
+    {
+     "start": 26.98,
+     "end": 27.74,
+     "word": " mandem",
+     "p": 0.999
+    },
+    {
+     "start": 27.74,
+     "end": 27.86,
+     "word": " as",
+     "p": 0.999
+    },
+    {
+     "start": 27.86,
+     "end": 28.6,
+     "word": " perguntas",
+     "p": 1.0
+    },
+    {
+     "start": 28.6,
+     "end": 29.58,
+     "word": " diretamente",
+     "p": 0.995
+    },
+    {
+     "start": 29.58,
+     "end": 30.12,
+     "word": " lá",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 30.88,
+   "end": 35.04,
+   "text": "E sempre mandem as perguntas relacionadas ao curso por lá",
+   "words": [
+    {
+     "start": 30.88,
+     "end": 31.52,
+     "word": " E",
+     "p": 0.991
+    },
+    {
+     "start": 31.52,
+     "end": 31.88,
+     "word": " sempre",
+     "p": 0.999
+    },
+    {
+     "start": 31.88,
+     "end": 32.62,
+     "word": " mandem",
+     "p": 1.0
+    },
+    {
+     "start": 32.62,
+     "end": 32.72,
+     "word": " as",
+     "p": 1.0
+    },
+    {
+     "start": 32.72,
+     "end": 33.32,
+     "word": " perguntas",
+     "p": 1.0
+    },
+    {
+     "start": 33.32,
+     "end": 33.98,
+     "word": " relacionadas",
+     "p": 1.0
+    },
+    {
+     "start": 33.98,
+     "end": 34.18,
+     "word": " ao",
+     "p": 1.0
+    },
+    {
+     "start": 34.18,
+     "end": 34.56,
+     "word": " curso",
+     "p": 1.0
+    },
+    {
+     "start": 34.56,
+     "end": 34.82,
+     "word": " por",
+     "p": 0.997
+    },
+    {
+     "start": 34.82,
+     "end": 35.04,
+     "word": " lá",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 35.04,
+   "end": 37.96,
+   "text": "Pode colocar nos comentários também, não tem problema",
+   "words": [
+    {
+     "start": 35.04,
+     "end": 35.66,
+     "word": " Pode",
+     "p": 0.99
+    },
+    {
+     "start": 35.66,
+     "end": 35.98,
+     "word": " colocar",
+     "p": 1.0
+    },
+    {
+     "start": 35.98,
+     "end": 36.26,
+     "word": " nos",
+     "p": 1.0
+    },
+    {
+     "start": 36.26,
+     "end": 36.74,
+     "word": " comentários",
+     "p": 1.0
+    },
+    {
+     "start": 36.74,
+     "end": 37.26,
+     "word": " também,",
+     "p": 1.0
+    },
+    {
+     "start": 37.36,
+     "end": 37.5,
+     "word": " não",
+     "p": 1.0
+    },
+    {
+     "start": 37.5,
+     "end": 37.64,
+     "word": " tem",
+     "p": 1.0
+    },
+    {
+     "start": 37.64,
+     "end": 37.96,
+     "word": " problema",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 37.96,
+   "end": 43.98,
+   "text": "Mas o grupo de WhatsApp acaba sendo o lugar em que eu consigo responder até mais rápido",
+   "words": [
+    {
+     "start": 37.96,
+     "end": 38.78,
+     "word": " Mas",
+     "p": 0.999
+    },
+    {
+     "start": 38.78,
+     "end": 39.0,
+     "word": " o",
+     "p": 0.999
+    },
+    {
+     "start": 39.0,
+     "end": 39.24,
+     "word": " grupo",
+     "p": 1.0
+    },
+    {
+     "start": 39.24,
+     "end": 39.46,
+     "word": " de",
+     "p": 0.998
+    },
+    {
+     "start": 39.46,
+     "end": 39.76,
+     "word": " WhatsApp",
+     "p": 0.993
+    },
+    {
+     "start": 39.76,
+     "end": 40.12,
+     "word": " acaba",
+     "p": 1.0
+    },
+    {
+     "start": 40.12,
+     "end": 40.96,
+     "word": " sendo",
+     "p": 1.0
+    },
+    {
+     "start": 40.96,
+     "end": 41.14,
+     "word": " o",
+     "p": 0.999
+    },
+    {
+     "start": 41.14,
+     "end": 41.38,
+     "word": " lugar",
+     "p": 1.0
+    },
+    {
+     "start": 41.38,
+     "end": 41.6,
+     "word": " em",
+     "p": 0.992
+    },
+    {
+     "start": 41.6,
+     "end": 41.76,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 41.76,
+     "end": 42.1,
+     "word": " eu",
+     "p": 0.993
+    },
+    {
+     "start": 42.1,
+     "end": 42.44,
+     "word": " consigo",
+     "p": 1.0
+    },
+    {
+     "start": 42.44,
+     "end": 42.86,
+     "word": " responder",
+     "p": 0.999
+    },
+    {
+     "start": 42.86,
+     "end": 43.24,
+     "word": " até",
+     "p": 0.98
+    },
+    {
+     "start": 43.24,
+     "end": 43.44,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 43.44,
+     "end": 43.98,
+     "word": " rápido",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 46.82,
+   "end": 55.76,
+   "text": "Então sempre que possível eu estou lá comentando e ajudando vocês nesse grupo",
+   "words": [
+    {
+     "start": 46.82,
+     "end": 47.54,
+     "word": " Então",
+     "p": 0.595
+    },
+    {
+     "start": 47.54,
+     "end": 48.02,
+     "word": " sempre",
+     "p": 0.523
+    },
+    {
+     "start": 48.02,
+     "end": 48.3,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 48.3,
+     "end": 48.7,
+     "word": " possível",
+     "p": 0.998
+    },
+    {
+     "start": 48.7,
+     "end": 49.16,
+     "word": " eu",
+     "p": 0.805
+    },
+    {
+     "start": 49.16,
+     "end": 49.32,
+     "word": " estou",
+     "p": 0.832
+    },
+    {
+     "start": 49.32,
+     "end": 49.58,
+     "word": " lá",
+     "p": 0.994
+    },
+    {
+     "start": 49.58,
+     "end": 54.02,
+     "word": " comentando",
+     "p": 0.79
+    },
+    {
+     "start": 54.02,
+     "end": 54.24,
+     "word": " e",
+     "p": 0.988
+    },
+    {
+     "start": 54.24,
+     "end": 54.72,
+     "word": " ajudando",
+     "p": 0.999
+    },
+    {
+     "start": 54.72,
+     "end": 55.04,
+     "word": " vocês",
+     "p": 0.993
+    },
+    {
+     "start": 55.04,
+     "end": 55.42,
+     "word": " nesse",
+     "p": 0.976
+    },
+    {
+     "start": 55.42,
+     "end": 55.76,
+     "word": " grupo",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 55.76,
+   "end": 61.56,
+   "text": "E eu vou ficar muito feliz também se você puder compartilhar fotos, imagens",
+   "words": [
+    {
+     "start": 55.76,
+     "end": 56.46,
+     "word": " E",
+     "p": 0.305
+    },
+    {
+     "start": 56.46,
+     "end": 56.62,
+     "word": " eu",
+     "p": 0.993
+    },
+    {
+     "start": 56.62,
+     "end": 56.76,
+     "word": " vou",
+     "p": 0.999
+    },
+    {
+     "start": 56.76,
+     "end": 56.94,
+     "word": " ficar",
+     "p": 0.999
+    },
+    {
+     "start": 56.94,
+     "end": 57.16,
+     "word": " muito",
+     "p": 0.999
+    },
+    {
+     "start": 57.16,
+     "end": 57.5,
+     "word": " feliz",
+     "p": 1.0
+    },
+    {
+     "start": 57.5,
+     "end": 57.82,
+     "word": " também",
+     "p": 0.987
+    },
+    {
+     "start": 57.82,
+     "end": 58.14,
+     "word": " se",
+     "p": 0.923
+    },
+    {
+     "start": 58.14,
+     "end": 58.28,
+     "word": " você",
+     "p": 0.995
+    },
+    {
+     "start": 58.28,
+     "end": 58.66,
+     "word": " puder",
+     "p": 0.998
+    },
+    {
+     "start": 58.66,
+     "end": 59.76,
+     "word": " compartilhar",
+     "p": 0.994
+    },
+    {
+     "start": 59.76,
+     "end": 60.22,
+     "word": " fotos,",
+     "p": 0.996
+    },
+    {
+     "start": 60.62,
+     "end": 61.56,
+     "word": " imagens",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 61.56,
+   "end": 69.38,
+   "text": "E como está sendo esse processo para você",
+   "words": [
+    {
+     "start": 61.56,
+     "end": 62.1,
+     "word": " E",
+     "p": 0.606
+    },
+    {
+     "start": 62.1,
+     "end": 62.36,
+     "word": " como",
+     "p": 1.0
+    },
+    {
+     "start": 62.36,
+     "end": 62.54,
+     "word": " está",
+     "p": 0.973
+    },
+    {
+     "start": 62.54,
+     "end": 63.0,
+     "word": " sendo",
+     "p": 1.0
+    },
+    {
+     "start": 63.0,
+     "end": 63.84,
+     "word": " esse",
+     "p": 0.277
+    },
+    {
+     "start": 63.84,
+     "end": 68.68,
+     "word": " processo",
+     "p": 1.0
+    },
+    {
+     "start": 68.68,
+     "end": 69.04,
+     "word": " para",
+     "p": 0.963
+    },
+    {
+     "start": 69.04,
+     "end": 69.38,
+     "word": " você",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 69.38,
+   "end": 81.76,
+   "text": "É sempre importante para mim, porque a gente fica aqui nesse ambiente virtual e aí o impacto do que a gente está fazendo, do que a gente está ensinando, acaba em alguns momentos ficando meio distante.",
+   "words": [
+    {
+     "start": 69.38,
+     "end": 69.64,
+     "word": " É",
+     "p": 0.449
+    },
+    {
+     "start": 69.64,
+     "end": 70.08,
+     "word": " sempre",
+     "p": 0.998
+    },
+    {
+     "start": 70.08,
+     "end": 70.54,
+     "word": " importante",
+     "p": 0.999
+    },
+    {
+     "start": 70.54,
+     "end": 70.9,
+     "word": " para",
+     "p": 0.811
+    },
+    {
+     "start": 70.9,
+     "end": 71.14,
+     "word": " mim,",
+     "p": 1.0
+    },
+    {
+     "start": 71.18,
+     "end": 71.44,
+     "word": " porque",
+     "p": 0.998
+    },
+    {
+     "start": 71.44,
+     "end": 71.98,
+     "word": " a",
+     "p": 0.994
+    },
+    {
+     "start": 71.98,
+     "end": 72.24,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 72.24,
+     "end": 72.52,
+     "word": " fica",
+     "p": 1.0
+    },
+    {
+     "start": 72.52,
+     "end": 72.74,
+     "word": " aqui",
+     "p": 0.999
+    },
+    {
+     "start": 72.74,
+     "end": 73.02,
+     "word": " nesse",
+     "p": 0.984
+    },
+    {
+     "start": 73.02,
+     "end": 73.5,
+     "word": " ambiente",
+     "p": 1.0
+    },
+    {
+     "start": 73.5,
+     "end": 74.2,
+     "word": " virtual",
+     "p": 1.0
+    },
+    {
+     "start": 74.2,
+     "end": 74.76,
+     "word": " e",
+     "p": 0.797
+    },
+    {
+     "start": 74.76,
+     "end": 75.0,
+     "word": " aí",
+     "p": 0.88
+    },
+    {
+     "start": 75.0,
+     "end": 75.74,
+     "word": " o",
+     "p": 0.993
+    },
+    {
+     "start": 75.74,
+     "end": 76.24,
+     "word": " impacto",
+     "p": 1.0
+    },
+    {
+     "start": 76.24,
+     "end": 76.54,
+     "word": " do",
+     "p": 1.0
+    },
+    {
+     "start": 76.54,
+     "end": 76.62,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 76.62,
+     "end": 76.78,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 76.78,
+     "end": 76.88,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 76.88,
+     "end": 77.08,
+     "word": " está",
+     "p": 0.987
+    },
+    {
+     "start": 77.08,
+     "end": 77.44,
+     "word": " fazendo,",
+     "p": 1.0
+    },
+    {
+     "start": 77.64,
+     "end": 77.7,
+     "word": " do",
+     "p": 1.0
+    },
+    {
+     "start": 77.7,
+     "end": 77.78,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 77.78,
+     "end": 77.94,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 77.94,
+     "end": 78.02,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 78.02,
+     "end": 78.24,
+     "word": " está",
+     "p": 1.0
+    },
+    {
+     "start": 78.24,
+     "end": 78.78,
+     "word": " ensinando,",
+     "p": 1.0
+    },
+    {
+     "start": 78.82,
+     "end": 79.02,
+     "word": " acaba",
+     "p": 1.0
+    },
+    {
+     "start": 79.02,
+     "end": 79.7,
+     "word": " em",
+     "p": 0.632
+    },
+    {
+     "start": 79.7,
+     "end": 79.96,
+     "word": " alguns",
+     "p": 1.0
+    },
+    {
+     "start": 79.96,
+     "end": 80.36,
+     "word": " momentos",
+     "p": 1.0
+    },
+    {
+     "start": 80.36,
+     "end": 80.84,
+     "word": " ficando",
+     "p": 0.999
+    },
+    {
+     "start": 80.84,
+     "end": 81.12,
+     "word": " meio",
+     "p": 1.0
+    },
+    {
+     "start": 81.12,
+     "end": 81.76,
+     "word": " distante.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 81.96,
+   "end": 91.08,
+   "text": "Então, essa troca de ver foto, ver imagem, depoimento sobre como está sendo, é sempre importante para mim também.",
+   "words": [
+    {
+     "start": 81.96,
+     "end": 82.5,
+     "word": " Então,",
+     "p": 1.0
+    },
+    {
+     "start": 82.56,
+     "end": 82.78,
+     "word": " essa",
+     "p": 1.0
+    },
+    {
+     "start": 82.78,
+     "end": 83.32,
+     "word": " troca",
+     "p": 1.0
+    },
+    {
+     "start": 83.32,
+     "end": 83.52,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 83.52,
+     "end": 84.16,
+     "word": " ver",
+     "p": 1.0
+    },
+    {
+     "start": 84.16,
+     "end": 84.58,
+     "word": " foto,",
+     "p": 1.0
+    },
+    {
+     "start": 84.8,
+     "end": 84.92,
+     "word": " ver",
+     "p": 1.0
+    },
+    {
+     "start": 84.92,
+     "end": 85.42,
+     "word": " imagem,",
+     "p": 1.0
+    },
+    {
+     "start": 85.72,
+     "end": 86.58,
+     "word": " depoimento",
+     "p": 1.0
+    },
+    {
+     "start": 86.58,
+     "end": 87.6,
+     "word": " sobre",
+     "p": 0.953
+    },
+    {
+     "start": 87.6,
+     "end": 88.28,
+     "word": " como",
+     "p": 1.0
+    },
+    {
+     "start": 88.28,
+     "end": 88.48,
+     "word": " está",
+     "p": 0.999
+    },
+    {
+     "start": 88.48,
+     "end": 88.9,
+     "word": " sendo,",
+     "p": 1.0
+    },
+    {
+     "start": 89.16,
+     "end": 89.5,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 89.5,
+     "end": 89.74,
+     "word": " sempre",
+     "p": 1.0
+    },
+    {
+     "start": 89.74,
+     "end": 90.2,
+     "word": " importante",
+     "p": 1.0
+    },
+    {
+     "start": 90.2,
+     "end": 90.58,
+     "word": " para",
+     "p": 1.0
+    },
+    {
+     "start": 90.58,
+     "end": 90.76,
+     "word": " mim",
+     "p": 1.0
+    },
+    {
+     "start": 90.76,
+     "end": 91.08,
+     "word": " também.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 91.08,
+   "end": 99.36,
+   "text": "E também se tiver qualquer feedback negativo ou de coisas que você acha que poderiam ser melhores,",
+   "words": [
+    {
+     "start": 91.08,
+     "end": 91.72,
+     "word": " E",
+     "p": 0.235
+    },
+    {
+     "start": 91.72,
+     "end": 92.26,
+     "word": " também",
+     "p": 0.908
+    },
+    {
+     "start": 92.26,
+     "end": 92.5,
+     "word": " se",
+     "p": 0.859
+    },
+    {
+     "start": 92.5,
+     "end": 92.78,
+     "word": " tiver",
+     "p": 0.995
+    },
+    {
+     "start": 92.78,
+     "end": 93.08,
+     "word": " qualquer",
+     "p": 0.996
+    },
+    {
+     "start": 93.08,
+     "end": 93.64,
+     "word": " feedback",
+     "p": 0.994
+    },
+    {
+     "start": 93.64,
+     "end": 95.54,
+     "word": " negativo",
+     "p": 0.977
+    },
+    {
+     "start": 95.54,
+     "end": 95.88,
+     "word": " ou",
+     "p": 0.842
+    },
+    {
+     "start": 95.88,
+     "end": 96.04,
+     "word": " de",
+     "p": 0.985
+    },
+    {
+     "start": 96.04,
+     "end": 96.32,
+     "word": " coisas",
+     "p": 0.999
+    },
+    {
+     "start": 96.32,
+     "end": 96.7,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 96.7,
+     "end": 97.1,
+     "word": " você",
+     "p": 0.997
+    },
+    {
+     "start": 97.1,
+     "end": 97.4,
+     "word": " acha",
+     "p": 0.999
+    },
+    {
+     "start": 97.4,
+     "end": 97.64,
+     "word": " que",
+     "p": 0.998
+    },
+    {
+     "start": 97.64,
+     "end": 98.74,
+     "word": " poderiam",
+     "p": 0.998
+    },
+    {
+     "start": 98.74,
+     "end": 98.96,
+     "word": " ser",
+     "p": 1.0
+    },
+    {
+     "start": 98.96,
+     "end": 99.36,
+     "word": " melhores,",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 100.22,
+   "end": 101.68,
+   "text": "fico feliz também de receber.",
+   "words": [
+    {
+     "start": 99.95,
+     "end": 100.3,
+     "word": " fico",
+     "p": 0.99
+    },
+    {
+     "start": 100.3,
+     "end": 100.62,
+     "word": " feliz",
+     "p": 0.999
+    },
+    {
+     "start": 100.62,
+     "end": 100.98,
+     "word": " também",
+     "p": 0.996
+    },
+    {
+     "start": 100.98,
+     "end": 101.32,
+     "word": " de",
+     "p": 0.998
+    },
+    {
+     "start": 101.32,
+     "end": 101.68,
+     "word": " receber.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 101.84,
+   "end": 110.14,
+   "text": "É sempre bom e importante para poder melhorar e oferecer o melhor que eu puder para vocês.",
+   "words": [
+    {
+     "start": 101.84,
+     "end": 102.44,
+     "word": " É",
+     "p": 0.997
+    },
+    {
+     "start": 102.44,
+     "end": 102.7,
+     "word": " sempre",
+     "p": 1.0
+    },
+    {
+     "start": 102.7,
+     "end": 103.04,
+     "word": " bom",
+     "p": 0.999
+    },
+    {
+     "start": 103.04,
+     "end": 103.18,
+     "word": " e",
+     "p": 0.979
+    },
+    {
+     "start": 103.18,
+     "end": 103.6,
+     "word": " importante",
+     "p": 0.996
+    },
+    {
+     "start": 103.6,
+     "end": 104.0,
+     "word": " para",
+     "p": 0.938
+    },
+    {
+     "start": 104.0,
+     "end": 104.28,
+     "word": " poder",
+     "p": 0.995
+    },
+    {
+     "start": 104.28,
+     "end": 104.82,
+     "word": " melhorar",
+     "p": 1.0
+    },
+    {
+     "start": 104.82,
+     "end": 105.68,
+     "word": " e",
+     "p": 0.961
+    },
+    {
+     "start": 105.68,
+     "end": 106.9,
+     "word": " oferecer",
+     "p": 1.0
+    },
+    {
+     "start": 106.9,
+     "end": 107.34,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 107.34,
+     "end": 108.06,
+     "word": " melhor",
+     "p": 1.0
+    },
+    {
+     "start": 108.06,
+     "end": 109.3,
+     "word": " que",
+     "p": 0.997
+    },
+    {
+     "start": 109.3,
+     "end": 109.48,
+     "word": " eu",
+     "p": 0.994
+    },
+    {
+     "start": 109.48,
+     "end": 109.72,
+     "word": " puder",
+     "p": 1.0
+    },
+    {
+     "start": 109.72,
+     "end": 109.88,
+     "word": " para",
+     "p": 0.993
+    },
+    {
+     "start": 109.88,
+     "end": 110.14,
+     "word": " vocês.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 121.08,
+   "end": 121.8,
+   "text": "Tchau.",
+   "words": [
+    {
+     "start": 121.08,
+     "end": 121.8,
+     "word": " Tchau.",
+     "p": 0.522
+    }
+   ]
+  }
+ ]
+}

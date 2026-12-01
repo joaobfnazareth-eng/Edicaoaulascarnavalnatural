@@ -1,0 +1,3072 @@
+{
+ "duration": 312.6386875,
+ "segments": [
+  {
+   "start": 22.22,
+   "end": 29.56,
+   "text": "Para quem nunca fez cosméticos antes, essa aqui é uma parte importante,",
+   "words": [
+    {
+     "start": 22.22,
+     "end": 22.84,
+     "word": " Para",
+     "p": 0.326
+    },
+    {
+     "start": 22.84,
+     "end": 23.18,
+     "word": " quem",
+     "p": 1.0
+    },
+    {
+     "start": 23.18,
+     "end": 23.56,
+     "word": " nunca",
+     "p": 1.0
+    },
+    {
+     "start": 23.56,
+     "end": 26.92,
+     "word": " fez",
+     "p": 0.766
+    },
+    {
+     "start": 26.92,
+     "end": 27.64,
+     "word": " cosméticos",
+     "p": 0.694
+    },
+    {
+     "start": 27.64,
+     "end": 27.94,
+     "word": " antes,",
+     "p": 0.996
+    },
+    {
+     "start": 28.12,
+     "end": 28.32,
+     "word": " essa",
+     "p": 0.984
+    },
+    {
+     "start": 28.32,
+     "end": 28.5,
+     "word": " aqui",
+     "p": 0.977
+    },
+    {
+     "start": 28.5,
+     "end": 28.62,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 28.62,
+     "end": 28.74,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 28.74,
+     "end": 29.06,
+     "word": " parte",
+     "p": 0.998
+    },
+    {
+     "start": 29.06,
+     "end": 29.56,
+     "word": " importante,",
+     "p": 0.996
+    }
+   ]
+  },
+  {
+   "start": 29.56,
+   "end": 35.66,
+   "text": "talvez tenha algum estranhamento na hora de você ler as fórmulas, então vou explicar um pouquinho",
+   "words": [
+    {
+     "start": 29.56,
+     "end": 29.86,
+     "word": " talvez",
+     "p": 0.101
+    },
+    {
+     "start": 29.86,
+     "end": 30.88,
+     "word": " tenha",
+     "p": 0.92
+    },
+    {
+     "start": 30.88,
+     "end": 31.18,
+     "word": " algum",
+     "p": 0.989
+    },
+    {
+     "start": 31.18,
+     "end": 31.96,
+     "word": " estranhamento",
+     "p": 0.997
+    },
+    {
+     "start": 31.96,
+     "end": 32.52,
+     "word": " na",
+     "p": 0.99
+    },
+    {
+     "start": 32.52,
+     "end": 32.8,
+     "word": " hora",
+     "p": 1.0
+    },
+    {
+     "start": 32.8,
+     "end": 33.04,
+     "word": " de",
+     "p": 0.997
+    },
+    {
+     "start": 33.04,
+     "end": 33.28,
+     "word": " você",
+     "p": 0.985
+    },
+    {
+     "start": 33.28,
+     "end": 33.72,
+     "word": " ler",
+     "p": 0.951
+    },
+    {
+     "start": 33.72,
+     "end": 33.9,
+     "word": " as",
+     "p": 0.994
+    },
+    {
+     "start": 33.9,
+     "end": 34.46,
+     "word": " fórmulas,",
+     "p": 0.995
+    },
+    {
+     "start": 34.56,
+     "end": 34.74,
+     "word": " então",
+     "p": 0.994
+    },
+    {
+     "start": 34.74,
+     "end": 34.92,
+     "word": " vou",
+     "p": 0.734
+    },
+    {
+     "start": 34.92,
+     "end": 35.2,
+     "word": " explicar",
+     "p": 0.999
+    },
+    {
+     "start": 35.2,
+     "end": 35.38,
+     "word": " um",
+     "p": 0.998
+    },
+    {
+     "start": 35.38,
+     "end": 35.66,
+     "word": " pouquinho",
+     "p": 0.994
+    }
+   ]
+  },
+  {
+   "start": 35.66,
+   "end": 41.76,
+   "text": "de como que eu coloco elas aqui no curso, que é a forma como vocês também vão encontrar na internet",
+   "words": [
+    {
+     "start": 35.66,
+     "end": 36.32,
+     "word": " de",
+     "p": 0.983
+    },
+    {
+     "start": 36.32,
+     "end": 36.6,
+     "word": " como",
+     "p": 0.999
+    },
+    {
+     "start": 36.6,
+     "end": 36.82,
+     "word": " que",
+     "p": 0.919
+    },
+    {
+     "start": 36.82,
+     "end": 37.1,
+     "word": " eu",
+     "p": 0.999
+    },
+    {
+     "start": 37.1,
+     "end": 37.62,
+     "word": " coloco",
+     "p": 0.983
+    },
+    {
+     "start": 37.62,
+     "end": 37.74,
+     "word": " elas",
+     "p": 0.986
+    },
+    {
+     "start": 37.74,
+     "end": 37.94,
+     "word": " aqui",
+     "p": 0.995
+    },
+    {
+     "start": 37.94,
+     "end": 38.06,
+     "word": " no",
+     "p": 0.999
+    },
+    {
+     "start": 38.06,
+     "end": 38.48,
+     "word": " curso,",
+     "p": 0.999
+    },
+    {
+     "start": 38.6,
+     "end": 38.7,
+     "word": " que",
+     "p": 0.998
+    },
+    {
+     "start": 38.7,
+     "end": 38.76,
+     "word": " é",
+     "p": 0.994
+    },
+    {
+     "start": 38.76,
+     "end": 38.84,
+     "word": " a",
+     "p": 0.998
+    },
+    {
+     "start": 38.84,
+     "end": 39.16,
+     "word": " forma",
+     "p": 0.823
+    },
+    {
+     "start": 39.16,
+     "end": 39.46,
+     "word": " como",
+     "p": 0.997
+    },
+    {
+     "start": 39.46,
+     "end": 39.74,
+     "word": " vocês",
+     "p": 0.998
+    },
+    {
+     "start": 39.74,
+     "end": 39.98,
+     "word": " também",
+     "p": 0.999
+    },
+    {
+     "start": 39.98,
+     "end": 40.24,
+     "word": " vão",
+     "p": 0.999
+    },
+    {
+     "start": 40.24,
+     "end": 40.76,
+     "word": " encontrar",
+     "p": 1.0
+    },
+    {
+     "start": 40.76,
+     "end": 41.38,
+     "word": " na",
+     "p": 0.999
+    },
+    {
+     "start": 41.38,
+     "end": 41.76,
+     "word": " internet",
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "start": 41.76,
+   "end": 43.86,
+   "text": "se vocês forem pesquisar outras receitas.",
+   "words": [
+    {
+     "start": 41.76,
+     "end": 42.0,
+     "word": " se",
+     "p": 0.536
+    },
+    {
+     "start": 42.0,
+     "end": 42.16,
+     "word": " vocês",
+     "p": 0.964
+    },
+    {
+     "start": 42.16,
+     "end": 42.42,
+     "word": " forem",
+     "p": 0.999
+    },
+    {
+     "start": 42.42,
+     "end": 42.86,
+     "word": " pesquisar",
+     "p": 1.0
+    },
+    {
+     "start": 42.86,
+     "end": 43.14,
+     "word": " outras",
+     "p": 0.997
+    },
+    {
+     "start": 43.14,
+     "end": 43.86,
+     "word": " receitas.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 57.06,
+   "end": 58.54,
+   "text": "Antes da gente começar",
+   "words": [
+    {
+     "start": 57.06,
+     "end": 57.72,
+     "word": " Antes",
+     "p": 0.98
+    },
+    {
+     "start": 57.72,
+     "end": 58.04,
+     "word": " da",
+     "p": 0.829
+    },
+    {
+     "start": 58.04,
+     "end": 58.18,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 58.18,
+     "end": 58.54,
+     "word": " começar",
+     "p": 0.72
+    }
+   ]
+  },
+  {
+   "start": 58.54,
+   "end": 64.14,
+   "text": "Antes da gente entrar em cada um dos cosméticos",
+   "words": [
+    {
+     "start": 58.54,
+     "end": 59.86,
+     "word": " Antes",
+     "p": 0.025
+    },
+    {
+     "start": 59.86,
+     "end": 62.02,
+     "word": " da",
+     "p": 0.999
+    },
+    {
+     "start": 62.02,
+     "end": 62.16,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 62.16,
+     "end": 62.44,
+     "word": " entrar",
+     "p": 0.996
+    },
+    {
+     "start": 62.44,
+     "end": 62.94,
+     "word": " em",
+     "p": 0.975
+    },
+    {
+     "start": 62.94,
+     "end": 63.16,
+     "word": " cada",
+     "p": 1.0
+    },
+    {
+     "start": 63.16,
+     "end": 63.36,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 63.36,
+     "end": 63.5,
+     "word": " dos",
+     "p": 0.999
+    },
+    {
+     "start": 63.5,
+     "end": 64.14,
+     "word": " cosméticos",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 64.14,
+   "end": 67.5,
+   "text": "Quero explicar uma coisa importante para vocês sobre as fórmulas",
+   "words": [
+    {
+     "start": 64.14,
+     "end": 64.84,
+     "word": " Quero",
+     "p": 0.656
+    },
+    {
+     "start": 64.84,
+     "end": 65.18,
+     "word": " explicar",
+     "p": 1.0
+    },
+    {
+     "start": 65.18,
+     "end": 65.46,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 65.46,
+     "end": 65.66,
+     "word": " coisa",
+     "p": 1.0
+    },
+    {
+     "start": 65.66,
+     "end": 66.06,
+     "word": " importante",
+     "p": 1.0
+    },
+    {
+     "start": 66.06,
+     "end": 66.32,
+     "word": " para",
+     "p": 0.704
+    },
+    {
+     "start": 66.32,
+     "end": 66.58,
+     "word": " vocês",
+     "p": 1.0
+    },
+    {
+     "start": 66.58,
+     "end": 66.92,
+     "word": " sobre",
+     "p": 0.903
+    },
+    {
+     "start": 66.92,
+     "end": 67.06,
+     "word": " as",
+     "p": 1.0
+    },
+    {
+     "start": 67.06,
+     "end": 67.5,
+     "word": " fórmulas",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 67.5,
+   "end": 70.62,
+   "text": "Principalmente para quem nunca fez cosmético antes",
+   "words": [
+    {
+     "start": 67.5,
+     "end": 68.22,
+     "word": " Principalmente",
+     "p": 0.926
+    },
+    {
+     "start": 68.22,
+     "end": 68.38,
+     "word": " para",
+     "p": 0.999
+    },
+    {
+     "start": 68.38,
+     "end": 68.58,
+     "word": " quem",
+     "p": 1.0
+    },
+    {
+     "start": 68.58,
+     "end": 68.86,
+     "word": " nunca",
+     "p": 1.0
+    },
+    {
+     "start": 68.86,
+     "end": 69.2,
+     "word": " fez",
+     "p": 1.0
+    },
+    {
+     "start": 69.2,
+     "end": 70.16,
+     "word": " cosmético",
+     "p": 0.989
+    },
+    {
+     "start": 70.16,
+     "end": 70.62,
+     "word": " antes",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 76.58,
+   "end": 81.36,
+   "text": "Que é sobre como vocês vão encontrar e ler as fórmulas aqui do curso",
+   "words": [
+    {
+     "start": 76.58,
+     "end": 77.22,
+     "word": " Que",
+     "p": 0.437
+    },
+    {
+     "start": 77.22,
+     "end": 77.4,
+     "word": " é",
+     "p": 0.996
+    },
+    {
+     "start": 77.4,
+     "end": 77.6,
+     "word": " sobre",
+     "p": 0.999
+    },
+    {
+     "start": 77.6,
+     "end": 77.92,
+     "word": " como",
+     "p": 0.998
+    },
+    {
+     "start": 77.92,
+     "end": 78.22,
+     "word": " vocês",
+     "p": 0.997
+    },
+    {
+     "start": 78.22,
+     "end": 78.56,
+     "word": " vão",
+     "p": 0.999
+    },
+    {
+     "start": 78.56,
+     "end": 79.42,
+     "word": " encontrar",
+     "p": 0.986
+    },
+    {
+     "start": 79.42,
+     "end": 79.68,
+     "word": " e",
+     "p": 0.988
+    },
+    {
+     "start": 79.68,
+     "end": 79.9,
+     "word": " ler",
+     "p": 1.0
+    },
+    {
+     "start": 79.9,
+     "end": 80.06,
+     "word": " as",
+     "p": 0.997
+    },
+    {
+     "start": 80.06,
+     "end": 80.62,
+     "word": " fórmulas",
+     "p": 0.999
+    },
+    {
+     "start": 80.62,
+     "end": 80.86,
+     "word": " aqui",
+     "p": 0.972
+    },
+    {
+     "start": 80.86,
+     "end": 81.0,
+     "word": " do",
+     "p": 0.999
+    },
+    {
+     "start": 81.0,
+     "end": 81.36,
+     "word": " curso",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 86.16,
+   "end": 89.68,
+   "text": "E também como elas são geralmente apresentadas",
+   "words": [
+    {
+     "start": 86.16,
+     "end": 86.8,
+     "word": " E",
+     "p": 0.122
+    },
+    {
+     "start": 86.8,
+     "end": 87.44,
+     "word": " também",
+     "p": 0.999
+    },
+    {
+     "start": 87.44,
+     "end": 87.76,
+     "word": " como",
+     "p": 0.997
+    },
+    {
+     "start": 87.76,
+     "end": 88.0,
+     "word": " elas",
+     "p": 0.999
+    },
+    {
+     "start": 88.0,
+     "end": 88.26,
+     "word": " são",
+     "p": 1.0
+    },
+    {
+     "start": 88.26,
+     "end": 88.82,
+     "word": " geralmente",
+     "p": 0.996
+    },
+    {
+     "start": 88.82,
+     "end": 89.68,
+     "word": " apresentadas",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 89.68,
+   "end": 93.34,
+   "text": "Tanto aqui quanto em qualquer outro material sobre cosméticos",
+   "words": [
+    {
+     "start": 89.68,
+     "end": 90.06,
+     "word": " Tanto",
+     "p": 0.724
+    },
+    {
+     "start": 90.06,
+     "end": 90.3,
+     "word": " aqui",
+     "p": 1.0
+    },
+    {
+     "start": 90.3,
+     "end": 90.7,
+     "word": " quanto",
+     "p": 0.922
+    },
+    {
+     "start": 90.7,
+     "end": 91.36,
+     "word": " em",
+     "p": 1.0
+    },
+    {
+     "start": 91.36,
+     "end": 91.56,
+     "word": " qualquer",
+     "p": 1.0
+    },
+    {
+     "start": 91.56,
+     "end": 91.86,
+     "word": " outro",
+     "p": 0.999
+    },
+    {
+     "start": 91.86,
+     "end": 92.32,
+     "word": " material",
+     "p": 1.0
+    },
+    {
+     "start": 92.32,
+     "end": 92.66,
+     "word": " sobre",
+     "p": 0.999
+    },
+    {
+     "start": 92.66,
+     "end": 93.34,
+     "word": " cosméticos",
+     "p": 0.847
+    }
+   ]
+  },
+  {
+   "start": 96.96,
+   "end": 99.52,
+   "text": "Então vocês vão ver nas nossas fórmulas",
+   "words": [
+    {
+     "start": 96.96,
+     "end": 97.6,
+     "word": " Então",
+     "p": 0.992
+    },
+    {
+     "start": 97.6,
+     "end": 97.94,
+     "word": " vocês",
+     "p": 0.839
+    },
+    {
+     "start": 97.94,
+     "end": 98.16,
+     "word": " vão",
+     "p": 1.0
+    },
+    {
+     "start": 98.16,
+     "end": 98.42,
+     "word": " ver",
+     "p": 1.0
+    },
+    {
+     "start": 98.42,
+     "end": 98.62,
+     "word": " nas",
+     "p": 0.997
+    },
+    {
+     "start": 98.62,
+     "end": 98.9,
+     "word": " nossas",
+     "p": 1.0
+    },
+    {
+     "start": 98.9,
+     "end": 99.52,
+     "word": " fórmulas",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 99.52,
+   "end": 105.42,
+   "text": "e eu sempre coloco elas dentro da própria aula, referente àquele cosmético,",
+   "words": [
+    {
+     "start": 99.52,
+     "end": 99.84,
+     "word": " e",
+     "p": 0.374
+    },
+    {
+     "start": 99.84,
+     "end": 100.1,
+     "word": " eu",
+     "p": 0.997
+    },
+    {
+     "start": 100.1,
+     "end": 100.26,
+     "word": " sempre",
+     "p": 1.0
+    },
+    {
+     "start": 100.26,
+     "end": 100.82,
+     "word": " coloco",
+     "p": 0.992
+    },
+    {
+     "start": 100.82,
+     "end": 101.12,
+     "word": " elas",
+     "p": 0.989
+    },
+    {
+     "start": 101.12,
+     "end": 102.04,
+     "word": " dentro",
+     "p": 0.996
+    },
+    {
+     "start": 102.04,
+     "end": 102.4,
+     "word": " da",
+     "p": 1.0
+    },
+    {
+     "start": 102.4,
+     "end": 102.76,
+     "word": " própria",
+     "p": 1.0
+    },
+    {
+     "start": 102.76,
+     "end": 103.28,
+     "word": " aula,",
+     "p": 1.0
+    },
+    {
+     "start": 103.44,
+     "end": 104.44,
+     "word": " referente",
+     "p": 1.0
+    },
+    {
+     "start": 104.44,
+     "end": 104.74,
+     "word": " àquele",
+     "p": 0.998
+    },
+    {
+     "start": 104.74,
+     "end": 105.42,
+     "word": " cosmético,",
+     "p": 0.997
+    }
+   ]
+  },
+  {
+   "start": 105.44,
+   "end": 109.94,
+   "text": "mas vocês vão ver que ela está tanto em grama quanto em percentual.",
+   "words": [
+    {
+     "start": 105.44,
+     "end": 105.6,
+     "word": " mas",
+     "p": 1.0
+    },
+    {
+     "start": 105.6,
+     "end": 105.84,
+     "word": " vocês",
+     "p": 1.0
+    },
+    {
+     "start": 105.84,
+     "end": 106.0,
+     "word": " vão",
+     "p": 1.0
+    },
+    {
+     "start": 106.0,
+     "end": 106.22,
+     "word": " ver",
+     "p": 1.0
+    },
+    {
+     "start": 106.22,
+     "end": 106.52,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 106.52,
+     "end": 107.08,
+     "word": " ela",
+     "p": 0.999
+    },
+    {
+     "start": 107.08,
+     "end": 107.32,
+     "word": " está",
+     "p": 0.846
+    },
+    {
+     "start": 107.32,
+     "end": 107.64,
+     "word": " tanto",
+     "p": 0.999
+    },
+    {
+     "start": 107.64,
+     "end": 107.84,
+     "word": " em",
+     "p": 1.0
+    },
+    {
+     "start": 107.84,
+     "end": 108.36,
+     "word": " grama",
+     "p": 0.997
+    },
+    {
+     "start": 108.36,
+     "end": 109.02,
+     "word": " quanto",
+     "p": 0.97
+    },
+    {
+     "start": 109.02,
+     "end": 109.28,
+     "word": " em",
+     "p": 1.0
+    },
+    {
+     "start": 109.28,
+     "end": 109.94,
+     "word": " percentual.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 121.08,
+   "end": 125.04,
+   "text": "Então a quantidade em grama, ela mostra, né, se eu pegar isso aqui e pesar,",
+   "words": [
+    {
+     "start": 121.08,
+     "end": 121.64,
+     "word": " Então",
+     "p": 0.983
+    },
+    {
+     "start": 121.64,
+     "end": 121.84,
+     "word": " a",
+     "p": 0.54
+    },
+    {
+     "start": 121.84,
+     "end": 122.14,
+     "word": " quantidade",
+     "p": 1.0
+    },
+    {
+     "start": 122.14,
+     "end": 122.46,
+     "word": " em",
+     "p": 0.998
+    },
+    {
+     "start": 122.46,
+     "end": 122.82,
+     "word": " grama,",
+     "p": 1.0
+    },
+    {
+     "start": 122.82,
+     "end": 122.98,
+     "word": " ela",
+     "p": 0.996
+    },
+    {
+     "start": 122.98,
+     "end": 123.46,
+     "word": " mostra,",
+     "p": 1.0
+    },
+    {
+     "start": 123.56,
+     "end": 123.68,
+     "word": " né,",
+     "p": 0.684
+    },
+    {
+     "start": 123.72,
+     "end": 123.9,
+     "word": " se",
+     "p": 0.999
+    },
+    {
+     "start": 123.9,
+     "end": 123.98,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 123.98,
+     "end": 124.22,
+     "word": " pegar",
+     "p": 1.0
+    },
+    {
+     "start": 124.22,
+     "end": 124.38,
+     "word": " isso",
+     "p": 0.999
+    },
+    {
+     "start": 124.38,
+     "end": 124.62,
+     "word": " aqui",
+     "p": 1.0
+    },
+    {
+     "start": 124.62,
+     "end": 124.72,
+     "word": " e",
+     "p": 0.998
+    },
+    {
+     "start": 124.72,
+     "end": 125.04,
+     "word": " pesar,",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 125.04,
+   "end": 129.72,
+   "text": "pesar quanto exatamente eu vou colocar é naquela fórmula ali",
+   "words": [
+    {
+     "start": 125.04,
+     "end": 125.16,
+     "word": " pesar",
+     "p": 0.236
+    },
+    {
+     "start": 125.16,
+     "end": 125.56,
+     "word": " quanto",
+     "p": 0.783
+    },
+    {
+     "start": 125.56,
+     "end": 126.08,
+     "word": " exatamente",
+     "p": 0.949
+    },
+    {
+     "start": 126.08,
+     "end": 126.7,
+     "word": " eu",
+     "p": 0.982
+    },
+    {
+     "start": 126.7,
+     "end": 126.84,
+     "word": " vou",
+     "p": 0.996
+    },
+    {
+     "start": 126.84,
+     "end": 127.3,
+     "word": " colocar",
+     "p": 0.998
+    },
+    {
+     "start": 127.3,
+     "end": 128.04,
+     "word": " é",
+     "p": 0.266
+    },
+    {
+     "start": 128.04,
+     "end": 128.7,
+     "word": " naquela",
+     "p": 0.991
+    },
+    {
+     "start": 128.7,
+     "end": 129.5,
+     "word": " fórmula",
+     "p": 0.949
+    },
+    {
+     "start": 129.5,
+     "end": 129.72,
+     "word": " ali",
+     "p": 0.853
+    }
+   ]
+  },
+  {
+   "start": 129.72,
+   "end": 136.48,
+   "text": "bom então a quantidade em grama ela mostra exatamente quanto eu preciso né",
+   "words": [
+    {
+     "start": 129.72,
+     "end": 130.56,
+     "word": " bom",
+     "p": 0.467
+    },
+    {
+     "start": 130.56,
+     "end": 132.52,
+     "word": " então",
+     "p": 0.974
+    },
+    {
+     "start": 132.52,
+     "end": 132.68,
+     "word": " a",
+     "p": 0.986
+    },
+    {
+     "start": 132.68,
+     "end": 132.96,
+     "word": " quantidade",
+     "p": 0.997
+    },
+    {
+     "start": 132.96,
+     "end": 133.4,
+     "word": " em",
+     "p": 0.939
+    },
+    {
+     "start": 133.4,
+     "end": 133.72,
+     "word": " grama",
+     "p": 0.91
+    },
+    {
+     "start": 133.72,
+     "end": 133.92,
+     "word": " ela",
+     "p": 0.933
+    },
+    {
+     "start": 133.92,
+     "end": 134.3,
+     "word": " mostra",
+     "p": 0.983
+    },
+    {
+     "start": 134.3,
+     "end": 134.98,
+     "word": " exatamente",
+     "p": 0.989
+    },
+    {
+     "start": 134.98,
+     "end": 135.46,
+     "word": " quanto",
+     "p": 0.868
+    },
+    {
+     "start": 135.46,
+     "end": 135.76,
+     "word": " eu",
+     "p": 0.981
+    },
+    {
+     "start": 135.76,
+     "end": 136.12,
+     "word": " preciso",
+     "p": 0.999
+    },
+    {
+     "start": 136.12,
+     "end": 136.48,
+     "word": " né",
+     "p": 0.675
+    }
+   ]
+  },
+  {
+   "start": 137.08,
+   "end": 142.44,
+   "text": "certinho a vou pesar isso aqui vou colocar 5 gramas tá beleza e a quantidade",
+   "words": [
+    {
+     "start": 136.79,
+     "end": 137.16,
+     "word": " certinho",
+     "p": 0.978
+    },
+    {
+     "start": 137.16,
+     "end": 137.3,
+     "word": " a",
+     "p": 0.458
+    },
+    {
+     "start": 137.3,
+     "end": 137.54,
+     "word": " vou",
+     "p": 0.872
+    },
+    {
+     "start": 137.54,
+     "end": 137.94,
+     "word": " pesar",
+     "p": 0.962
+    },
+    {
+     "start": 137.94,
+     "end": 138.22,
+     "word": " isso",
+     "p": 0.755
+    },
+    {
+     "start": 138.22,
+     "end": 138.46,
+     "word": " aqui",
+     "p": 0.749
+    },
+    {
+     "start": 138.46,
+     "end": 139.04,
+     "word": " vou",
+     "p": 0.336
+    },
+    {
+     "start": 139.04,
+     "end": 139.72,
+     "word": " colocar",
+     "p": 0.982
+    },
+    {
+     "start": 139.72,
+     "end": 140.06,
+     "word": " 5",
+     "p": 0.413
+    },
+    {
+     "start": 140.06,
+     "end": 140.62,
+     "word": " gramas",
+     "p": 0.871
+    },
+    {
+     "start": 140.62,
+     "end": 141.1,
+     "word": " tá",
+     "p": 0.864
+    },
+    {
+     "start": 141.1,
+     "end": 141.46,
+     "word": " beleza",
+     "p": 0.988
+    },
+    {
+     "start": 141.46,
+     "end": 142.04,
+     "word": " e",
+     "p": 0.898
+    },
+    {
+     "start": 142.04,
+     "end": 142.14,
+     "word": " a",
+     "p": 0.915
+    },
+    {
+     "start": 142.14,
+     "end": 142.44,
+     "word": " quantidade",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 142.44,
+   "end": 146.84,
+   "text": "em percentual ela tá mostrando qual a proporção daquele ingrediente ali dentro",
+   "words": [
+    {
+     "start": 142.44,
+     "end": 142.88,
+     "word": " em",
+     "p": 0.906
+    },
+    {
+     "start": 142.88,
+     "end": 143.4,
+     "word": " percentual",
+     "p": 0.98
+    },
+    {
+     "start": 143.4,
+     "end": 143.62,
+     "word": " ela",
+     "p": 0.384
+    },
+    {
+     "start": 143.62,
+     "end": 143.7,
+     "word": " tá",
+     "p": 0.865
+    },
+    {
+     "start": 143.7,
+     "end": 144.14,
+     "word": " mostrando",
+     "p": 0.998
+    },
+    {
+     "start": 144.14,
+     "end": 144.36,
+     "word": " qual",
+     "p": 0.635
+    },
+    {
+     "start": 144.36,
+     "end": 144.52,
+     "word": " a",
+     "p": 0.702
+    },
+    {
+     "start": 144.52,
+     "end": 145.22,
+     "word": " proporção",
+     "p": 0.999
+    },
+    {
+     "start": 145.22,
+     "end": 145.54,
+     "word": " daquele",
+     "p": 0.997
+    },
+    {
+     "start": 145.54,
+     "end": 146.24,
+     "word": " ingrediente",
+     "p": 0.967
+    },
+    {
+     "start": 146.24,
+     "end": 146.5,
+     "word": " ali",
+     "p": 0.961
+    },
+    {
+     "start": 146.5,
+     "end": 146.84,
+     "word": " dentro",
+     "p": 0.994
+    }
+   ]
+  },
+  {
+   "start": 146.84,
+   "end": 158.78,
+   "text": "daquela fórmula. E por que isso é importante? Porque se você, eu tô fazendo, por exemplo, um iluminador corporal",
+   "words": [
+    {
+     "start": 146.84,
+     "end": 147.24,
+     "word": " daquela",
+     "p": 0.577
+    },
+    {
+     "start": 147.24,
+     "end": 147.8,
+     "word": " fórmula.",
+     "p": 0.822
+    },
+    {
+     "start": 150.3,
+     "end": 150.9,
+     "word": " E",
+     "p": 0.888
+    },
+    {
+     "start": 150.9,
+     "end": 151.26,
+     "word": " por",
+     "p": 0.854
+    },
+    {
+     "start": 151.26,
+     "end": 151.44,
+     "word": " que",
+     "p": 0.96
+    },
+    {
+     "start": 151.44,
+     "end": 151.62,
+     "word": " isso",
+     "p": 0.72
+    },
+    {
+     "start": 151.62,
+     "end": 151.72,
+     "word": " é",
+     "p": 0.995
+    },
+    {
+     "start": 151.72,
+     "end": 152.04,
+     "word": " importante?",
+     "p": 0.997
+    },
+    {
+     "start": 152.44,
+     "end": 153.02,
+     "word": " Porque",
+     "p": 0.85
+    },
+    {
+     "start": 153.02,
+     "end": 153.28,
+     "word": " se",
+     "p": 0.926
+    },
+    {
+     "start": 153.28,
+     "end": 153.62,
+     "word": " você,",
+     "p": 0.954
+    },
+    {
+     "start": 153.76,
+     "end": 154.02,
+     "word": " eu",
+     "p": 0.99
+    },
+    {
+     "start": 154.02,
+     "end": 154.16,
+     "word": " tô",
+     "p": 0.371
+    },
+    {
+     "start": 154.16,
+     "end": 154.94,
+     "word": " fazendo,",
+     "p": 0.997
+    },
+    {
+     "start": 155.02,
+     "end": 155.32,
+     "word": " por",
+     "p": 0.999
+    },
+    {
+     "start": 155.32,
+     "end": 155.7,
+     "word": " exemplo,",
+     "p": 0.999
+    },
+    {
+     "start": 155.84,
+     "end": 156.44,
+     "word": " um",
+     "p": 0.998
+    },
+    {
+     "start": 156.44,
+     "end": 158.1,
+     "word": " iluminador",
+     "p": 0.988
+    },
+    {
+     "start": 158.1,
+     "end": 158.78,
+     "word": " corporal",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 158.78,
+   "end": 169.54,
+   "text": "que tem 50 ml, 50 gramas, digamos assim, transformando aqui, né? 50 gramas que cabem nesse vidrinho, e aí a minha",
+   "words": [
+    {
+     "start": 158.78,
+     "end": 159.08,
+     "word": " que",
+     "p": 0.989
+    },
+    {
+     "start": 159.08,
+     "end": 159.36,
+     "word": " tem",
+     "p": 0.999
+    },
+    {
+     "start": 159.36,
+     "end": 160.4,
+     "word": " 50",
+     "p": 0.965
+    },
+    {
+     "start": 160.4,
+     "end": 161.04,
+     "word": " ml,",
+     "p": 0.842
+    },
+    {
+     "start": 161.34,
+     "end": 161.56,
+     "word": " 50",
+     "p": 0.991
+    },
+    {
+     "start": 161.56,
+     "end": 162.22,
+     "word": " gramas,",
+     "p": 0.995
+    },
+    {
+     "start": 162.22,
+     "end": 162.58,
+     "word": " digamos",
+     "p": 0.995
+    },
+    {
+     "start": 162.58,
+     "end": 162.94,
+     "word": " assim,",
+     "p": 0.998
+    },
+    {
+     "start": 163.0,
+     "end": 164.08,
+     "word": " transformando",
+     "p": 0.998
+    },
+    {
+     "start": 164.08,
+     "end": 164.26,
+     "word": " aqui,",
+     "p": 0.997
+    },
+    {
+     "start": 164.38,
+     "end": 164.52,
+     "word": " né?",
+     "p": 0.905
+    },
+    {
+     "start": 164.62,
+     "end": 165.22,
+     "word": " 50",
+     "p": 0.998
+    },
+    {
+     "start": 165.22,
+     "end": 165.8,
+     "word": " gramas",
+     "p": 1.0
+    },
+    {
+     "start": 165.8,
+     "end": 166.02,
+     "word": " que",
+     "p": 0.963
+    },
+    {
+     "start": 166.02,
+     "end": 166.36,
+     "word": " cabem",
+     "p": 0.82
+    },
+    {
+     "start": 166.36,
+     "end": 166.5,
+     "word": " nesse",
+     "p": 0.999
+    },
+    {
+     "start": 166.5,
+     "end": 166.96,
+     "word": " vidrinho,",
+     "p": 1.0
+    },
+    {
+     "start": 167.12,
+     "end": 168.1,
+     "word": " e",
+     "p": 0.998
+    },
+    {
+     "start": 168.1,
+     "end": 169.06,
+     "word": " aí",
+     "p": 0.987
+    },
+    {
+     "start": 169.06,
+     "end": 169.4,
+     "word": " a",
+     "p": 0.989
+    },
+    {
+     "start": 169.4,
+     "end": 169.54,
+     "word": " minha",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 169.54,
+   "end": 175.6,
+   "text": "fórmula é essa, e a fórmula básica que eu tô passando pra vocês é de um vidrinho de 50 gramas, mas você pode",
+   "words": [
+    {
+     "start": 169.54,
+     "end": 170.06,
+     "word": " fórmula",
+     "p": 0.995
+    },
+    {
+     "start": 170.06,
+     "end": 170.2,
+     "word": " é",
+     "p": 0.999
+    },
+    {
+     "start": 170.2,
+     "end": 170.56,
+     "word": " essa,",
+     "p": 0.998
+    },
+    {
+     "start": 170.58,
+     "end": 170.68,
+     "word": " e",
+     "p": 0.991
+    },
+    {
+     "start": 170.68,
+     "end": 170.78,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 170.78,
+     "end": 171.16,
+     "word": " fórmula",
+     "p": 0.999
+    },
+    {
+     "start": 171.16,
+     "end": 171.7,
+     "word": " básica",
+     "p": 0.745
+    },
+    {
+     "start": 171.7,
+     "end": 171.82,
+     "word": " que",
+     "p": 0.991
+    },
+    {
+     "start": 171.82,
+     "end": 171.86,
+     "word": " eu",
+     "p": 0.997
+    },
+    {
+     "start": 171.86,
+     "end": 171.92,
+     "word": " tô",
+     "p": 0.993
+    },
+    {
+     "start": 171.92,
+     "end": 172.22,
+     "word": " passando",
+     "p": 0.999
+    },
+    {
+     "start": 172.22,
+     "end": 172.38,
+     "word": " pra",
+     "p": 0.787
+    },
+    {
+     "start": 172.38,
+     "end": 172.7,
+     "word": " vocês",
+     "p": 0.999
+    },
+    {
+     "start": 172.7,
+     "end": 173.32,
+     "word": " é",
+     "p": 0.944
+    },
+    {
+     "start": 173.32,
+     "end": 173.46,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 173.46,
+     "end": 173.58,
+     "word": " um",
+     "p": 0.999
+    },
+    {
+     "start": 173.58,
+     "end": 173.92,
+     "word": " vidrinho",
+     "p": 1.0
+    },
+    {
+     "start": 173.92,
+     "end": 174.06,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 174.06,
+     "end": 174.28,
+     "word": " 50",
+     "p": 1.0
+    },
+    {
+     "start": 174.28,
+     "end": 174.8,
+     "word": " gramas,",
+     "p": 0.999
+    },
+    {
+     "start": 174.86,
+     "end": 175.06,
+     "word": " mas",
+     "p": 0.998
+    },
+    {
+     "start": 175.06,
+     "end": 175.34,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 175.34,
+     "end": 175.6,
+     "word": " pode",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 175.6,
+   "end": 183.62,
+   "text": "você pode querer fazer um vidrinho de 30 ou você pode querer fazer cinco vidrinhos de 50 então o",
+   "words": [
+    {
+     "start": 175.6,
+     "end": 175.6,
+     "word": " você",
+     "p": 0.254
+    },
+    {
+     "start": 175.6,
+     "end": 175.6,
+     "word": " pode",
+     "p": 0.947
+    },
+    {
+     "start": 175.6,
+     "end": 175.92,
+     "word": " querer",
+     "p": 0.993
+    },
+    {
+     "start": 175.92,
+     "end": 176.24,
+     "word": " fazer",
+     "p": 0.992
+    },
+    {
+     "start": 176.24,
+     "end": 176.56,
+     "word": " um",
+     "p": 0.984
+    },
+    {
+     "start": 176.56,
+     "end": 176.94,
+     "word": " vidrinho",
+     "p": 0.993
+    },
+    {
+     "start": 176.94,
+     "end": 177.22,
+     "word": " de",
+     "p": 0.996
+    },
+    {
+     "start": 177.22,
+     "end": 177.52,
+     "word": " 30",
+     "p": 0.957
+    },
+    {
+     "start": 177.52,
+     "end": 178.22,
+     "word": " ou",
+     "p": 0.737
+    },
+    {
+     "start": 178.22,
+     "end": 178.54,
+     "word": " você",
+     "p": 0.978
+    },
+    {
+     "start": 178.54,
+     "end": 178.84,
+     "word": " pode",
+     "p": 0.997
+    },
+    {
+     "start": 178.84,
+     "end": 179.2,
+     "word": " querer",
+     "p": 0.996
+    },
+    {
+     "start": 179.2,
+     "end": 180.02,
+     "word": " fazer",
+     "p": 0.987
+    },
+    {
+     "start": 180.02,
+     "end": 180.74,
+     "word": " cinco",
+     "p": 0.575
+    },
+    {
+     "start": 180.74,
+     "end": 181.4,
+     "word": " vidrinhos",
+     "p": 0.992
+    },
+    {
+     "start": 181.4,
+     "end": 181.8,
+     "word": " de",
+     "p": 0.973
+    },
+    {
+     "start": 181.8,
+     "end": 182.26,
+     "word": " 50",
+     "p": 0.988
+    },
+    {
+     "start": 182.26,
+     "end": 183.38,
+     "word": " então",
+     "p": 0.465
+    },
+    {
+     "start": 183.38,
+     "end": 183.62,
+     "word": " o",
+     "p": 0.941
+    }
+   ]
+  },
+  {
+   "start": 184.18,
+   "end": 191.56,
+   "text": "percentual serve para você saber quanto que você vai precisar usar caso você queira fazer uma outra",
+   "words": [
+    {
+     "start": 183.82,
+     "end": 184.2,
+     "word": " percentual",
+     "p": 0.996
+    },
+    {
+     "start": 184.2,
+     "end": 184.56,
+     "word": " serve",
+     "p": 0.987
+    },
+    {
+     "start": 184.56,
+     "end": 185.0,
+     "word": " para",
+     "p": 0.992
+    },
+    {
+     "start": 185.0,
+     "end": 185.24,
+     "word": " você",
+     "p": 0.996
+    },
+    {
+     "start": 185.24,
+     "end": 185.56,
+     "word": " saber",
+     "p": 0.998
+    },
+    {
+     "start": 185.56,
+     "end": 186.18,
+     "word": " quanto",
+     "p": 0.942
+    },
+    {
+     "start": 186.18,
+     "end": 186.88,
+     "word": " que",
+     "p": 0.976
+    },
+    {
+     "start": 186.88,
+     "end": 187.12,
+     "word": " você",
+     "p": 0.996
+    },
+    {
+     "start": 187.12,
+     "end": 187.36,
+     "word": " vai",
+     "p": 0.999
+    },
+    {
+     "start": 187.36,
+     "end": 187.98,
+     "word": " precisar",
+     "p": 0.998
+    },
+    {
+     "start": 187.98,
+     "end": 188.5,
+     "word": " usar",
+     "p": 0.995
+    },
+    {
+     "start": 188.5,
+     "end": 189.76,
+     "word": " caso",
+     "p": 0.947
+    },
+    {
+     "start": 189.76,
+     "end": 190.14,
+     "word": " você",
+     "p": 0.992
+    },
+    {
+     "start": 190.14,
+     "end": 190.68,
+     "word": " queira",
+     "p": 0.991
+    },
+    {
+     "start": 190.68,
+     "end": 190.88,
+     "word": " fazer",
+     "p": 0.998
+    },
+    {
+     "start": 190.88,
+     "end": 191.18,
+     "word": " uma",
+     "p": 0.995
+    },
+    {
+     "start": 191.18,
+     "end": 191.56,
+     "word": " outra",
+     "p": 0.992
+    }
+   ]
+  },
+  {
+   "start": 191.56,
+   "end": 199.64,
+   "text": "Para isso você pode fazer a regra de três, para poder fazer esses cálculos.",
+   "words": [
+    {
+     "start": 191.56,
+     "end": 191.7,
+     "word": " Para",
+     "p": 0.389
+    },
+    {
+     "start": 191.7,
+     "end": 195.52,
+     "word": " isso",
+     "p": 0.963
+    },
+    {
+     "start": 195.52,
+     "end": 195.7,
+     "word": " você",
+     "p": 0.624
+    },
+    {
+     "start": 195.7,
+     "end": 196.08,
+     "word": " pode",
+     "p": 0.999
+    },
+    {
+     "start": 196.08,
+     "end": 196.46,
+     "word": " fazer",
+     "p": 0.996
+    },
+    {
+     "start": 196.46,
+     "end": 196.62,
+     "word": " a",
+     "p": 0.986
+    },
+    {
+     "start": 196.62,
+     "end": 196.96,
+     "word": " regra",
+     "p": 0.999
+    },
+    {
+     "start": 196.96,
+     "end": 197.08,
+     "word": " de",
+     "p": 0.998
+    },
+    {
+     "start": 197.08,
+     "end": 197.36,
+     "word": " três,",
+     "p": 0.556
+    },
+    {
+     "start": 197.64,
+     "end": 198.16,
+     "word": " para",
+     "p": 0.996
+    },
+    {
+     "start": 198.16,
+     "end": 198.52,
+     "word": " poder",
+     "p": 0.993
+    },
+    {
+     "start": 198.52,
+     "end": 198.78,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 198.78,
+     "end": 199.02,
+     "word": " esses",
+     "p": 0.992
+    },
+    {
+     "start": 199.02,
+     "end": 199.64,
+     "word": " cálculos.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 208.18,
+   "end": 214.22,
+   "text": "Mas para facilitar a vida de vocês eu também criei uma calculadora que você preenche",
+   "words": [
+    {
+     "start": 208.18,
+     "end": 208.74,
+     "word": " Mas",
+     "p": 0.962
+    },
+    {
+     "start": 208.74,
+     "end": 209.0,
+     "word": " para",
+     "p": 0.962
+    },
+    {
+     "start": 209.0,
+     "end": 209.7,
+     "word": " facilitar",
+     "p": 1.0
+    },
+    {
+     "start": 209.7,
+     "end": 209.84,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 209.84,
+     "end": 210.06,
+     "word": " vida",
+     "p": 1.0
+    },
+    {
+     "start": 210.06,
+     "end": 210.22,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 210.22,
+     "end": 210.54,
+     "word": " vocês",
+     "p": 0.999
+    },
+    {
+     "start": 210.54,
+     "end": 210.8,
+     "word": " eu",
+     "p": 0.105
+    },
+    {
+     "start": 210.8,
+     "end": 210.98,
+     "word": " também",
+     "p": 0.999
+    },
+    {
+     "start": 210.98,
+     "end": 211.46,
+     "word": " criei",
+     "p": 1.0
+    },
+    {
+     "start": 211.46,
+     "end": 211.64,
+     "word": " uma",
+     "p": 0.999
+    },
+    {
+     "start": 211.64,
+     "end": 212.4,
+     "word": " calculadora",
+     "p": 1.0
+    },
+    {
+     "start": 212.4,
+     "end": 213.18,
+     "word": " que",
+     "p": 0.61
+    },
+    {
+     "start": 213.18,
+     "end": 213.58,
+     "word": " você",
+     "p": 0.997
+    },
+    {
+     "start": 213.58,
+     "end": 214.22,
+     "word": " preenche",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 214.22,
+   "end": 219.14,
+   "text": "tudo lá certinho e você já consegue ver quanto que você precisa se você quiser fazer",
+   "words": [
+    {
+     "start": 214.22,
+     "end": 214.4,
+     "word": " tudo",
+     "p": 0.992
+    },
+    {
+     "start": 214.4,
+     "end": 214.68,
+     "word": " lá",
+     "p": 0.972
+    },
+    {
+     "start": 214.68,
+     "end": 215.26,
+     "word": " certinho",
+     "p": 0.998
+    },
+    {
+     "start": 215.26,
+     "end": 215.42,
+     "word": " e",
+     "p": 0.951
+    },
+    {
+     "start": 215.42,
+     "end": 215.6,
+     "word": " você",
+     "p": 0.986
+    },
+    {
+     "start": 215.6,
+     "end": 215.8,
+     "word": " já",
+     "p": 0.998
+    },
+    {
+     "start": 215.8,
+     "end": 216.18,
+     "word": " consegue",
+     "p": 1.0
+    },
+    {
+     "start": 216.18,
+     "end": 216.52,
+     "word": " ver",
+     "p": 0.999
+    },
+    {
+     "start": 216.52,
+     "end": 216.92,
+     "word": " quanto",
+     "p": 0.99
+    },
+    {
+     "start": 216.92,
+     "end": 217.14,
+     "word": " que",
+     "p": 0.765
+    },
+    {
+     "start": 217.14,
+     "end": 217.3,
+     "word": " você",
+     "p": 0.999
+    },
+    {
+     "start": 217.3,
+     "end": 217.74,
+     "word": " precisa",
+     "p": 0.999
+    },
+    {
+     "start": 217.74,
+     "end": 218.02,
+     "word": " se",
+     "p": 0.947
+    },
+    {
+     "start": 218.02,
+     "end": 218.18,
+     "word": " você",
+     "p": 0.999
+    },
+    {
+     "start": 218.18,
+     "end": 218.58,
+     "word": " quiser",
+     "p": 0.998
+    },
+    {
+     "start": 218.58,
+     "end": 219.14,
+     "word": " fazer",
+     "p": 0.994
+    }
+   ]
+  },
+  {
+   "start": 219.14,
+   "end": 225.0,
+   "text": "fazer por exemplo outras quantidades é tem essa calculadora e também a calculadora de compras",
+   "words": [
+    {
+     "start": 219.14,
+     "end": 219.14,
+     "word": " fazer",
+     "p": 0.183
+    },
+    {
+     "start": 219.14,
+     "end": 219.32,
+     "word": " por",
+     "p": 0.64
+    },
+    {
+     "start": 219.32,
+     "end": 219.6,
+     "word": " exemplo",
+     "p": 0.993
+    },
+    {
+     "start": 219.6,
+     "end": 220.04,
+     "word": " outras",
+     "p": 0.924
+    },
+    {
+     "start": 220.04,
+     "end": 220.78,
+     "word": " quantidades",
+     "p": 0.992
+    },
+    {
+     "start": 220.78,
+     "end": 221.58,
+     "word": " é",
+     "p": 0.307
+    },
+    {
+     "start": 221.58,
+     "end": 221.78,
+     "word": " tem",
+     "p": 0.957
+    },
+    {
+     "start": 221.78,
+     "end": 221.98,
+     "word": " essa",
+     "p": 0.992
+    },
+    {
+     "start": 221.98,
+     "end": 222.72,
+     "word": " calculadora",
+     "p": 0.992
+    },
+    {
+     "start": 222.72,
+     "end": 223.22,
+     "word": " e",
+     "p": 0.98
+    },
+    {
+     "start": 223.22,
+     "end": 223.46,
+     "word": " também",
+     "p": 0.988
+    },
+    {
+     "start": 223.46,
+     "end": 223.6,
+     "word": " a",
+     "p": 0.961
+    },
+    {
+     "start": 223.6,
+     "end": 224.22,
+     "word": " calculadora",
+     "p": 0.996
+    },
+    {
+     "start": 224.22,
+     "end": 224.48,
+     "word": " de",
+     "p": 0.997
+    },
+    {
+     "start": 224.48,
+     "end": 225.0,
+     "word": " compras",
+     "p": 0.995
+    }
+   ]
+  },
+  {
+   "start": 225.0,
+   "end": 241.38,
+   "text": "que ajuda a e aí e tem essa calculadora e também a calculadora de compras de matéria-prima que você",
+   "words": [
+    {
+     "start": 225.0,
+     "end": 225.38,
+     "word": " que",
+     "p": 0.953
+    },
+    {
+     "start": 225.38,
+     "end": 225.72,
+     "word": " ajuda",
+     "p": 0.966
+    },
+    {
+     "start": 225.72,
+     "end": 226.52,
+     "word": " a",
+     "p": 0.51
+    },
+    {
+     "start": 226.52,
+     "end": 227.42,
+     "word": " e",
+     "p": 0.418
+    },
+    {
+     "start": 227.42,
+     "end": 234.82,
+     "word": " aí",
+     "p": 0.374
+    },
+    {
+     "start": 234.82,
+     "end": 234.82,
+     "word": " e",
+     "p": 0.627
+    },
+    {
+     "start": 234.82,
+     "end": 237.0,
+     "word": " tem",
+     "p": 0.863
+    },
+    {
+     "start": 237.0,
+     "end": 237.56,
+     "word": " essa",
+     "p": 0.995
+    },
+    {
+     "start": 237.56,
+     "end": 238.3,
+     "word": " calculadora",
+     "p": 0.994
+    },
+    {
+     "start": 238.3,
+     "end": 238.48,
+     "word": " e",
+     "p": 0.987
+    },
+    {
+     "start": 238.48,
+     "end": 238.7,
+     "word": " também",
+     "p": 0.998
+    },
+    {
+     "start": 238.7,
+     "end": 238.86,
+     "word": " a",
+     "p": 0.97
+    },
+    {
+     "start": 238.86,
+     "end": 239.56,
+     "word": " calculadora",
+     "p": 0.995
+    },
+    {
+     "start": 239.56,
+     "end": 239.78,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 239.78,
+     "end": 240.22,
+     "word": " compras",
+     "p": 0.909
+    },
+    {
+     "start": 240.22,
+     "end": 240.32,
+     "word": " de",
+     "p": 0.569
+    },
+    {
+     "start": 240.32,
+     "end": 240.58,
+     "word": " matéria",
+     "p": 0.995
+    },
+    {
+     "start": 240.58,
+     "end": 240.96,
+     "word": "-prima",
+     "p": 0.928
+    },
+    {
+     "start": 240.96,
+     "end": 241.2,
+     "word": " que",
+     "p": 0.974
+    },
+    {
+     "start": 241.2,
+     "end": 241.38,
+     "word": " você",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 241.38,
+   "end": 245.8,
+   "text": "você também preenche e aí sai a lista que você precisa comprar",
+   "words": [
+    {
+     "start": 241.38,
+     "end": 241.42,
+     "word": " você",
+     "p": 0.705
+    },
+    {
+     "start": 241.42,
+     "end": 241.7,
+     "word": " também",
+     "p": 0.998
+    },
+    {
+     "start": 241.7,
+     "end": 242.38,
+     "word": " preenche",
+     "p": 1.0
+    },
+    {
+     "start": 242.38,
+     "end": 242.46,
+     "word": " e",
+     "p": 0.659
+    },
+    {
+     "start": 242.46,
+     "end": 242.6,
+     "word": " aí",
+     "p": 0.881
+    },
+    {
+     "start": 242.6,
+     "end": 242.86,
+     "word": " sai",
+     "p": 1.0
+    },
+    {
+     "start": 242.86,
+     "end": 243.2,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 243.2,
+     "end": 244.16,
+     "word": " lista",
+     "p": 1.0
+    },
+    {
+     "start": 244.16,
+     "end": 244.84,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 244.84,
+     "end": 245.06,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 245.06,
+     "end": 245.4,
+     "word": " precisa",
+     "p": 0.999
+    },
+    {
+     "start": 245.4,
+     "end": 245.8,
+     "word": " comprar",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 245.8,
+   "end": 253.96,
+   "text": "para fazer aqueles cosméticos específicos.",
+   "words": [
+    {
+     "start": 245.8,
+     "end": 246.16,
+     "word": " para",
+     "p": 0.819
+    },
+    {
+     "start": 246.16,
+     "end": 246.54,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 246.54,
+     "end": 249.62,
+     "word": " aqueles",
+     "p": 0.641
+    },
+    {
+     "start": 249.62,
+     "end": 253.78,
+     "word": " cosméticos",
+     "p": 1.0
+    },
+    {
+     "start": 253.78,
+     "end": 254.04,
+     "word": " específicos.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 254.56,
+   "end": 259.8,
+   "text": "Então, vamos supor que dessa vez eu não queira fazer a sombra,",
+   "words": [
+    {
+     "start": 254.56,
+     "end": 254.78,
+     "word": " Então,",
+     "p": 0.987
+    },
+    {
+     "start": 254.8,
+     "end": 254.98,
+     "word": " vamos",
+     "p": 1.0
+    },
+    {
+     "start": 254.98,
+     "end": 255.24,
+     "word": " supor",
+     "p": 1.0
+    },
+    {
+     "start": 255.24,
+     "end": 255.4,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 255.4,
+     "end": 255.56,
+     "word": " dessa",
+     "p": 0.991
+    },
+    {
+     "start": 255.56,
+     "end": 255.84,
+     "word": " vez",
+     "p": 1.0
+    },
+    {
+     "start": 255.84,
+     "end": 256.04,
+     "word": " eu",
+     "p": 0.998
+    },
+    {
+     "start": 256.04,
+     "end": 256.16,
+     "word": " não",
+     "p": 1.0
+    },
+    {
+     "start": 256.16,
+     "end": 256.56,
+     "word": " queira",
+     "p": 1.0
+    },
+    {
+     "start": 256.56,
+     "end": 256.9,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 256.9,
+     "end": 257.78,
+     "word": " a",
+     "p": 0.998
+    },
+    {
+     "start": 257.78,
+     "end": 259.8,
+     "word": " sombra,",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 259.82,
+   "end": 263.54,
+   "text": "eu queira fazer só o bioglitter e o iluminador.",
+   "words": [
+    {
+     "start": 259.82,
+     "end": 259.92,
+     "word": " eu",
+     "p": 0.994
+    },
+    {
+     "start": 259.92,
+     "end": 260.16,
+     "word": " queira",
+     "p": 1.0
+    },
+    {
+     "start": 260.16,
+     "end": 260.38,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 260.38,
+     "end": 260.78,
+     "word": " só",
+     "p": 1.0
+    },
+    {
+     "start": 260.78,
+     "end": 261.62,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 261.62,
+     "end": 262.44,
+     "word": " bioglitter",
+     "p": 0.918
+    },
+    {
+     "start": 262.44,
+     "end": 262.7,
+     "word": " e",
+     "p": 1.0
+    },
+    {
+     "start": 262.7,
+     "end": 262.9,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 262.9,
+     "end": 263.54,
+     "word": " iluminador.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 263.68,
+   "end": 266.46,
+   "text": "Então, você coloca tudo lá certinho na calculadora",
+   "words": [
+    {
+     "start": 263.68,
+     "end": 264.2,
+     "word": " Então,",
+     "p": 1.0
+    },
+    {
+     "start": 264.26,
+     "end": 264.46,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 264.46,
+     "end": 264.78,
+     "word": " coloca",
+     "p": 1.0
+    },
+    {
+     "start": 264.78,
+     "end": 265.08,
+     "word": " tudo",
+     "p": 1.0
+    },
+    {
+     "start": 265.08,
+     "end": 265.34,
+     "word": " lá",
+     "p": 0.996
+    },
+    {
+     "start": 265.34,
+     "end": 265.88,
+     "word": " certinho",
+     "p": 0.996
+    },
+    {
+     "start": 265.88,
+     "end": 265.98,
+     "word": " na",
+     "p": 0.95
+    },
+    {
+     "start": 265.98,
+     "end": 266.46,
+     "word": " calculadora",
+     "p": 0.963
+    }
+   ]
+  },
+  {
+   "start": 266.46,
+   "end": 269.88,
+   "text": "e ela te diz o que você precisa comprar, facilita demais a vida.",
+   "words": [
+    {
+     "start": 266.46,
+     "end": 266.64,
+     "word": " e",
+     "p": 0.997
+    },
+    {
+     "start": 266.64,
+     "end": 266.76,
+     "word": " ela",
+     "p": 1.0
+    },
+    {
+     "start": 266.76,
+     "end": 266.96,
+     "word": " te",
+     "p": 1.0
+    },
+    {
+     "start": 266.96,
+     "end": 267.22,
+     "word": " diz",
+     "p": 1.0
+    },
+    {
+     "start": 267.22,
+     "end": 267.38,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 267.38,
+     "end": 267.42,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 267.42,
+     "end": 267.68,
+     "word": " você",
+     "p": 0.999
+    },
+    {
+     "start": 267.68,
+     "end": 268.1,
+     "word": " precisa",
+     "p": 1.0
+    },
+    {
+     "start": 268.1,
+     "end": 268.48,
+     "word": " comprar,",
+     "p": 1.0
+    },
+    {
+     "start": 268.56,
+     "end": 269.06,
+     "word": " facilita",
+     "p": 1.0
+    },
+    {
+     "start": 269.06,
+     "end": 269.32,
+     "word": " demais",
+     "p": 1.0
+    },
+    {
+     "start": 269.32,
+     "end": 269.66,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 269.66,
+     "end": 269.88,
+     "word": " vida.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 283.05999999999995,
+   "end": 290.38,
+   "text": "Para conseguir acessar essas calculadoras, os links todos estão lá na nossa parte de recursos extras, beleza?",
+   "words": [
+    {
+     "start": 283.05999999999995,
+     "end": 283.71999999999997,
+     "word": " Para",
+     "p": 0.576
+    },
+    {
+     "start": 283.71999999999997,
+     "end": 284.38,
+     "word": " conseguir",
+     "p": 0.998
+    },
+    {
+     "start": 284.38,
+     "end": 284.92,
+     "word": " acessar",
+     "p": 1.0
+    },
+    {
+     "start": 284.92,
+     "end": 285.08,
+     "word": " essas",
+     "p": 0.987
+    },
+    {
+     "start": 285.08,
+     "end": 285.9,
+     "word": " calculadoras,",
+     "p": 0.999
+    },
+    {
+     "start": 285.92,
+     "end": 286.04,
+     "word": " os",
+     "p": 0.998
+    },
+    {
+     "start": 286.04,
+     "end": 286.32,
+     "word": " links",
+     "p": 1.0
+    },
+    {
+     "start": 286.32,
+     "end": 286.62,
+     "word": " todos",
+     "p": 0.997
+    },
+    {
+     "start": 286.62,
+     "end": 287.0,
+     "word": " estão",
+     "p": 1.0
+    },
+    {
+     "start": 287.0,
+     "end": 287.64,
+     "word": " lá",
+     "p": 0.983
+    },
+    {
+     "start": 287.64,
+     "end": 287.86,
+     "word": " na",
+     "p": 1.0
+    },
+    {
+     "start": 287.86,
+     "end": 288.08,
+     "word": " nossa",
+     "p": 1.0
+    },
+    {
+     "start": 288.08,
+     "end": 288.5,
+     "word": " parte",
+     "p": 0.997
+    },
+    {
+     "start": 288.5,
+     "end": 288.8,
+     "word": " de",
+     "p": 0.998
+    },
+    {
+     "start": 288.8,
+     "end": 289.22,
+     "word": " recursos",
+     "p": 0.987
+    },
+    {
+     "start": 289.22,
+     "end": 289.74,
+     "word": " extras,",
+     "p": 0.998
+    },
+    {
+     "start": 290.1,
+     "end": 290.38,
+     "word": " beleza?",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 304.96000000000004,
+   "end": 306.38,
+   "text": "Vamos lá.",
+   "words": [
+    {
+     "start": 304.96000000000004,
+     "end": 306.36,
+     "word": " Vamos",
+     "p": 0.06
+    },
+    {
+     "start": 306.36,
+     "end": 306.38,
+     "word": " lá.",
+     "p": 0.925
+    }
+   ]
+  }
+ ]
+}

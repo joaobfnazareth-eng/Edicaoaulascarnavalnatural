@@ -1,0 +1,3614 @@
+{
+ "duration": 348.9693125,
+ "segments": [
+  {
+   "start": 22.540000000000003,
+   "end": 24.78,
+   "text": "Eu organizei",
+   "words": [
+    {
+     "start": 22.540000000000003,
+     "end": 23.94,
+     "word": " Eu",
+     "p": 0.619
+    },
+    {
+     "start": 23.94,
+     "end": 24.78,
+     "word": " organizei",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 27.439999999999998,
+   "end": 30.8,
+   "text": "Eu organizei esse curso de uma forma bem simples e prática.",
+   "words": [
+    {
+     "start": 27.439999999999998,
+     "end": 28.0,
+     "word": " Eu",
+     "p": 0.823
+    },
+    {
+     "start": 28.0,
+     "end": 28.56,
+     "word": " organizei",
+     "p": 0.996
+    },
+    {
+     "start": 28.56,
+     "end": 28.7,
+     "word": " esse",
+     "p": 0.989
+    },
+    {
+     "start": 28.7,
+     "end": 28.98,
+     "word": " curso",
+     "p": 1.0
+    },
+    {
+     "start": 28.98,
+     "end": 29.2,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 29.2,
+     "end": 29.3,
+     "word": " uma",
+     "p": 0.999
+    },
+    {
+     "start": 29.3,
+     "end": 29.58,
+     "word": " forma",
+     "p": 1.0
+    },
+    {
+     "start": 29.58,
+     "end": 29.8,
+     "word": " bem",
+     "p": 0.999
+    },
+    {
+     "start": 29.8,
+     "end": 30.2,
+     "word": " simples",
+     "p": 1.0
+    },
+    {
+     "start": 30.2,
+     "end": 30.4,
+     "word": " e",
+     "p": 0.999
+    },
+    {
+     "start": 30.4,
+     "end": 30.8,
+     "word": " prática.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 43.58,
+   "end": 49.78,
+   "text": "Primeiro a gente vai falar um pouquinho dos ingredientes que a gente vai usar, principalmente da parte de pigmento.",
+   "words": [
+    {
+     "start": 43.58,
+     "end": 44.14,
+     "word": " Primeiro",
+     "p": 0.989
+    },
+    {
+     "start": 44.14,
+     "end": 44.22,
+     "word": " a",
+     "p": 0.922
+    },
+    {
+     "start": 44.22,
+     "end": 44.34,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 44.34,
+     "end": 44.62,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 44.62,
+     "end": 44.98,
+     "word": " falar",
+     "p": 1.0
+    },
+    {
+     "start": 44.98,
+     "end": 45.12,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 45.12,
+     "end": 45.42,
+     "word": " pouquinho",
+     "p": 0.998
+    },
+    {
+     "start": 45.42,
+     "end": 45.64,
+     "word": " dos",
+     "p": 1.0
+    },
+    {
+     "start": 45.64,
+     "end": 46.46,
+     "word": " ingredientes",
+     "p": 1.0
+    },
+    {
+     "start": 46.46,
+     "end": 46.56,
+     "word": " que",
+     "p": 0.998
+    },
+    {
+     "start": 46.56,
+     "end": 46.66,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 46.66,
+     "end": 46.76,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 46.76,
+     "end": 46.98,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 46.98,
+     "end": 47.26,
+     "word": " usar,",
+     "p": 1.0
+    },
+    {
+     "start": 47.42,
+     "end": 48.08,
+     "word": " principalmente",
+     "p": 1.0
+    },
+    {
+     "start": 48.08,
+     "end": 48.72,
+     "word": " da",
+     "p": 0.997
+    },
+    {
+     "start": 48.72,
+     "end": 49.06,
+     "word": " parte",
+     "p": 1.0
+    },
+    {
+     "start": 49.06,
+     "end": 49.34,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 49.34,
+     "end": 49.78,
+     "word": " pigmento.",
+     "p": 0.997
+    }
+   ]
+  },
+  {
+   "start": 56.160000000000004,
+   "end": 59.9,
+   "text": "Primeiro, a gente vai falar um pouquinho dos ingredientes que a gente vai usar,",
+   "words": [
+    {
+     "start": 56.160000000000004,
+     "end": 56.6,
+     "word": " Primeiro,",
+     "p": 0.967
+    },
+    {
+     "start": 56.6,
+     "end": 56.7,
+     "word": " a",
+     "p": 0.907
+    },
+    {
+     "start": 56.7,
+     "end": 56.76,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 56.76,
+     "end": 56.96,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 56.96,
+     "end": 57.18,
+     "word": " falar",
+     "p": 1.0
+    },
+    {
+     "start": 57.18,
+     "end": 57.26,
+     "word": " um",
+     "p": 0.999
+    },
+    {
+     "start": 57.26,
+     "end": 57.64,
+     "word": " pouquinho",
+     "p": 0.992
+    },
+    {
+     "start": 57.64,
+     "end": 58.52,
+     "word": " dos",
+     "p": 0.998
+    },
+    {
+     "start": 58.52,
+     "end": 59.16,
+     "word": " ingredientes",
+     "p": 1.0
+    },
+    {
+     "start": 59.16,
+     "end": 59.26,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 59.26,
+     "end": 59.36,
+     "word": " a",
+     "p": 0.997
+    },
+    {
+     "start": 59.36,
+     "end": 59.44,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 59.44,
+     "end": 59.62,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 59.62,
+     "end": 59.9,
+     "word": " usar,",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 60.34,
+   "end": 63.26,
+   "text": "principalmente da parte de pigmento e brilho, porque...",
+   "words": [
+    {
+     "start": 60.34,
+     "end": 60.78,
+     "word": " principalmente",
+     "p": 0.999
+    },
+    {
+     "start": 60.78,
+     "end": 61.22,
+     "word": " da",
+     "p": 0.992
+    },
+    {
+     "start": 61.22,
+     "end": 61.52,
+     "word": " parte",
+     "p": 1.0
+    },
+    {
+     "start": 61.52,
+     "end": 61.74,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 61.74,
+     "end": 62.3,
+     "word": " pigmento",
+     "p": 0.999
+    },
+    {
+     "start": 62.3,
+     "end": 62.34,
+     "word": " e",
+     "p": 1.0
+    },
+    {
+     "start": 62.34,
+     "end": 62.8,
+     "word": " brilho,",
+     "p": 1.0
+    },
+    {
+     "start": 62.84,
+     "end": 63.26,
+     "word": " porque...",
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "start": 69.58,
+   "end": 72.72,
+   "text": "Primeiro, a gente vai falar um pouquinho dos ingredientes que a gente vai usar,",
+   "words": [
+    {
+     "start": 69.58,
+     "end": 70.02,
+     "word": " Primeiro,",
+     "p": 0.973
+    },
+    {
+     "start": 70.02,
+     "end": 70.12,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 70.12,
+     "end": 70.2,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 70.2,
+     "end": 70.4,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 70.4,
+     "end": 70.66,
+     "word": " falar",
+     "p": 1.0
+    },
+    {
+     "start": 70.66,
+     "end": 70.8,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 70.8,
+     "end": 71.08,
+     "word": " pouquinho",
+     "p": 1.0
+    },
+    {
+     "start": 71.08,
+     "end": 71.3,
+     "word": " dos",
+     "p": 1.0
+    },
+    {
+     "start": 71.3,
+     "end": 72.02,
+     "word": " ingredientes",
+     "p": 1.0
+    },
+    {
+     "start": 72.02,
+     "end": 72.12,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 72.12,
+     "end": 72.2,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 72.2,
+     "end": 72.3,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 72.3,
+     "end": 72.5,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 72.5,
+     "end": 72.72,
+     "word": " usar,",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 72.88,
+   "end": 75.38,
+   "text": "principalmente da parte de pigmento e brilho,",
+   "words": [
+    {
+     "start": 72.88,
+     "end": 73.46,
+     "word": " principalmente",
+     "p": 1.0
+    },
+    {
+     "start": 73.46,
+     "end": 73.86,
+     "word": " da",
+     "p": 1.0
+    },
+    {
+     "start": 73.86,
+     "end": 74.16,
+     "word": " parte",
+     "p": 1.0
+    },
+    {
+     "start": 74.16,
+     "end": 74.38,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 74.38,
+     "end": 74.92,
+     "word": " pigmento",
+     "p": 1.0
+    },
+    {
+     "start": 74.92,
+     "end": 75.0,
+     "word": " e",
+     "p": 1.0
+    },
+    {
+     "start": 75.0,
+     "end": 75.38,
+     "word": " brilho,",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 75.96000000000001,
+   "end": 78.82,
+   "text": "porque eles são fundamentais nos produtos que a gente está fazendo",
+   "words": [
+    {
+     "start": 75.88,
+     "end": 76.1,
+     "word": " porque",
+     "p": 1.0
+    },
+    {
+     "start": 76.1,
+     "end": 76.32,
+     "word": " eles",
+     "p": 1.0
+    },
+    {
+     "start": 76.32,
+     "end": 76.56,
+     "word": " são",
+     "p": 1.0
+    },
+    {
+     "start": 76.56,
+     "end": 77.34,
+     "word": " fundamentais",
+     "p": 1.0
+    },
+    {
+     "start": 77.34,
+     "end": 77.48,
+     "word": " nos",
+     "p": 1.0
+    },
+    {
+     "start": 77.48,
+     "end": 77.92,
+     "word": " produtos",
+     "p": 1.0
+    },
+    {
+     "start": 77.92,
+     "end": 78.08,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 78.08,
+     "end": 78.18,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 78.18,
+     "end": 78.28,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 78.28,
+     "end": 78.5,
+     "word": " está",
+     "p": 0.983
+    },
+    {
+     "start": 78.5,
+     "end": 78.82,
+     "word": " fazendo",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 78.82,
+   "end": 82.62,
+   "text": "e eles têm algumas características específicas que é bom a gente conhecer.",
+   "words": [
+    {
+     "start": 78.82,
+     "end": 79.04,
+     "word": " e",
+     "p": 0.854
+    },
+    {
+     "start": 79.04,
+     "end": 79.14,
+     "word": " eles",
+     "p": 0.997
+    },
+    {
+     "start": 79.14,
+     "end": 79.3,
+     "word": " têm",
+     "p": 0.998
+    },
+    {
+     "start": 79.3,
+     "end": 79.54,
+     "word": " algumas",
+     "p": 1.0
+    },
+    {
+     "start": 79.54,
+     "end": 80.18,
+     "word": " características",
+     "p": 1.0
+    },
+    {
+     "start": 80.18,
+     "end": 81.4,
+     "word": " específicas",
+     "p": 1.0
+    },
+    {
+     "start": 81.4,
+     "end": 81.76,
+     "word": " que",
+     "p": 0.985
+    },
+    {
+     "start": 81.76,
+     "end": 81.88,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 81.88,
+     "end": 82.0,
+     "word": " bom",
+     "p": 1.0
+    },
+    {
+     "start": 82.0,
+     "end": 82.12,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 82.12,
+     "end": 82.28,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 82.28,
+     "end": 82.62,
+     "word": " conhecer.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 88.02,
+   "end": 92.56,
+   "text": "E depois a gente vai para a parte prática, que eu separei por cosmético.",
+   "words": [
+    {
+     "start": 88.02,
+     "end": 88.5,
+     "word": " E",
+     "p": 0.872
+    },
+    {
+     "start": 88.5,
+     "end": 88.82,
+     "word": " depois",
+     "p": 0.997
+    },
+    {
+     "start": 88.82,
+     "end": 88.98,
+     "word": " a",
+     "p": 0.986
+    },
+    {
+     "start": 88.98,
+     "end": 89.16,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 89.16,
+     "end": 89.44,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 89.44,
+     "end": 89.62,
+     "word": " para",
+     "p": 0.839
+    },
+    {
+     "start": 89.62,
+     "end": 89.74,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 89.74,
+     "end": 90.02,
+     "word": " parte",
+     "p": 1.0
+    },
+    {
+     "start": 90.02,
+     "end": 90.44,
+     "word": " prática,",
+     "p": 1.0
+    },
+    {
+     "start": 90.58,
+     "end": 90.96,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 90.96,
+     "end": 91.06,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 91.06,
+     "end": 91.56,
+     "word": " separei",
+     "p": 1.0
+    },
+    {
+     "start": 91.56,
+     "end": 91.8,
+     "word": " por",
+     "p": 1.0
+    },
+    {
+     "start": 91.8,
+     "end": 92.56,
+     "word": " cosmético.",
+     "p": 0.967
+    }
+   ]
+  },
+  {
+   "start": 97.6,
+   "end": 103.54,
+   "text": "E dentro de cada uma delas eu vou mostrar os ingredientes, vou explicar um pouquinho por que eles estão ali",
+   "words": [
+    {
+     "start": 97.6,
+     "end": 98.08,
+     "word": " E",
+     "p": 0.989
+    },
+    {
+     "start": 98.08,
+     "end": 98.56,
+     "word": " dentro",
+     "p": 0.997
+    },
+    {
+     "start": 98.56,
+     "end": 98.92,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 98.92,
+     "end": 99.1,
+     "word": " cada",
+     "p": 1.0
+    },
+    {
+     "start": 99.1,
+     "end": 99.42,
+     "word": " uma",
+     "p": 0.999
+    },
+    {
+     "start": 99.42,
+     "end": 99.8,
+     "word": " delas",
+     "p": 1.0
+    },
+    {
+     "start": 99.8,
+     "end": 99.92,
+     "word": " eu",
+     "p": 0.911
+    },
+    {
+     "start": 99.92,
+     "end": 100.04,
+     "word": " vou",
+     "p": 1.0
+    },
+    {
+     "start": 100.04,
+     "end": 100.4,
+     "word": " mostrar",
+     "p": 1.0
+    },
+    {
+     "start": 100.4,
+     "end": 100.58,
+     "word": " os",
+     "p": 0.999
+    },
+    {
+     "start": 100.58,
+     "end": 101.46,
+     "word": " ingredientes,",
+     "p": 1.0
+    },
+    {
+     "start": 101.46,
+     "end": 101.6,
+     "word": " vou",
+     "p": 0.998
+    },
+    {
+     "start": 101.6,
+     "end": 101.94,
+     "word": " explicar",
+     "p": 1.0
+    },
+    {
+     "start": 101.94,
+     "end": 102.12,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 102.12,
+     "end": 102.34,
+     "word": " pouquinho",
+     "p": 0.998
+    },
+    {
+     "start": 102.34,
+     "end": 102.56,
+     "word": " por",
+     "p": 0.718
+    },
+    {
+     "start": 102.56,
+     "end": 102.8,
+     "word": " que",
+     "p": 0.963
+    },
+    {
+     "start": 102.8,
+     "end": 103.04,
+     "word": " eles",
+     "p": 0.814
+    },
+    {
+     "start": 103.04,
+     "end": 103.28,
+     "word": " estão",
+     "p": 1.0
+    },
+    {
+     "start": 103.28,
+     "end": 103.54,
+     "word": " ali",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 103.54,
+   "end": 108.06,
+   "text": "e vou mostrar todo o passo a passo para a gente fazer a nossa formulação.",
+   "words": [
+    {
+     "start": 103.54,
+     "end": 104.06,
+     "word": " e",
+     "p": 0.569
+    },
+    {
+     "start": 104.06,
+     "end": 104.24,
+     "word": " vou",
+     "p": 1.0
+    },
+    {
+     "start": 104.24,
+     "end": 104.66,
+     "word": " mostrar",
+     "p": 1.0
+    },
+    {
+     "start": 104.66,
+     "end": 105.5,
+     "word": " todo",
+     "p": 0.997
+    },
+    {
+     "start": 105.5,
+     "end": 105.64,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 105.64,
+     "end": 105.82,
+     "word": " passo",
+     "p": 1.0
+    },
+    {
+     "start": 105.82,
+     "end": 106.0,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 106.0,
+     "end": 106.26,
+     "word": " passo",
+     "p": 1.0
+    },
+    {
+     "start": 106.26,
+     "end": 106.52,
+     "word": " para",
+     "p": 0.98
+    },
+    {
+     "start": 106.52,
+     "end": 106.58,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 106.58,
+     "end": 106.72,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 106.72,
+     "end": 107.02,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 107.02,
+     "end": 107.22,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 107.22,
+     "end": 107.34,
+     "word": " nossa",
+     "p": 1.0
+    },
+    {
+     "start": 107.34,
+     "end": 108.06,
+     "word": " formulação.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 117.0,
+   "end": 122.58,
+   "text": "A minha primeira dica é não pular nenhuma parte do curso, porque eu sei que a gente",
+   "words": [
+    {
+     "start": 117.0,
+     "end": 117.62,
+     "word": " A",
+     "p": 0.939
+    },
+    {
+     "start": 117.62,
+     "end": 117.78,
+     "word": " minha",
+     "p": 0.999
+    },
+    {
+     "start": 117.78,
+     "end": 118.04,
+     "word": " primeira",
+     "p": 0.999
+    },
+    {
+     "start": 118.04,
+     "end": 118.38,
+     "word": " dica",
+     "p": 1.0
+    },
+    {
+     "start": 118.38,
+     "end": 118.5,
+     "word": " é",
+     "p": 0.994
+    },
+    {
+     "start": 118.5,
+     "end": 118.64,
+     "word": " não",
+     "p": 0.99
+    },
+    {
+     "start": 118.64,
+     "end": 119.18,
+     "word": " pular",
+     "p": 1.0
+    },
+    {
+     "start": 119.18,
+     "end": 120.12,
+     "word": " nenhuma",
+     "p": 0.965
+    },
+    {
+     "start": 120.12,
+     "end": 120.56,
+     "word": " parte",
+     "p": 1.0
+    },
+    {
+     "start": 120.56,
+     "end": 120.82,
+     "word": " do",
+     "p": 1.0
+    },
+    {
+     "start": 120.82,
+     "end": 121.2,
+     "word": " curso,",
+     "p": 1.0
+    },
+    {
+     "start": 121.32,
+     "end": 121.66,
+     "word": " porque",
+     "p": 0.997
+    },
+    {
+     "start": 121.66,
+     "end": 122.04,
+     "word": " eu",
+     "p": 0.97
+    },
+    {
+     "start": 122.04,
+     "end": 122.28,
+     "word": " sei",
+     "p": 0.999
+    },
+    {
+     "start": 122.28,
+     "end": 122.4,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 122.4,
+     "end": 122.46,
+     "word": " a",
+     "p": 0.998
+    },
+    {
+     "start": 122.46,
+     "end": 122.58,
+     "word": " gente",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 122.58,
+   "end": 129.0,
+   "text": "já chega ansioso, querendo ver o passo a passo prático, as receitas e tudo mais, mas",
+   "words": [
+    {
+     "start": 122.58,
+     "end": 122.74,
+     "word": " já",
+     "p": 0.978
+    },
+    {
+     "start": 122.74,
+     "end": 123.04,
+     "word": " chega",
+     "p": 1.0
+    },
+    {
+     "start": 123.04,
+     "end": 123.9,
+     "word": " ansioso,",
+     "p": 0.999
+    },
+    {
+     "start": 123.98,
+     "end": 124.66,
+     "word": " querendo",
+     "p": 1.0
+    },
+    {
+     "start": 124.66,
+     "end": 125.5,
+     "word": " ver",
+     "p": 0.999
+    },
+    {
+     "start": 125.5,
+     "end": 125.78,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 125.78,
+     "end": 126.02,
+     "word": " passo",
+     "p": 1.0
+    },
+    {
+     "start": 126.02,
+     "end": 126.18,
+     "word": " a",
+     "p": 0.986
+    },
+    {
+     "start": 126.18,
+     "end": 126.42,
+     "word": " passo",
+     "p": 1.0
+    },
+    {
+     "start": 126.42,
+     "end": 127.04,
+     "word": " prático,",
+     "p": 0.993
+    },
+    {
+     "start": 127.04,
+     "end": 127.18,
+     "word": " as",
+     "p": 0.999
+    },
+    {
+     "start": 127.18,
+     "end": 127.82,
+     "word": " receitas",
+     "p": 1.0
+    },
+    {
+     "start": 127.82,
+     "end": 127.96,
+     "word": " e",
+     "p": 0.997
+    },
+    {
+     "start": 127.96,
+     "end": 128.08,
+     "word": " tudo",
+     "p": 1.0
+    },
+    {
+     "start": 128.08,
+     "end": 128.34,
+     "word": " mais,",
+     "p": 0.999
+    },
+    {
+     "start": 128.56,
+     "end": 129.0,
+     "word": " mas",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 129.0,
+   "end": 140.88,
+   "text": "essa parte introdutória é bem rápida e ela dá uma base muito legal para a gente",
+   "words": [
+    {
+     "start": 129.0,
+     "end": 129.26,
+     "word": " essa",
+     "p": 0.998
+    },
+    {
+     "start": 129.26,
+     "end": 129.58,
+     "word": " parte",
+     "p": 1.0
+    },
+    {
+     "start": 129.58,
+     "end": 130.36,
+     "word": " introdutória",
+     "p": 0.988
+    },
+    {
+     "start": 130.36,
+     "end": 130.62,
+     "word": " é",
+     "p": 0.772
+    },
+    {
+     "start": 130.62,
+     "end": 130.88,
+     "word": " bem",
+     "p": 1.0
+    },
+    {
+     "start": 130.88,
+     "end": 131.52,
+     "word": " rápida",
+     "p": 1.0
+    },
+    {
+     "start": 131.52,
+     "end": 132.32,
+     "word": " e",
+     "p": 0.902
+    },
+    {
+     "start": 132.32,
+     "end": 132.58,
+     "word": " ela",
+     "p": 0.984
+    },
+    {
+     "start": 132.58,
+     "end": 132.82,
+     "word": " dá",
+     "p": 0.999
+    },
+    {
+     "start": 132.82,
+     "end": 132.96,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 132.96,
+     "end": 133.34,
+     "word": " base",
+     "p": 1.0
+    },
+    {
+     "start": 133.34,
+     "end": 133.68,
+     "word": " muito",
+     "p": 0.999
+    },
+    {
+     "start": 133.68,
+     "end": 134.04,
+     "word": " legal",
+     "p": 0.999
+    },
+    {
+     "start": 134.04,
+     "end": 136.54,
+     "word": " para",
+     "p": 0.662
+    },
+    {
+     "start": 136.54,
+     "end": 136.54,
+     "word": " a",
+     "p": 0.998
+    },
+    {
+     "start": 136.54,
+     "end": 140.88,
+     "word": " gente",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 140.88,
+   "end": 142.4,
+   "text": "conseguir ter bons resultados.",
+   "words": [
+    {
+     "start": 140.88,
+     "end": 141.3,
+     "word": " conseguir",
+     "p": 0.999
+    },
+    {
+     "start": 141.3,
+     "end": 141.68,
+     "word": " ter",
+     "p": 0.998
+    },
+    {
+     "start": 141.68,
+     "end": 142.04,
+     "word": " bons",
+     "p": 1.0
+    },
+    {
+     "start": 142.04,
+     "end": 142.4,
+     "word": " resultados.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 147.60000000000002,
+   "end": 151.2,
+   "text": "Uma coisa importante que eu sempre falo em todos os cursos",
+   "words": [
+    {
+     "start": 147.60000000000002,
+     "end": 148.24,
+     "word": " Uma",
+     "p": 0.77
+    },
+    {
+     "start": 148.24,
+     "end": 148.56,
+     "word": " coisa",
+     "p": 1.0
+    },
+    {
+     "start": 148.56,
+     "end": 149.08,
+     "word": " importante",
+     "p": 0.998
+    },
+    {
+     "start": 149.08,
+     "end": 149.54,
+     "word": " que",
+     "p": 0.945
+    },
+    {
+     "start": 149.54,
+     "end": 149.64,
+     "word": " eu",
+     "p": 0.995
+    },
+    {
+     "start": 149.64,
+     "end": 149.82,
+     "word": " sempre",
+     "p": 1.0
+    },
+    {
+     "start": 149.82,
+     "end": 150.34,
+     "word": " falo",
+     "p": 1.0
+    },
+    {
+     "start": 150.34,
+     "end": 150.4,
+     "word": " em",
+     "p": 0.991
+    },
+    {
+     "start": 150.4,
+     "end": 150.58,
+     "word": " todos",
+     "p": 0.999
+    },
+    {
+     "start": 150.58,
+     "end": 150.76,
+     "word": " os",
+     "p": 1.0
+    },
+    {
+     "start": 150.76,
+     "end": 151.2,
+     "word": " cursos",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 151.2,
+   "end": 153.52,
+   "text": "Mas aqui a gente está trabalhando com pigmento",
+   "words": [
+    {
+     "start": 151.2,
+     "end": 151.34,
+     "word": " Mas",
+     "p": 0.045
+    },
+    {
+     "start": 151.34,
+     "end": 151.6,
+     "word": " aqui",
+     "p": 0.997
+    },
+    {
+     "start": 151.6,
+     "end": 151.84,
+     "word": " a",
+     "p": 0.99
+    },
+    {
+     "start": 151.84,
+     "end": 151.98,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 151.98,
+     "end": 152.16,
+     "word": " está",
+     "p": 0.926
+    },
+    {
+     "start": 152.16,
+     "end": 152.56,
+     "word": " trabalhando",
+     "p": 1.0
+    },
+    {
+     "start": 152.56,
+     "end": 152.76,
+     "word": " com",
+     "p": 0.998
+    },
+    {
+     "start": 152.76,
+     "end": 153.52,
+     "word": " pigmento",
+     "p": 0.988
+    }
+   ]
+  },
+  {
+   "start": 153.52,
+   "end": 160.9,
+   "text": "Então, uma coisa importante que eu sempre falo em todos os cursos é",
+   "words": [
+    {
+     "start": 153.52,
+     "end": 154.2,
+     "word": " Então,",
+     "p": 0.96
+    },
+    {
+     "start": 154.26,
+     "end": 155.44,
+     "word": " uma",
+     "p": 0.659
+    },
+    {
+     "start": 155.44,
+     "end": 158.22,
+     "word": " coisa",
+     "p": 1.0
+    },
+    {
+     "start": 158.22,
+     "end": 158.66,
+     "word": " importante",
+     "p": 1.0
+    },
+    {
+     "start": 158.66,
+     "end": 158.98,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 158.98,
+     "end": 159.04,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 159.04,
+     "end": 159.24,
+     "word": " sempre",
+     "p": 1.0
+    },
+    {
+     "start": 159.24,
+     "end": 159.82,
+     "word": " falo",
+     "p": 1.0
+    },
+    {
+     "start": 159.82,
+     "end": 159.92,
+     "word": " em",
+     "p": 0.995
+    },
+    {
+     "start": 159.92,
+     "end": 160.06,
+     "word": " todos",
+     "p": 1.0
+    },
+    {
+     "start": 160.06,
+     "end": 160.28,
+     "word": " os",
+     "p": 1.0
+    },
+    {
+     "start": 160.28,
+     "end": 160.72,
+     "word": " cursos",
+     "p": 1.0
+    },
+    {
+     "start": 160.72,
+     "end": 160.9,
+     "word": " é",
+     "p": 0.617
+    }
+   ]
+  },
+  {
+   "start": 160.9,
+   "end": 162.62,
+   "text": "Começa fazendo pouca quantidade",
+   "words": [
+    {
+     "start": 160.9,
+     "end": 161.36,
+     "word": " Começa",
+     "p": 0.979
+    },
+    {
+     "start": 161.36,
+     "end": 161.7,
+     "word": " fazendo",
+     "p": 1.0
+    },
+    {
+     "start": 161.7,
+     "end": 162.3,
+     "word": " pouca",
+     "p": 1.0
+    },
+    {
+     "start": 162.3,
+     "end": 162.62,
+     "word": " quantidade",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 162.62,
+   "end": 167.92,
+   "text": "A gente está experimentando, testando, fazendo as coisas muitas vezes pela primeira vez",
+   "words": [
+    {
+     "start": 162.62,
+     "end": 163.44,
+     "word": " A",
+     "p": 0.986
+    },
+    {
+     "start": 163.44,
+     "end": 163.82,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 163.82,
+     "end": 164.12,
+     "word": " está",
+     "p": 0.999
+    },
+    {
+     "start": 164.12,
+     "end": 165.02,
+     "word": " experimentando,",
+     "p": 1.0
+    },
+    {
+     "start": 165.02,
+     "end": 165.62,
+     "word": " testando,",
+     "p": 1.0
+    },
+    {
+     "start": 165.64,
+     "end": 165.92,
+     "word": " fazendo",
+     "p": 1.0
+    },
+    {
+     "start": 165.92,
+     "end": 166.1,
+     "word": " as",
+     "p": 1.0
+    },
+    {
+     "start": 166.1,
+     "end": 166.38,
+     "word": " coisas",
+     "p": 1.0
+    },
+    {
+     "start": 166.38,
+     "end": 166.68,
+     "word": " muitas",
+     "p": 0.904
+    },
+    {
+     "start": 166.68,
+     "end": 167.06,
+     "word": " vezes",
+     "p": 1.0
+    },
+    {
+     "start": 167.06,
+     "end": 167.3,
+     "word": " pela",
+     "p": 0.999
+    },
+    {
+     "start": 167.3,
+     "end": 167.58,
+     "word": " primeira",
+     "p": 1.0
+    },
+    {
+     "start": 167.58,
+     "end": 167.92,
+     "word": " vez",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 167.92,
+   "end": 172.9,
+   "text": "Então, o interessante é a gente realmente começar fazendo pouquinho",
+   "words": [
+    {
+     "start": 167.92,
+     "end": 168.84,
+     "word": " Então,",
+     "p": 1.0
+    },
+    {
+     "start": 168.94,
+     "end": 169.16,
+     "word": " o",
+     "p": 0.874
+    },
+    {
+     "start": 169.16,
+     "end": 169.66,
+     "word": " interessante",
+     "p": 0.999
+    },
+    {
+     "start": 169.66,
+     "end": 170.08,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 170.08,
+     "end": 170.14,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 170.14,
+     "end": 170.54,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 170.54,
+     "end": 171.66,
+     "word": " realmente",
+     "p": 0.996
+    },
+    {
+     "start": 171.66,
+     "end": 172.18,
+     "word": " começar",
+     "p": 1.0
+    },
+    {
+     "start": 172.18,
+     "end": 172.58,
+     "word": " fazendo",
+     "p": 0.998
+    },
+    {
+     "start": 172.58,
+     "end": 172.9,
+     "word": " pouquinho",
+     "p": 0.551
+    }
+   ]
+  },
+  {
+   "start": 172.9,
+   "end": 183.42,
+   "text": "Aqui a gente está trabalhando com pigmentos, então vocês vão ver que uma pequena quantidade a mais ou a menos pode fazer uma super diferença, pode mudar a cor.",
+   "words": [
+    {
+     "start": 172.9,
+     "end": 173.38,
+     "word": " Aqui",
+     "p": 0.444
+    },
+    {
+     "start": 173.38,
+     "end": 173.76,
+     "word": " a",
+     "p": 0.888
+    },
+    {
+     "start": 173.76,
+     "end": 173.88,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 173.88,
+     "end": 174.06,
+     "word": " está",
+     "p": 0.94
+    },
+    {
+     "start": 174.06,
+     "end": 174.54,
+     "word": " trabalhando",
+     "p": 1.0
+    },
+    {
+     "start": 174.54,
+     "end": 174.76,
+     "word": " com",
+     "p": 0.995
+    },
+    {
+     "start": 174.76,
+     "end": 175.56,
+     "word": " pigmentos,",
+     "p": 0.998
+    },
+    {
+     "start": 175.56,
+     "end": 176.14,
+     "word": " então",
+     "p": 0.991
+    },
+    {
+     "start": 176.14,
+     "end": 176.4,
+     "word": " vocês",
+     "p": 0.977
+    },
+    {
+     "start": 176.4,
+     "end": 176.58,
+     "word": " vão",
+     "p": 0.998
+    },
+    {
+     "start": 176.58,
+     "end": 176.74,
+     "word": " ver",
+     "p": 1.0
+    },
+    {
+     "start": 176.74,
+     "end": 177.0,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 177.0,
+     "end": 177.66,
+     "word": " uma",
+     "p": 0.997
+    },
+    {
+     "start": 177.66,
+     "end": 178.3,
+     "word": " pequena",
+     "p": 1.0
+    },
+    {
+     "start": 178.3,
+     "end": 178.78,
+     "word": " quantidade",
+     "p": 0.999
+    },
+    {
+     "start": 178.78,
+     "end": 179.24,
+     "word": " a",
+     "p": 0.941
+    },
+    {
+     "start": 179.24,
+     "end": 179.46,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 179.46,
+     "end": 179.66,
+     "word": " ou",
+     "p": 1.0
+    },
+    {
+     "start": 179.66,
+     "end": 179.74,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 179.74,
+     "end": 180.08,
+     "word": " menos",
+     "p": 1.0
+    },
+    {
+     "start": 180.08,
+     "end": 180.4,
+     "word": " pode",
+     "p": 0.98
+    },
+    {
+     "start": 180.4,
+     "end": 180.76,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 180.76,
+     "end": 181.1,
+     "word": " uma",
+     "p": 0.999
+    },
+    {
+     "start": 181.1,
+     "end": 181.42,
+     "word": " super",
+     "p": 1.0
+    },
+    {
+     "start": 181.42,
+     "end": 181.88,
+     "word": " diferença,",
+     "p": 0.997
+    },
+    {
+     "start": 182.2,
+     "end": 182.44,
+     "word": " pode",
+     "p": 1.0
+    },
+    {
+     "start": 182.44,
+     "end": 182.9,
+     "word": " mudar",
+     "p": 1.0
+    },
+    {
+     "start": 182.9,
+     "end": 183.12,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 183.12,
+     "end": 183.42,
+     "word": " cor.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 183.76,
+   "end": 188.6,
+   "text": "Então, para a gente não se frustrar, eu recomendo que você sempre comece fazendo pouca quantidade.",
+   "words": [
+    {
+     "start": 183.76,
+     "end": 184.32,
+     "word": " Então,",
+     "p": 0.989
+    },
+    {
+     "start": 184.36,
+     "end": 184.48,
+     "word": " para",
+     "p": 0.971
+    },
+    {
+     "start": 184.48,
+     "end": 184.58,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 184.58,
+     "end": 184.7,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 184.7,
+     "end": 184.84,
+     "word": " não",
+     "p": 1.0
+    },
+    {
+     "start": 184.84,
+     "end": 185.0,
+     "word": " se",
+     "p": 1.0
+    },
+    {
+     "start": 185.0,
+     "end": 185.58,
+     "word": " frustrar,",
+     "p": 1.0
+    },
+    {
+     "start": 185.6,
+     "end": 185.72,
+     "word": " eu",
+     "p": 0.995
+    },
+    {
+     "start": 185.72,
+     "end": 186.06,
+     "word": " recomendo",
+     "p": 1.0
+    },
+    {
+     "start": 186.06,
+     "end": 186.22,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 186.22,
+     "end": 186.42,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 186.42,
+     "end": 186.72,
+     "word": " sempre",
+     "p": 0.999
+    },
+    {
+     "start": 186.72,
+     "end": 187.16,
+     "word": " comece",
+     "p": 1.0
+    },
+    {
+     "start": 187.16,
+     "end": 187.68,
+     "word": " fazendo",
+     "p": 1.0
+    },
+    {
+     "start": 187.68,
+     "end": 188.22,
+     "word": " pouca",
+     "p": 0.999
+    },
+    {
+     "start": 188.22,
+     "end": 188.6,
+     "word": " quantidade.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 200.67999999999998,
+   "end": 202.64,
+   "text": "vocês vão ver ao longo do curso",
+   "words": [
+    {
+     "start": 200.67999999999998,
+     "end": 201.2,
+     "word": " vocês",
+     "p": 0.058
+    },
+    {
+     "start": 201.2,
+     "end": 201.72,
+     "word": " vão",
+     "p": 0.989
+    },
+    {
+     "start": 201.72,
+     "end": 201.92,
+     "word": " ver",
+     "p": 0.995
+    },
+    {
+     "start": 201.92,
+     "end": 202.02,
+     "word": " ao",
+     "p": 0.927
+    },
+    {
+     "start": 202.02,
+     "end": 202.22,
+     "word": " longo",
+     "p": 1.0
+    },
+    {
+     "start": 202.22,
+     "end": 202.38,
+     "word": " do",
+     "p": 0.998
+    },
+    {
+     "start": 202.38,
+     "end": 202.64,
+     "word": " curso",
+     "p": 0.994
+    }
+   ]
+  },
+  {
+   "start": 202.64,
+   "end": 204.94,
+   "text": "também que algumas coisas de cor",
+   "words": [
+    {
+     "start": 202.64,
+     "end": 202.98,
+     "word": " também",
+     "p": 0.894
+    },
+    {
+     "start": 202.98,
+     "end": 203.26,
+     "word": " que",
+     "p": 0.967
+    },
+    {
+     "start": 203.26,
+     "end": 204.0,
+     "word": " algumas",
+     "p": 0.993
+    },
+    {
+     "start": 204.0,
+     "end": 204.42,
+     "word": " coisas",
+     "p": 0.998
+    },
+    {
+     "start": 204.42,
+     "end": 204.68,
+     "word": " de",
+     "p": 0.964
+    },
+    {
+     "start": 204.68,
+     "end": 204.94,
+     "word": " cor",
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "start": 204.94,
+   "end": 206.78,
+   "text": "a gente consegue alterar",
+   "words": [
+    {
+     "start": 204.94,
+     "end": 205.16,
+     "word": " a",
+     "p": 0.892
+    },
+    {
+     "start": 205.16,
+     "end": 205.28,
+     "word": " gente",
+     "p": 0.999
+    },
+    {
+     "start": 205.28,
+     "end": 205.82,
+     "word": " consegue",
+     "p": 0.998
+    },
+    {
+     "start": 205.82,
+     "end": 206.78,
+     "word": " alterar",
+     "p": 0.991
+    }
+   ]
+  },
+  {
+   "start": 206.78,
+   "end": 209.26,
+   "text": "principalmente quando a gente está falando",
+   "words": [
+    {
+     "start": 206.78,
+     "end": 207.22,
+     "word": " principalmente",
+     "p": 0.769
+    },
+    {
+     "start": 207.22,
+     "end": 208.44,
+     "word": " quando",
+     "p": 0.685
+    },
+    {
+     "start": 208.44,
+     "end": 208.7,
+     "word": " a",
+     "p": 0.98
+    },
+    {
+     "start": 208.7,
+     "end": 208.8,
+     "word": " gente",
+     "p": 0.999
+    },
+    {
+     "start": 208.8,
+     "end": 208.98,
+     "word": " está",
+     "p": 0.858
+    },
+    {
+     "start": 208.98,
+     "end": 209.26,
+     "word": " falando",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 209.26,
+   "end": 212.54,
+   "text": "a cor ficou um pouco mais fraca",
+   "words": [
+    {
+     "start": 209.26,
+     "end": 209.5,
+     "word": " a",
+     "p": 0.479
+    },
+    {
+     "start": 209.5,
+     "end": 209.76,
+     "word": " cor",
+     "p": 0.196
+    },
+    {
+     "start": 209.76,
+     "end": 211.44,
+     "word": " ficou",
+     "p": 0.899
+    },
+    {
+     "start": 211.44,
+     "end": 211.76,
+     "word": " um",
+     "p": 0.994
+    },
+    {
+     "start": 211.76,
+     "end": 211.88,
+     "word": " pouco",
+     "p": 1.0
+    },
+    {
+     "start": 211.88,
+     "end": 212.1,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 212.1,
+     "end": 212.54,
+     "word": " fraca",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 212.54,
+   "end": 213.32,
+   "text": "do que eu gostaria",
+   "words": [
+    {
+     "start": 212.54,
+     "end": 212.74,
+     "word": " do",
+     "p": 0.996
+    },
+    {
+     "start": 212.74,
+     "end": 212.82,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 212.82,
+     "end": 212.9,
+     "word": " eu",
+     "p": 0.991
+    },
+    {
+     "start": 212.9,
+     "end": 213.32,
+     "word": " gostaria",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 213.32,
+   "end": 216.42,
+   "text": "você consegue na maior parte das vezes",
+   "words": [
+    {
+     "start": 213.32,
+     "end": 213.6,
+     "word": " você",
+     "p": 0.817
+    },
+    {
+     "start": 213.6,
+     "end": 214.12,
+     "word": " consegue",
+     "p": 1.0
+    },
+    {
+     "start": 214.12,
+     "end": 215.16,
+     "word": " na",
+     "p": 0.972
+    },
+    {
+     "start": 215.16,
+     "end": 215.7,
+     "word": " maior",
+     "p": 0.999
+    },
+    {
+     "start": 215.7,
+     "end": 216.0,
+     "word": " parte",
+     "p": 1.0
+    },
+    {
+     "start": 216.0,
+     "end": 216.2,
+     "word": " das",
+     "p": 0.986
+    },
+    {
+     "start": 216.2,
+     "end": 216.42,
+     "word": " vezes",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 216.42,
+   "end": 217.38,
+   "text": "adicionar mais cor",
+   "words": [
+    {
+     "start": 216.42,
+     "end": 216.96,
+     "word": " adicionar",
+     "p": 0.997
+    },
+    {
+     "start": 216.96,
+     "end": 217.16,
+     "word": " mais",
+     "p": 0.999
+    },
+    {
+     "start": 217.16,
+     "end": 217.38,
+     "word": " cor",
+     "p": 0.615
+    }
+   ]
+  },
+  {
+   "start": 217.38,
+   "end": 219.02,
+   "text": "O que não dá é o contrário, né?",
+   "words": [
+    {
+     "start": 217.38,
+     "end": 217.44,
+     "word": " O",
+     "p": 0.206
+    },
+    {
+     "start": 217.44,
+     "end": 217.66,
+     "word": " que",
+     "p": 0.989
+    },
+    {
+     "start": 217.66,
+     "end": 217.84,
+     "word": " não",
+     "p": 0.996
+    },
+    {
+     "start": 217.84,
+     "end": 218.04,
+     "word": " dá",
+     "p": 0.994
+    },
+    {
+     "start": 218.04,
+     "end": 218.16,
+     "word": " é",
+     "p": 0.983
+    },
+    {
+     "start": 218.16,
+     "end": 218.26,
+     "word": " o",
+     "p": 0.874
+    },
+    {
+     "start": 218.26,
+     "end": 218.86,
+     "word": " contrário,",
+     "p": 0.999
+    },
+    {
+     "start": 218.9,
+     "end": 219.02,
+     "word": " né?",
+     "p": 0.841
+    }
+   ]
+  },
+  {
+   "start": 219.06,
+   "end": 222.36,
+   "text": "Coloquei, ficou muito forte e aí você não consegue mais tirar,",
+   "words": [
+    {
+     "start": 219.06,
+     "end": 219.54,
+     "word": " Coloquei,",
+     "p": 0.985
+    },
+    {
+     "start": 219.58,
+     "end": 219.74,
+     "word": " ficou",
+     "p": 0.999
+    },
+    {
+     "start": 219.74,
+     "end": 219.96,
+     "word": " muito",
+     "p": 1.0
+    },
+    {
+     "start": 219.96,
+     "end": 220.48,
+     "word": " forte",
+     "p": 0.999
+    },
+    {
+     "start": 220.48,
+     "end": 221.14,
+     "word": " e",
+     "p": 0.458
+    },
+    {
+     "start": 221.14,
+     "end": 221.28,
+     "word": " aí",
+     "p": 0.989
+    },
+    {
+     "start": 221.28,
+     "end": 221.44,
+     "word": " você",
+     "p": 0.998
+    },
+    {
+     "start": 221.44,
+     "end": 221.54,
+     "word": " não",
+     "p": 1.0
+    },
+    {
+     "start": 221.54,
+     "end": 221.8,
+     "word": " consegue",
+     "p": 1.0
+    },
+    {
+     "start": 221.8,
+     "end": 222.04,
+     "word": " mais",
+     "p": 0.999
+    },
+    {
+     "start": 222.04,
+     "end": 222.36,
+     "word": " tirar,",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 222.56,
+   "end": 224.62,
+   "text": "mas colocar mais a gente sempre consegue.",
+   "words": [
+    {
+     "start": 222.56,
+     "end": 222.76,
+     "word": " mas",
+     "p": 0.998
+    },
+    {
+     "start": 222.76,
+     "end": 223.22,
+     "word": " colocar",
+     "p": 0.994
+    },
+    {
+     "start": 223.22,
+     "end": 223.6,
+     "word": " mais",
+     "p": 0.996
+    },
+    {
+     "start": 223.6,
+     "end": 223.8,
+     "word": " a",
+     "p": 0.988
+    },
+    {
+     "start": 223.8,
+     "end": 223.92,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 223.92,
+     "end": 224.16,
+     "word": " sempre",
+     "p": 1.0
+    },
+    {
+     "start": 224.16,
+     "end": 224.62,
+     "word": " consegue.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 224.92,
+   "end": 228.62,
+   "text": "Então, é sempre melhor errar para menos, né?",
+   "words": [
+    {
+     "start": 224.92,
+     "end": 225.4,
+     "word": " Então,",
+     "p": 0.999
+    },
+    {
+     "start": 225.52,
+     "end": 226.22,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 226.22,
+     "end": 226.44,
+     "word": " sempre",
+     "p": 1.0
+    },
+    {
+     "start": 226.44,
+     "end": 226.76,
+     "word": " melhor",
+     "p": 1.0
+    },
+    {
+     "start": 226.76,
+     "end": 227.38,
+     "word": " errar",
+     "p": 1.0
+    },
+    {
+     "start": 227.38,
+     "end": 227.76,
+     "word": " para",
+     "p": 0.685
+    },
+    {
+     "start": 227.76,
+     "end": 228.24,
+     "word": " menos,",
+     "p": 1.0
+    },
+    {
+     "start": 228.38,
+     "end": 228.62,
+     "word": " né?",
+     "p": 0.891
+    }
+   ]
+  },
+  {
+   "start": 228.92,
+   "end": 231.36,
+   "text": "Pecar para menos do que para mais nesse caso.",
+   "words": [
+    {
+     "start": 228.92,
+     "end": 229.4,
+     "word": " Pecar",
+     "p": 0.989
+    },
+    {
+     "start": 229.4,
+     "end": 229.62,
+     "word": " para",
+     "p": 1.0
+    },
+    {
+     "start": 229.62,
+     "end": 230.0,
+     "word": " menos",
+     "p": 1.0
+    },
+    {
+     "start": 230.0,
+     "end": 230.18,
+     "word": " do",
+     "p": 0.998
+    },
+    {
+     "start": 230.18,
+     "end": 230.34,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 230.34,
+     "end": 230.5,
+     "word": " para",
+     "p": 0.999
+    },
+    {
+     "start": 230.5,
+     "end": 230.84,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 230.84,
+     "end": 231.04,
+     "word": " nesse",
+     "p": 0.837
+    },
+    {
+     "start": 231.04,
+     "end": 231.36,
+     "word": " caso.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 237.0,
+   "end": 241.28,
+   "text": "E a minha última dica para aproveitar esse curso da melhor forma possível",
+   "words": [
+    {
+     "start": 237.0,
+     "end": 237.48,
+     "word": " E",
+     "p": 0.996
+    },
+    {
+     "start": 237.48,
+     "end": 237.6,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 237.6,
+     "end": 237.74,
+     "word": " minha",
+     "p": 1.0
+    },
+    {
+     "start": 237.74,
+     "end": 238.0,
+     "word": " última",
+     "p": 1.0
+    },
+    {
+     "start": 238.0,
+     "end": 238.44,
+     "word": " dica",
+     "p": 1.0
+    },
+    {
+     "start": 238.44,
+     "end": 238.64,
+     "word": " para",
+     "p": 0.997
+    },
+    {
+     "start": 238.64,
+     "end": 239.28,
+     "word": " aproveitar",
+     "p": 1.0
+    },
+    {
+     "start": 239.28,
+     "end": 239.56,
+     "word": " esse",
+     "p": 0.999
+    },
+    {
+     "start": 239.56,
+     "end": 239.92,
+     "word": " curso",
+     "p": 1.0
+    },
+    {
+     "start": 239.92,
+     "end": 240.3,
+     "word": " da",
+     "p": 1.0
+    },
+    {
+     "start": 240.3,
+     "end": 240.52,
+     "word": " melhor",
+     "p": 1.0
+    },
+    {
+     "start": 240.52,
+     "end": 240.84,
+     "word": " forma",
+     "p": 1.0
+    },
+    {
+     "start": 240.84,
+     "end": 241.28,
+     "word": " possível",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 241.28,
+   "end": 243.18,
+   "text": "é aproveitar...",
+   "words": [
+    {
+     "start": 241.28,
+     "end": 242.14,
+     "word": " é",
+     "p": 0.993
+    },
+    {
+     "start": 242.14,
+     "end": 243.18,
+     "word": " aproveitar...",
+     "p": 0.938
+    }
+   ]
+  },
+  {
+   "start": 247.38,
+   "end": 251.02,
+   "text": "E a minha última dica é que vocês aproveitem o processo.",
+   "words": [
+    {
+     "start": 247.38,
+     "end": 247.5,
+     "word": " E",
+     "p": 0.913
+    },
+    {
+     "start": 247.5,
+     "end": 247.62,
+     "word": " a",
+     "p": 0.989
+    },
+    {
+     "start": 247.62,
+     "end": 247.76,
+     "word": " minha",
+     "p": 0.999
+    },
+    {
+     "start": 247.76,
+     "end": 248.12,
+     "word": " última",
+     "p": 0.996
+    },
+    {
+     "start": 248.12,
+     "end": 248.62,
+     "word": " dica",
+     "p": 1.0
+    },
+    {
+     "start": 248.62,
+     "end": 248.94,
+     "word": " é",
+     "p": 0.982
+    },
+    {
+     "start": 248.94,
+     "end": 249.06,
+     "word": " que",
+     "p": 0.983
+    },
+    {
+     "start": 249.06,
+     "end": 249.46,
+     "word": " vocês",
+     "p": 0.989
+    },
+    {
+     "start": 249.46,
+     "end": 250.58,
+     "word": " aproveitem",
+     "p": 0.998
+    },
+    {
+     "start": 250.58,
+     "end": 250.68,
+     "word": " o",
+     "p": 0.999
+    },
+    {
+     "start": 250.68,
+     "end": 251.02,
+     "word": " processo.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 255.82000000000002,
+   "end": 261.64,
+   "text": "Não tenham medo de errar, de experimentar, de fazer de novo, de refazer.",
+   "words": [
+    {
+     "start": 255.82000000000002,
+     "end": 256.42,
+     "word": " Não",
+     "p": 0.983
+    },
+    {
+     "start": 256.42,
+     "end": 256.8,
+     "word": " tenham",
+     "p": 0.992
+    },
+    {
+     "start": 256.8,
+     "end": 257.0,
+     "word": " medo",
+     "p": 1.0
+    },
+    {
+     "start": 257.0,
+     "end": 257.42,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 257.42,
+     "end": 258.38,
+     "word": " errar,",
+     "p": 0.988
+    },
+    {
+     "start": 258.42,
+     "end": 258.6,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 258.6,
+     "end": 259.5,
+     "word": " experimentar,",
+     "p": 1.0
+    },
+    {
+     "start": 259.5,
+     "end": 260.0,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 260.0,
+     "end": 260.36,
+     "word": " fazer",
+     "p": 0.999
+    },
+    {
+     "start": 260.36,
+     "end": 260.56,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 260.56,
+     "end": 260.82,
+     "word": " novo,",
+     "p": 1.0
+    },
+    {
+     "start": 260.92,
+     "end": 261.0,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 261.0,
+     "end": 261.64,
+     "word": " refazer.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 265.06,
+   "end": 267.9,
+   "text": "E a minha última dica é aproveitem o processo.",
+   "words": [
+    {
+     "start": 265.06,
+     "end": 265.66,
+     "word": " E",
+     "p": 0.993
+    },
+    {
+     "start": 265.66,
+     "end": 265.8,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 265.8,
+     "end": 265.9,
+     "word": " minha",
+     "p": 1.0
+    },
+    {
+     "start": 265.9,
+     "end": 266.2,
+     "word": " última",
+     "p": 0.999
+    },
+    {
+     "start": 266.2,
+     "end": 266.56,
+     "word": " dica",
+     "p": 1.0
+    },
+    {
+     "start": 266.56,
+     "end": 266.8,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 266.8,
+     "end": 267.5,
+     "word": " aproveitem",
+     "p": 0.985
+    },
+    {
+     "start": 267.5,
+     "end": 267.58,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 267.58,
+     "end": 267.9,
+     "word": " processo.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 268.36,
+   "end": 270.46,
+   "text": "Não tenham medo de experimentar.",
+   "words": [
+    {
+     "start": 268.36,
+     "end": 268.96,
+     "word": " Não",
+     "p": 1.0
+    },
+    {
+     "start": 268.96,
+     "end": 269.26,
+     "word": " tenham",
+     "p": 0.999
+    },
+    {
+     "start": 269.26,
+     "end": 269.42,
+     "word": " medo",
+     "p": 1.0
+    },
+    {
+     "start": 269.42,
+     "end": 269.72,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 269.72,
+     "end": 270.46,
+     "word": " experimentar.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 270.8,
+   "end": 275.38,
+   "text": "Eu acho que uma das coisas mais incríveis da cosmética natural é justamente isso.",
+   "words": [
+    {
+     "start": 270.8,
+     "end": 271.1,
+     "word": " Eu",
+     "p": 0.997
+    },
+    {
+     "start": 271.1,
+     "end": 271.28,
+     "word": " acho",
+     "p": 1.0
+    },
+    {
+     "start": 271.28,
+     "end": 271.48,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 271.48,
+     "end": 271.62,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 271.62,
+     "end": 271.78,
+     "word": " das",
+     "p": 1.0
+    },
+    {
+     "start": 271.78,
+     "end": 272.06,
+     "word": " coisas",
+     "p": 1.0
+    },
+    {
+     "start": 272.06,
+     "end": 272.38,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 272.38,
+     "end": 272.98,
+     "word": " incríveis",
+     "p": 1.0
+    },
+    {
+     "start": 272.98,
+     "end": 273.26,
+     "word": " da",
+     "p": 1.0
+    },
+    {
+     "start": 273.26,
+     "end": 273.76,
+     "word": " cosmética",
+     "p": 0.975
+    },
+    {
+     "start": 273.76,
+     "end": 274.04,
+     "word": " natural",
+     "p": 1.0
+    },
+    {
+     "start": 274.04,
+     "end": 274.46,
+     "word": " é",
+     "p": 0.998
+    },
+    {
+     "start": 274.46,
+     "end": 274.8,
+     "word": " justamente",
+     "p": 1.0
+    },
+    {
+     "start": 274.8,
+     "end": 275.38,
+     "word": " isso.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 275.38,
+   "end": 283.88,
+   "text": "a gente virar esse alquimista ali, experimentando as fórmulas e testando e fazendo de novo",
+   "words": [
+    {
+     "start": 275.38,
+     "end": 275.48,
+     "word": " a",
+     "p": 0.457
+    },
+    {
+     "start": 275.48,
+     "end": 275.74,
+     "word": " gente",
+     "p": 0.998
+    },
+    {
+     "start": 275.74,
+     "end": 277.82,
+     "word": " virar",
+     "p": 0.966
+    },
+    {
+     "start": 277.82,
+     "end": 278.12,
+     "word": " esse",
+     "p": 0.978
+    },
+    {
+     "start": 278.12,
+     "end": 279.0,
+     "word": " alquimista",
+     "p": 0.999
+    },
+    {
+     "start": 279.0,
+     "end": 279.3,
+     "word": " ali,",
+     "p": 0.953
+    },
+    {
+     "start": 279.44,
+     "end": 281.2,
+     "word": " experimentando",
+     "p": 0.999
+    },
+    {
+     "start": 281.2,
+     "end": 281.4,
+     "word": " as",
+     "p": 0.998
+    },
+    {
+     "start": 281.4,
+     "end": 282.12,
+     "word": " fórmulas",
+     "p": 0.994
+    },
+    {
+     "start": 282.12,
+     "end": 282.26,
+     "word": " e",
+     "p": 0.536
+    },
+    {
+     "start": 282.26,
+     "end": 282.76,
+     "word": " testando",
+     "p": 0.999
+    },
+    {
+     "start": 282.76,
+     "end": 283.08,
+     "word": " e",
+     "p": 0.607
+    },
+    {
+     "start": 283.08,
+     "end": 283.3,
+     "word": " fazendo",
+     "p": 0.997
+    },
+    {
+     "start": 283.3,
+     "end": 283.58,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 283.58,
+     "end": 283.88,
+     "word": " novo",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 283.88,
+   "end": 286.9,
+   "text": "e modificando as coisas que a gente não gostou.",
+   "words": [
+    {
+     "start": 283.88,
+     "end": 284.4,
+     "word": " e",
+     "p": 0.717
+    },
+    {
+     "start": 284.4,
+     "end": 285.2,
+     "word": " modificando",
+     "p": 1.0
+    },
+    {
+     "start": 285.2,
+     "end": 285.34,
+     "word": " as",
+     "p": 0.999
+    },
+    {
+     "start": 285.34,
+     "end": 285.6,
+     "word": " coisas",
+     "p": 1.0
+    },
+    {
+     "start": 285.6,
+     "end": 285.9,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 285.9,
+     "end": 286.0,
+     "word": " a",
+     "p": 0.995
+    },
+    {
+     "start": 286.0,
+     "end": 286.18,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 286.18,
+     "end": 286.36,
+     "word": " não",
+     "p": 0.999
+    },
+    {
+     "start": 286.36,
+     "end": 286.9,
+     "word": " gostou.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 287.5,
+   "end": 297.88,
+   "text": "Então, geralmente a gente começa seguindo uma fórmula já pronta",
+   "words": [
+    {
+     "start": 287.5,
+     "end": 287.86,
+     "word": " Então,",
+     "p": 0.666
+    },
+    {
+     "start": 287.88,
+     "end": 294.72,
+     "word": " geralmente",
+     "p": 0.997
+    },
+    {
+     "start": 294.72,
+     "end": 294.92,
+     "word": " a",
+     "p": 0.835
+    },
+    {
+     "start": 294.92,
+     "end": 295.08,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 295.08,
+     "end": 295.48,
+     "word": " começa",
+     "p": 1.0
+    },
+    {
+     "start": 295.48,
+     "end": 296.4,
+     "word": " seguindo",
+     "p": 0.999
+    },
+    {
+     "start": 296.4,
+     "end": 296.58,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 296.58,
+     "end": 297.2,
+     "word": " fórmula",
+     "p": 1.0
+    },
+    {
+     "start": 297.2,
+     "end": 297.4,
+     "word": " já",
+     "p": 0.999
+    },
+    {
+     "start": 297.4,
+     "end": 297.88,
+     "word": " pronta",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 297.88,
+   "end": 312.22,
+   "text": "e aí aos pouquinhos a gente vai fazendo as nossas próprias transformações",
+   "words": [
+    {
+     "start": 297.88,
+     "end": 298.2,
+     "word": " e",
+     "p": 0.286
+    },
+    {
+     "start": 298.2,
+     "end": 298.7,
+     "word": " aí",
+     "p": 0.811
+    },
+    {
+     "start": 298.7,
+     "end": 298.88,
+     "word": " aos",
+     "p": 0.905
+    },
+    {
+     "start": 298.88,
+     "end": 299.5,
+     "word": " pouquinhos",
+     "p": 0.991
+    },
+    {
+     "start": 299.5,
+     "end": 299.66,
+     "word": " a",
+     "p": 0.975
+    },
+    {
+     "start": 299.66,
+     "end": 299.8,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 299.8,
+     "end": 300.18,
+     "word": " vai",
+     "p": 0.998
+    },
+    {
+     "start": 300.18,
+     "end": 309.28,
+     "word": " fazendo",
+     "p": 0.611
+    },
+    {
+     "start": 309.28,
+     "end": 310.1,
+     "word": " as",
+     "p": 0.993
+    },
+    {
+     "start": 310.1,
+     "end": 310.32,
+     "word": " nossas",
+     "p": 0.999
+    },
+    {
+     "start": 310.32,
+     "end": 310.94,
+     "word": " próprias",
+     "p": 0.999
+    },
+    {
+     "start": 310.94,
+     "end": 312.22,
+     "word": " transformações",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 312.22,
+   "end": 316.1,
+   "text": "e criando as nossas alquimias com a nossa cara, do nosso jeito",
+   "words": [
+    {
+     "start": 312.22,
+     "end": 312.58,
+     "word": " e",
+     "p": 0.905
+    },
+    {
+     "start": 312.58,
+     "end": 312.92,
+     "word": " criando",
+     "p": 1.0
+    },
+    {
+     "start": 312.92,
+     "end": 313.06,
+     "word": " as",
+     "p": 0.995
+    },
+    {
+     "start": 313.06,
+     "end": 313.48,
+     "word": " nossas",
+     "p": 0.999
+    },
+    {
+     "start": 313.48,
+     "end": 314.26,
+     "word": " alquimias",
+     "p": 0.995
+    },
+    {
+     "start": 314.26,
+     "end": 314.52,
+     "word": " com",
+     "p": 0.987
+    },
+    {
+     "start": 314.52,
+     "end": 314.54,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 314.54,
+     "end": 314.78,
+     "word": " nossa",
+     "p": 1.0
+    },
+    {
+     "start": 314.78,
+     "end": 315.22,
+     "word": " cara,",
+     "p": 0.999
+    },
+    {
+     "start": 315.38,
+     "end": 315.48,
+     "word": " do",
+     "p": 0.99
+    },
+    {
+     "start": 315.48,
+     "end": 315.7,
+     "word": " nosso",
+     "p": 1.0
+    },
+    {
+     "start": 315.7,
+     "end": 316.1,
+     "word": " jeito",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 321.1,
+   "end": 325.2,
+   "text": "e que servem para o que a gente está querendo naquele momento.",
+   "words": [
+    {
+     "start": 321.1,
+     "end": 321.74,
+     "word": " e",
+     "p": 0.304
+    },
+    {
+     "start": 321.74,
+     "end": 322.38,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 322.38,
+     "end": 323.16,
+     "word": " servem",
+     "p": 1.0
+    },
+    {
+     "start": 323.16,
+     "end": 323.36,
+     "word": " para",
+     "p": 0.907
+    },
+    {
+     "start": 323.36,
+     "end": 323.54,
+     "word": " o",
+     "p": 0.998
+    },
+    {
+     "start": 323.54,
+     "end": 323.72,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 323.72,
+     "end": 323.8,
+     "word": " a",
+     "p": 0.998
+    },
+    {
+     "start": 323.8,
+     "end": 323.88,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 323.88,
+     "end": 324.14,
+     "word": " está",
+     "p": 0.989
+    },
+    {
+     "start": 324.14,
+     "end": 324.54,
+     "word": " querendo",
+     "p": 0.999
+    },
+    {
+     "start": 324.54,
+     "end": 324.88,
+     "word": " naquele",
+     "p": 0.999
+    },
+    {
+     "start": 324.88,
+     "end": 325.2,
+     "word": " momento.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 325.2,
+   "end": 330.9,
+   "text": "Então, essa é a graça, aproveitem o processo, não tenham medo de experimentar sempre.",
+   "words": [
+    {
+     "start": 325.2,
+     "end": 325.42,
+     "word": " Então,",
+     "p": 0.613
+    },
+    {
+     "start": 325.64,
+     "end": 326.2,
+     "word": " essa",
+     "p": 0.999
+    },
+    {
+     "start": 326.2,
+     "end": 326.32,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 326.32,
+     "end": 326.42,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 326.42,
+     "end": 326.88,
+     "word": " graça,",
+     "p": 0.999
+    },
+    {
+     "start": 326.88,
+     "end": 327.54,
+     "word": " aproveitem",
+     "p": 1.0
+    },
+    {
+     "start": 327.54,
+     "end": 327.62,
+     "word": " o",
+     "p": 0.999
+    },
+    {
+     "start": 327.62,
+     "end": 327.96,
+     "word": " processo,",
+     "p": 1.0
+    },
+    {
+     "start": 328.16,
+     "end": 328.34,
+     "word": " não",
+     "p": 1.0
+    },
+    {
+     "start": 328.34,
+     "end": 328.72,
+     "word": " tenham",
+     "p": 1.0
+    },
+    {
+     "start": 328.72,
+     "end": 328.96,
+     "word": " medo",
+     "p": 1.0
+    },
+    {
+     "start": 328.96,
+     "end": 329.72,
+     "word": " de",
+     "p": 0.996
+    },
+    {
+     "start": 329.72,
+     "end": 330.48,
+     "word": " experimentar",
+     "p": 1.0
+    },
+    {
+     "start": 330.48,
+     "end": 330.9,
+     "word": " sempre.",
+     "p": 0.548
+    }
+   ]
+  }
+ ]
+}

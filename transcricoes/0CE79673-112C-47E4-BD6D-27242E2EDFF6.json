@@ -1,0 +1,3812 @@
+{
+ "duration": 518.0786875,
+ "segments": [
+  {
+   "start": 12.799999999999999,
+   "end": 29.5,
+   "text": "Seja muito bem-vindo, seja muito bem-vinda, bem-vindo ao Carnaval Natural.",
+   "words": [
+    {
+     "start": 12.799999999999999,
+     "end": 13.54,
+     "word": " Seja",
+     "p": 0.963
+    },
+    {
+     "start": 13.54,
+     "end": 13.7,
+     "word": " muito",
+     "p": 0.999
+    },
+    {
+     "start": 13.7,
+     "end": 13.98,
+     "word": " bem",
+     "p": 0.999
+    },
+    {
+     "start": 13.98,
+     "end": 14.42,
+     "word": "-vindo,",
+     "p": 0.978
+    },
+    {
+     "start": 18.94,
+     "end": 18.94,
+     "word": " seja",
+     "p": 0.12
+    },
+    {
+     "start": 18.94,
+     "end": 27.06,
+     "word": " muito",
+     "p": 0.996
+    },
+    {
+     "start": 27.06,
+     "end": 27.36,
+     "word": " bem",
+     "p": 1.0
+    },
+    {
+     "start": 27.36,
+     "end": 27.8,
+     "word": "-vinda,",
+     "p": 0.844
+    },
+    {
+     "start": 27.8,
+     "end": 27.96,
+     "word": " bem",
+     "p": 0.972
+    },
+    {
+     "start": 27.96,
+     "end": 28.44,
+     "word": "-vindo",
+     "p": 1.0
+    },
+    {
+     "start": 28.44,
+     "end": 28.66,
+     "word": " ao",
+     "p": 0.99
+    },
+    {
+     "start": 28.66,
+     "end": 29.24,
+     "word": " Carnaval",
+     "p": 0.92
+    },
+    {
+     "start": 29.24,
+     "end": 29.5,
+     "word": " Natural.",
+     "p": 0.994
+    }
+   ]
+  },
+  {
+   "start": 29.5,
+   "end": 33.64,
+   "text": "Eu estou muito feliz com a sua escolha de embarcar nessa jornada comigo.",
+   "words": [
+    {
+     "start": 29.5,
+     "end": 30.1,
+     "word": " Eu",
+     "p": 0.6
+    },
+    {
+     "start": 30.1,
+     "end": 30.54,
+     "word": " estou",
+     "p": 0.866
+    },
+    {
+     "start": 30.54,
+     "end": 30.74,
+     "word": " muito",
+     "p": 0.994
+    },
+    {
+     "start": 30.74,
+     "end": 31.1,
+     "word": " feliz",
+     "p": 1.0
+    },
+    {
+     "start": 31.1,
+     "end": 31.34,
+     "word": " com",
+     "p": 0.994
+    },
+    {
+     "start": 31.34,
+     "end": 31.46,
+     "word": " a",
+     "p": 0.971
+    },
+    {
+     "start": 31.46,
+     "end": 31.58,
+     "word": " sua",
+     "p": 0.999
+    },
+    {
+     "start": 31.58,
+     "end": 32.08,
+     "word": " escolha",
+     "p": 1.0
+    },
+    {
+     "start": 32.08,
+     "end": 32.2,
+     "word": " de",
+     "p": 0.992
+    },
+    {
+     "start": 32.2,
+     "end": 32.68,
+     "word": " embarcar",
+     "p": 0.998
+    },
+    {
+     "start": 32.68,
+     "end": 32.88,
+     "word": " nessa",
+     "p": 0.97
+    },
+    {
+     "start": 32.88,
+     "end": 33.4,
+     "word": " jornada",
+     "p": 1.0
+    },
+    {
+     "start": 33.4,
+     "end": 33.64,
+     "word": " comigo.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 44.98,
+   "end": 51.36,
+   "text": "Se você chegou até aqui, provavelmente já sabe o quanto os glíteres convencionais podem ser danosos para o meio ambiente.",
+   "words": [
+    {
+     "start": 44.98,
+     "end": 45.54,
+     "word": " Se",
+     "p": 0.982
+    },
+    {
+     "start": 45.54,
+     "end": 45.74,
+     "word": " você",
+     "p": 0.998
+    },
+    {
+     "start": 45.74,
+     "end": 46.12,
+     "word": " chegou",
+     "p": 0.999
+    },
+    {
+     "start": 46.12,
+     "end": 46.34,
+     "word": " até",
+     "p": 0.997
+    },
+    {
+     "start": 46.34,
+     "end": 46.58,
+     "word": " aqui,",
+     "p": 0.999
+    },
+    {
+     "start": 46.68,
+     "end": 47.12,
+     "word": " provavelmente",
+     "p": 0.998
+    },
+    {
+     "start": 47.12,
+     "end": 47.42,
+     "word": " já",
+     "p": 0.996
+    },
+    {
+     "start": 47.42,
+     "end": 47.84,
+     "word": " sabe",
+     "p": 0.999
+    },
+    {
+     "start": 47.84,
+     "end": 48.02,
+     "word": " o",
+     "p": 0.986
+    },
+    {
+     "start": 48.02,
+     "end": 48.22,
+     "word": " quanto",
+     "p": 0.944
+    },
+    {
+     "start": 48.22,
+     "end": 48.42,
+     "word": " os",
+     "p": 0.981
+    },
+    {
+     "start": 48.42,
+     "end": 48.88,
+     "word": " glíteres",
+     "p": 0.915
+    },
+    {
+     "start": 48.88,
+     "end": 49.56,
+     "word": " convencionais",
+     "p": 0.999
+    },
+    {
+     "start": 49.56,
+     "end": 49.84,
+     "word": " podem",
+     "p": 0.998
+    },
+    {
+     "start": 49.84,
+     "end": 50.12,
+     "word": " ser",
+     "p": 0.996
+    },
+    {
+     "start": 50.12,
+     "end": 50.68,
+     "word": " danosos",
+     "p": 0.999
+    },
+    {
+     "start": 50.68,
+     "end": 50.88,
+     "word": " para",
+     "p": 0.95
+    },
+    {
+     "start": 50.88,
+     "end": 50.98,
+     "word": " o",
+     "p": 0.999
+    },
+    {
+     "start": 50.98,
+     "end": 51.08,
+     "word": " meio",
+     "p": 0.987
+    },
+    {
+     "start": 51.08,
+     "end": 51.36,
+     "word": " ambiente.",
+     "p": 0.997
+    }
+   ]
+  },
+  {
+   "start": 75.5,
+   "end": 79.3,
+   "text": "São milhões de pequenas partículas de plástico",
+   "words": [
+    {
+     "start": 75.5,
+     "end": 76.54,
+     "word": " São",
+     "p": 0.474
+    },
+    {
+     "start": 76.54,
+     "end": 77.1,
+     "word": " milhões",
+     "p": 0.995
+    },
+    {
+     "start": 77.1,
+     "end": 77.58,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 77.58,
+     "end": 78.1,
+     "word": " pequenas",
+     "p": 0.993
+    },
+    {
+     "start": 78.1,
+     "end": 78.8,
+     "word": " partículas",
+     "p": 1.0
+    },
+    {
+     "start": 78.8,
+     "end": 78.9,
+     "word": " de",
+     "p": 0.995
+    },
+    {
+     "start": 78.9,
+     "end": 79.3,
+     "word": " plástico",
+     "p": 0.994
+    }
+   ]
+  },
+  {
+   "start": 81.53999999999999,
+   "end": 88.5,
+   "text": "São milhões de pequenas partículas de plástico que acabam indo parar na natureza e demoram milhares de anos",
+   "words": [
+    {
+     "start": 81.53999999999999,
+     "end": 82.22,
+     "word": " São",
+     "p": 0.874
+    },
+    {
+     "start": 82.22,
+     "end": 82.52,
+     "word": " milhões",
+     "p": 0.997
+    },
+    {
+     "start": 82.52,
+     "end": 82.88,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 82.88,
+     "end": 83.34,
+     "word": " pequenas",
+     "p": 0.949
+    },
+    {
+     "start": 83.34,
+     "end": 84.02,
+     "word": " partículas",
+     "p": 1.0
+    },
+    {
+     "start": 84.02,
+     "end": 84.1,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 84.1,
+     "end": 84.58,
+     "word": " plástico",
+     "p": 0.999
+    },
+    {
+     "start": 84.58,
+     "end": 84.96,
+     "word": " que",
+     "p": 0.971
+    },
+    {
+     "start": 84.96,
+     "end": 85.42,
+     "word": " acabam",
+     "p": 0.999
+    },
+    {
+     "start": 85.42,
+     "end": 85.58,
+     "word": " indo",
+     "p": 0.999
+    },
+    {
+     "start": 85.58,
+     "end": 85.84,
+     "word": " parar",
+     "p": 0.956
+    },
+    {
+     "start": 85.84,
+     "end": 86.08,
+     "word": " na",
+     "p": 1.0
+    },
+    {
+     "start": 86.08,
+     "end": 86.6,
+     "word": " natureza",
+     "p": 0.999
+    },
+    {
+     "start": 86.6,
+     "end": 86.7,
+     "word": " e",
+     "p": 0.992
+    },
+    {
+     "start": 86.7,
+     "end": 87.14,
+     "word": " demoram",
+     "p": 1.0
+    },
+    {
+     "start": 87.14,
+     "end": 87.94,
+     "word": " milhares",
+     "p": 0.999
+    },
+    {
+     "start": 87.94,
+     "end": 88.2,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 88.2,
+     "end": 88.5,
+     "word": " anos",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 93.05999999999999,
+   "end": 97.7,
+   "text": "São milhões de partículas de plástico que acabam indo parar na natureza",
+   "words": [
+    {
+     "start": 93.05999999999999,
+     "end": 93.74,
+     "word": " São",
+     "p": 0.047
+    },
+    {
+     "start": 93.74,
+     "end": 94.32,
+     "word": " milhões",
+     "p": 0.997
+    },
+    {
+     "start": 94.32,
+     "end": 94.78,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 94.78,
+     "end": 95.44,
+     "word": " partículas",
+     "p": 0.994
+    },
+    {
+     "start": 95.44,
+     "end": 95.54,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 95.54,
+     "end": 95.82,
+     "word": " plástico",
+     "p": 1.0
+    },
+    {
+     "start": 95.82,
+     "end": 96.14,
+     "word": " que",
+     "p": 0.998
+    },
+    {
+     "start": 96.14,
+     "end": 96.44,
+     "word": " acabam",
+     "p": 1.0
+    },
+    {
+     "start": 96.44,
+     "end": 96.58,
+     "word": " indo",
+     "p": 1.0
+    },
+    {
+     "start": 96.58,
+     "end": 96.82,
+     "word": " parar",
+     "p": 0.999
+    },
+    {
+     "start": 96.82,
+     "end": 97.06,
+     "word": " na",
+     "p": 1.0
+    },
+    {
+     "start": 97.06,
+     "end": 97.7,
+     "word": " natureza",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 107.4,
+   "end": 115.62,
+   "text": "São milhões de pequenas partículas de plástico que acabam indo para a natureza e continuam lá por um tempo indeterminado.",
+   "words": [
+    {
+     "start": 107.4,
+     "end": 108.04,
+     "word": " São",
+     "p": 0.809
+    },
+    {
+     "start": 108.04,
+     "end": 108.64,
+     "word": " milhões",
+     "p": 0.999
+    },
+    {
+     "start": 108.64,
+     "end": 109.02,
+     "word": " de",
+     "p": 0.998
+    },
+    {
+     "start": 109.02,
+     "end": 109.48,
+     "word": " pequenas",
+     "p": 0.997
+    },
+    {
+     "start": 109.48,
+     "end": 110.16,
+     "word": " partículas",
+     "p": 1.0
+    },
+    {
+     "start": 110.16,
+     "end": 110.26,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 110.26,
+     "end": 110.64,
+     "word": " plástico",
+     "p": 1.0
+    },
+    {
+     "start": 110.64,
+     "end": 111.14,
+     "word": " que",
+     "p": 0.968
+    },
+    {
+     "start": 111.14,
+     "end": 111.56,
+     "word": " acabam",
+     "p": 1.0
+    },
+    {
+     "start": 111.56,
+     "end": 111.7,
+     "word": " indo",
+     "p": 0.999
+    },
+    {
+     "start": 111.7,
+     "end": 111.92,
+     "word": " para",
+     "p": 0.932
+    },
+    {
+     "start": 111.92,
+     "end": 112.04,
+     "word": " a",
+     "p": 0.972
+    },
+    {
+     "start": 112.04,
+     "end": 112.68,
+     "word": " natureza",
+     "p": 0.999
+    },
+    {
+     "start": 112.68,
+     "end": 112.84,
+     "word": " e",
+     "p": 0.996
+    },
+    {
+     "start": 112.84,
+     "end": 113.44,
+     "word": " continuam",
+     "p": 1.0
+    },
+    {
+     "start": 113.44,
+     "end": 113.62,
+     "word": " lá",
+     "p": 0.999
+    },
+    {
+     "start": 113.62,
+     "end": 113.88,
+     "word": " por",
+     "p": 1.0
+    },
+    {
+     "start": 113.88,
+     "end": 114.06,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 114.06,
+     "end": 114.46,
+     "word": " tempo",
+     "p": 1.0
+    },
+    {
+     "start": 114.46,
+     "end": 115.62,
+     "word": " indeterminado.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 120.56,
+   "end": 123.82,
+   "text": "E indo para, inclusive, dentro do corpo do ser humano.",
+   "words": [
+    {
+     "start": 120.56,
+     "end": 121.2,
+     "word": " E",
+     "p": 0.996
+    },
+    {
+     "start": 121.2,
+     "end": 121.56,
+     "word": " indo",
+     "p": 0.998
+    },
+    {
+     "start": 121.56,
+     "end": 121.78,
+     "word": " para,",
+     "p": 0.94
+    },
+    {
+     "start": 121.9,
+     "end": 122.22,
+     "word": " inclusive,",
+     "p": 1.0
+    },
+    {
+     "start": 122.22,
+     "end": 122.6,
+     "word": " dentro",
+     "p": 0.999
+    },
+    {
+     "start": 122.6,
+     "end": 122.98,
+     "word": " do",
+     "p": 1.0
+    },
+    {
+     "start": 122.98,
+     "end": 123.24,
+     "word": " corpo",
+     "p": 1.0
+    },
+    {
+     "start": 123.24,
+     "end": 123.42,
+     "word": " do",
+     "p": 1.0
+    },
+    {
+     "start": 123.42,
+     "end": 123.6,
+     "word": " ser",
+     "p": 1.0
+    },
+    {
+     "start": 123.6,
+     "end": 123.82,
+     "word": " humano.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 123.82,
+   "end": 132.38,
+   "text": "Não sei se vocês já sabem, mas já foi encontrado microplástico dentro do cérebro.",
+   "words": [
+    {
+     "start": 123.82,
+     "end": 123.92,
+     "word": " Não",
+     "p": 0.452
+    },
+    {
+     "start": 123.92,
+     "end": 124.72,
+     "word": " sei",
+     "p": 0.994
+    },
+    {
+     "start": 124.72,
+     "end": 124.88,
+     "word": " se",
+     "p": 0.994
+    },
+    {
+     "start": 124.88,
+     "end": 125.06,
+     "word": " vocês",
+     "p": 0.971
+    },
+    {
+     "start": 125.06,
+     "end": 125.28,
+     "word": " já",
+     "p": 0.996
+    },
+    {
+     "start": 125.28,
+     "end": 125.64,
+     "word": " sabem,",
+     "p": 0.998
+    },
+    {
+     "start": 125.7,
+     "end": 125.88,
+     "word": " mas",
+     "p": 0.996
+    },
+    {
+     "start": 125.88,
+     "end": 126.02,
+     "word": " já",
+     "p": 0.983
+    },
+    {
+     "start": 126.02,
+     "end": 126.18,
+     "word": " foi",
+     "p": 0.992
+    },
+    {
+     "start": 126.18,
+     "end": 130.54,
+     "word": " encontrado",
+     "p": 0.984
+    },
+    {
+     "start": 130.54,
+     "end": 131.4,
+     "word": " microplástico",
+     "p": 0.782
+    },
+    {
+     "start": 131.4,
+     "end": 131.6,
+     "word": " dentro",
+     "p": 0.997
+    },
+    {
+     "start": 131.6,
+     "end": 131.86,
+     "word": " do",
+     "p": 0.999
+    },
+    {
+     "start": 131.86,
+     "end": 132.38,
+     "word": " cérebro.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 142.66,
+   "end": 146.56,
+   "text": "Mas a boa notícia é que a gente não precisa abrir mão do brilho.",
+   "words": [
+    {
+     "start": 142.66,
+     "end": 143.1,
+     "word": " Mas",
+     "p": 0.979
+    },
+    {
+     "start": 143.1,
+     "end": 143.3,
+     "word": " a",
+     "p": 0.995
+    },
+    {
+     "start": 143.3,
+     "end": 143.6,
+     "word": " boa",
+     "p": 1.0
+    },
+    {
+     "start": 143.6,
+     "end": 144.12,
+     "word": " notícia",
+     "p": 1.0
+    },
+    {
+     "start": 144.12,
+     "end": 144.26,
+     "word": " é",
+     "p": 0.999
+    },
+    {
+     "start": 144.26,
+     "end": 144.3,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 144.3,
+     "end": 144.42,
+     "word": " a",
+     "p": 0.996
+    },
+    {
+     "start": 144.42,
+     "end": 144.54,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 144.54,
+     "end": 144.86,
+     "word": " não",
+     "p": 0.999
+    },
+    {
+     "start": 144.86,
+     "end": 145.18,
+     "word": " precisa",
+     "p": 1.0
+    },
+    {
+     "start": 145.18,
+     "end": 145.52,
+     "word": " abrir",
+     "p": 1.0
+    },
+    {
+     "start": 145.52,
+     "end": 145.74,
+     "word": " mão",
+     "p": 0.999
+    },
+    {
+     "start": 145.74,
+     "end": 145.98,
+     "word": " do",
+     "p": 0.999
+    },
+    {
+     "start": 145.98,
+     "end": 146.56,
+     "word": " brilho.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 154.22,
+   "end": 158.7,
+   "text": "e da diversão para fazer escolhas melhores, e é por isso que a gente está aqui.",
+   "words": [
+    {
+     "start": 154.22,
+     "end": 154.7,
+     "word": " e",
+     "p": 0.484
+    },
+    {
+     "start": 154.7,
+     "end": 154.94,
+     "word": " da",
+     "p": 0.961
+    },
+    {
+     "start": 154.94,
+     "end": 155.64,
+     "word": " diversão",
+     "p": 1.0
+    },
+    {
+     "start": 155.64,
+     "end": 155.84,
+     "word": " para",
+     "p": 0.707
+    },
+    {
+     "start": 155.84,
+     "end": 156.24,
+     "word": " fazer",
+     "p": 0.997
+    },
+    {
+     "start": 156.24,
+     "end": 156.84,
+     "word": " escolhas",
+     "p": 0.998
+    },
+    {
+     "start": 156.84,
+     "end": 157.16,
+     "word": " melhores,",
+     "p": 0.999
+    },
+    {
+     "start": 157.4,
+     "end": 157.52,
+     "word": " e",
+     "p": 0.992
+    },
+    {
+     "start": 157.52,
+     "end": 157.58,
+     "word": " é",
+     "p": 0.999
+    },
+    {
+     "start": 157.58,
+     "end": 157.74,
+     "word": " por",
+     "p": 1.0
+    },
+    {
+     "start": 157.74,
+     "end": 157.92,
+     "word": " isso",
+     "p": 1.0
+    },
+    {
+     "start": 157.92,
+     "end": 158.06,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 158.06,
+     "end": 158.14,
+     "word": " a",
+     "p": 0.984
+    },
+    {
+     "start": 158.14,
+     "end": 158.26,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 158.26,
+     "end": 158.5,
+     "word": " está",
+     "p": 0.981
+    },
+    {
+     "start": 158.5,
+     "end": 158.7,
+     "word": " aqui.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 169.50000000000003,
+   "end": 175.12,
+   "text": "Nesse minicurso a gente vai aprender cosméticos para usar no carnaval, com muito brilho, muita cor.",
+   "words": [
+    {
+     "start": 169.50000000000003,
+     "end": 169.98000000000002,
+     "word": " Nesse",
+     "p": 0.988
+    },
+    {
+     "start": 169.98000000000002,
+     "end": 170.46,
+     "word": " minicurso",
+     "p": 0.899
+    },
+    {
+     "start": 170.46,
+     "end": 170.6,
+     "word": " a",
+     "p": 0.436
+    },
+    {
+     "start": 170.6,
+     "end": 170.72,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 170.72,
+     "end": 170.98,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 170.98,
+     "end": 171.28,
+     "word": " aprender",
+     "p": 1.0
+    },
+    {
+     "start": 171.28,
+     "end": 171.96,
+     "word": " cosméticos",
+     "p": 0.999
+    },
+    {
+     "start": 171.96,
+     "end": 172.64,
+     "word": " para",
+     "p": 0.984
+    },
+    {
+     "start": 172.64,
+     "end": 172.88,
+     "word": " usar",
+     "p": 0.999
+    },
+    {
+     "start": 172.88,
+     "end": 173.12,
+     "word": " no",
+     "p": 0.999
+    },
+    {
+     "start": 173.12,
+     "end": 173.64,
+     "word": " carnaval,",
+     "p": 0.968
+    },
+    {
+     "start": 173.64,
+     "end": 173.86,
+     "word": " com",
+     "p": 0.999
+    },
+    {
+     "start": 173.86,
+     "end": 174.08,
+     "word": " muito",
+     "p": 0.995
+    },
+    {
+     "start": 174.08,
+     "end": 174.54,
+     "word": " brilho,",
+     "p": 1.0
+    },
+    {
+     "start": 174.56,
+     "end": 174.74,
+     "word": " muita",
+     "p": 0.976
+    },
+    {
+     "start": 174.74,
+     "end": 175.12,
+     "word": " cor.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 187.5,
+   "end": 197.18,
+   "text": "Nesse curso a gente vai aprender a fazer nossos próprios cosméticos para o carnaval",
+   "words": [
+    {
+     "start": 187.5,
+     "end": 188.06,
+     "word": " Nesse",
+     "p": 0.962
+    },
+    {
+     "start": 188.06,
+     "end": 188.44,
+     "word": " curso",
+     "p": 1.0
+    },
+    {
+     "start": 188.44,
+     "end": 188.66,
+     "word": " a",
+     "p": 0.64
+    },
+    {
+     "start": 188.66,
+     "end": 188.8,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 188.8,
+     "end": 189.08,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 189.08,
+     "end": 189.36,
+     "word": " aprender",
+     "p": 1.0
+    },
+    {
+     "start": 189.36,
+     "end": 189.64,
+     "word": " a",
+     "p": 0.498
+    },
+    {
+     "start": 189.64,
+     "end": 194.6,
+     "word": " fazer",
+     "p": 0.993
+    },
+    {
+     "start": 194.6,
+     "end": 194.88,
+     "word": " nossos",
+     "p": 0.996
+    },
+    {
+     "start": 194.88,
+     "end": 195.58,
+     "word": " próprios",
+     "p": 1.0
+    },
+    {
+     "start": 195.58,
+     "end": 196.2,
+     "word": " cosméticos",
+     "p": 1.0
+    },
+    {
+     "start": 196.2,
+     "end": 196.48,
+     "word": " para",
+     "p": 0.851
+    },
+    {
+     "start": 196.48,
+     "end": 196.58,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 196.58,
+     "end": 197.18,
+     "word": " carnaval",
+     "p": 0.974
+    }
+   ]
+  },
+  {
+   "start": 197.18,
+   "end": 199.04,
+   "text": "Com muito brilho, muita cor",
+   "words": [
+    {
+     "start": 197.18,
+     "end": 197.5,
+     "word": " Com",
+     "p": 0.006
+    },
+    {
+     "start": 197.5,
+     "end": 197.98,
+     "word": " muito",
+     "p": 0.989
+    },
+    {
+     "start": 197.98,
+     "end": 198.5,
+     "word": " brilho,",
+     "p": 1.0
+    },
+    {
+     "start": 198.52,
+     "end": 198.72,
+     "word": " muita",
+     "p": 0.982
+    },
+    {
+     "start": 198.72,
+     "end": 199.04,
+     "word": " cor",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 199.04,
+   "end": 202.52,
+   "text": "São alquimias que são perfeitas para essa época do ano",
+   "words": [
+    {
+     "start": 199.04,
+     "end": 199.72,
+     "word": " São",
+     "p": 0.589
+    },
+    {
+     "start": 199.72,
+     "end": 200.32,
+     "word": " alquimias",
+     "p": 0.994
+    },
+    {
+     "start": 200.32,
+     "end": 200.46,
+     "word": " que",
+     "p": 0.993
+    },
+    {
+     "start": 200.46,
+     "end": 200.54,
+     "word": " são",
+     "p": 1.0
+    },
+    {
+     "start": 200.54,
+     "end": 201.36,
+     "word": " perfeitas",
+     "p": 1.0
+    },
+    {
+     "start": 201.36,
+     "end": 201.62,
+     "word": " para",
+     "p": 0.993
+    },
+    {
+     "start": 201.62,
+     "end": 201.82,
+     "word": " essa",
+     "p": 0.998
+    },
+    {
+     "start": 201.82,
+     "end": 202.06,
+     "word": " época",
+     "p": 1.0
+    },
+    {
+     "start": 202.06,
+     "end": 202.28,
+     "word": " do",
+     "p": 0.999
+    },
+    {
+     "start": 202.28,
+     "end": 202.52,
+     "word": " ano",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 207.28,
+   "end": 213.32,
+   "text": "Mas que você também pode continuar usando depois que a folia acabar",
+   "words": [
+    {
+     "start": 207.28,
+     "end": 207.84,
+     "word": " Mas",
+     "p": 0.976
+    },
+    {
+     "start": 207.84,
+     "end": 208.02,
+     "word": " que",
+     "p": 0.998
+    },
+    {
+     "start": 208.02,
+     "end": 208.2,
+     "word": " você",
+     "p": 0.999
+    },
+    {
+     "start": 208.2,
+     "end": 210.84,
+     "word": " também",
+     "p": 0.968
+    },
+    {
+     "start": 210.84,
+     "end": 211.2,
+     "word": " pode",
+     "p": 1.0
+    },
+    {
+     "start": 211.2,
+     "end": 211.62,
+     "word": " continuar",
+     "p": 0.997
+    },
+    {
+     "start": 211.62,
+     "end": 212.0,
+     "word": " usando",
+     "p": 0.996
+    },
+    {
+     "start": 212.0,
+     "end": 212.44,
+     "word": " depois",
+     "p": 0.99
+    },
+    {
+     "start": 212.44,
+     "end": 212.76,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 212.76,
+     "end": 212.84,
+     "word": " a",
+     "p": 0.994
+    },
+    {
+     "start": 212.84,
+     "end": 213.1,
+     "word": " folia",
+     "p": 0.941
+    },
+    {
+     "start": 213.1,
+     "end": 213.32,
+     "word": " acabar",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 213.32,
+   "end": 224.52,
+   "text": "acabar. Você vai ver que a gente não precisa recorrer a ingredientes que fazem mal para",
+   "words": [
+    {
+     "start": 213.32,
+     "end": 213.4,
+     "word": " acabar.",
+     "p": 0.003
+    },
+    {
+     "start": 219.16,
+     "end": 219.68,
+     "word": " Você",
+     "p": 0.931
+    },
+    {
+     "start": 219.68,
+     "end": 219.94,
+     "word": " vai",
+     "p": 0.997
+    },
+    {
+     "start": 219.94,
+     "end": 220.1,
+     "word": " ver",
+     "p": 0.998
+    },
+    {
+     "start": 220.1,
+     "end": 220.22,
+     "word": " que",
+     "p": 0.998
+    },
+    {
+     "start": 220.22,
+     "end": 220.28,
+     "word": " a",
+     "p": 0.988
+    },
+    {
+     "start": 220.28,
+     "end": 220.46,
+     "word": " gente",
+     "p": 0.999
+    },
+    {
+     "start": 220.46,
+     "end": 220.68,
+     "word": " não",
+     "p": 0.998
+    },
+    {
+     "start": 220.68,
+     "end": 221.1,
+     "word": " precisa",
+     "p": 0.998
+    },
+    {
+     "start": 221.1,
+     "end": 222.2,
+     "word": " recorrer",
+     "p": 0.998
+    },
+    {
+     "start": 222.2,
+     "end": 222.32,
+     "word": " a",
+     "p": 0.942
+    },
+    {
+     "start": 222.32,
+     "end": 223.28,
+     "word": " ingredientes",
+     "p": 1.0
+    },
+    {
+     "start": 223.28,
+     "end": 223.84,
+     "word": " que",
+     "p": 0.996
+    },
+    {
+     "start": 223.84,
+     "end": 224.12,
+     "word": " fazem",
+     "p": 0.998
+    },
+    {
+     "start": 224.12,
+     "end": 224.36,
+     "word": " mal",
+     "p": 0.996
+    },
+    {
+     "start": 224.36,
+     "end": 224.52,
+     "word": " para",
+     "p": 0.755
+    }
+   ]
+  },
+  {
+   "start": 224.52,
+   "end": 241.28,
+   "text": "o nosso corpo e para o planeta para conseguir fazer uma maquiagem bonita e divertida.",
+   "words": [
+    {
+     "start": 224.52,
+     "end": 224.6,
+     "word": " o",
+     "p": 0.974
+    },
+    {
+     "start": 224.6,
+     "end": 224.74,
+     "word": " nosso",
+     "p": 0.999
+    },
+    {
+     "start": 224.74,
+     "end": 225.08,
+     "word": " corpo",
+     "p": 0.998
+    },
+    {
+     "start": 225.08,
+     "end": 225.24,
+     "word": " e",
+     "p": 0.981
+    },
+    {
+     "start": 225.24,
+     "end": 225.34,
+     "word": " para",
+     "p": 0.914
+    },
+    {
+     "start": 225.34,
+     "end": 225.42,
+     "word": " o",
+     "p": 0.998
+    },
+    {
+     "start": 225.42,
+     "end": 225.76,
+     "word": " planeta",
+     "p": 0.996
+    },
+    {
+     "start": 225.76,
+     "end": 228.98,
+     "word": " para",
+     "p": 0.785
+    },
+    {
+     "start": 228.98,
+     "end": 229.44,
+     "word": " conseguir",
+     "p": 0.995
+    },
+    {
+     "start": 229.44,
+     "end": 233.56,
+     "word": " fazer",
+     "p": 0.099
+    },
+    {
+     "start": 233.56,
+     "end": 239.58,
+     "word": " uma",
+     "p": 0.994
+    },
+    {
+     "start": 239.58,
+     "end": 240.16,
+     "word": " maquiagem",
+     "p": 1.0
+    },
+    {
+     "start": 240.16,
+     "end": 240.62,
+     "word": " bonita",
+     "p": 0.999
+    },
+    {
+     "start": 240.62,
+     "end": 240.7,
+     "word": " e",
+     "p": 0.998
+    },
+    {
+     "start": 240.7,
+     "end": 241.28,
+     "word": " divertida.",
+     "p": 0.993
+    }
+   ]
+  },
+  {
+   "start": 245.6,
+   "end": 255.96,
+   "text": "Então a gente vai aprender a fazer quatro produtos, que é o Bioglitter, a nossa sombra multifuncional, um iluminador corporal e um gloss.",
+   "words": [
+    {
+     "start": 245.6,
+     "end": 246.32,
+     "word": " Então",
+     "p": 0.9
+    },
+    {
+     "start": 246.32,
+     "end": 246.44,
+     "word": " a",
+     "p": 0.811
+    },
+    {
+     "start": 246.44,
+     "end": 246.58,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 246.58,
+     "end": 246.78,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 246.78,
+     "end": 247.18,
+     "word": " aprender",
+     "p": 1.0
+    },
+    {
+     "start": 247.18,
+     "end": 247.78,
+     "word": " a",
+     "p": 0.991
+    },
+    {
+     "start": 247.78,
+     "end": 248.12,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 248.12,
+     "end": 248.66,
+     "word": " quatro",
+     "p": 0.881
+    },
+    {
+     "start": 248.66,
+     "end": 249.42,
+     "word": " produtos,",
+     "p": 1.0
+    },
+    {
+     "start": 249.42,
+     "end": 249.68,
+     "word": " que",
+     "p": 0.998
+    },
+    {
+     "start": 249.68,
+     "end": 249.78,
+     "word": " é",
+     "p": 0.989
+    },
+    {
+     "start": 249.78,
+     "end": 249.9,
+     "word": " o",
+     "p": 0.999
+    },
+    {
+     "start": 249.9,
+     "end": 250.62,
+     "word": " Bioglitter,",
+     "p": 0.857
+    },
+    {
+     "start": 250.76,
+     "end": 251.36,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 251.36,
+     "end": 251.62,
+     "word": " nossa",
+     "p": 0.999
+    },
+    {
+     "start": 251.62,
+     "end": 252.5,
+     "word": " sombra",
+     "p": 0.929
+    },
+    {
+     "start": 252.5,
+     "end": 253.36,
+     "word": " multifuncional,",
+     "p": 1.0
+    },
+    {
+     "start": 253.62,
+     "end": 254.18,
+     "word": " um",
+     "p": 0.996
+    },
+    {
+     "start": 254.18,
+     "end": 254.84,
+     "word": " iluminador",
+     "p": 1.0
+    },
+    {
+     "start": 254.84,
+     "end": 255.56,
+     "word": " corporal",
+     "p": 0.999
+    },
+    {
+     "start": 255.56,
+     "end": 255.64,
+     "word": " e",
+     "p": 0.996
+    },
+    {
+     "start": 255.64,
+     "end": 255.72,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 255.72,
+     "end": 255.96,
+     "word": " gloss.",
+     "p": 0.995
+    }
+   ]
+  },
+  {
+   "start": 266.08000000000004,
+   "end": 269.68,
+   "text": "Não se preocupa se você nunca fez cosmético antes.",
+   "words": [
+    {
+     "start": 266.08000000000004,
+     "end": 266.8,
+     "word": " Não",
+     "p": 0.969
+    },
+    {
+     "start": 266.8,
+     "end": 267.04,
+     "word": " se",
+     "p": 1.0
+    },
+    {
+     "start": 267.04,
+     "end": 267.6,
+     "word": " preocupa",
+     "p": 0.781
+    },
+    {
+     "start": 267.6,
+     "end": 267.72,
+     "word": " se",
+     "p": 0.998
+    },
+    {
+     "start": 267.72,
+     "end": 267.88,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 267.88,
+     "end": 268.28,
+     "word": " nunca",
+     "p": 0.995
+    },
+    {
+     "start": 268.28,
+     "end": 268.6,
+     "word": " fez",
+     "p": 0.999
+    },
+    {
+     "start": 268.6,
+     "end": 269.24,
+     "word": " cosmético",
+     "p": 0.982
+    },
+    {
+     "start": 269.24,
+     "end": 269.68,
+     "word": " antes.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 280.1,
+   "end": 288.74,
+   "text": "Eu vou explicar tudo o que você precisa saber para conseguir reproduzir as formas",
+   "words": [
+    {
+     "start": 280.1,
+     "end": 280.66,
+     "word": " Eu",
+     "p": 0.824
+    },
+    {
+     "start": 280.66,
+     "end": 280.78,
+     "word": " vou",
+     "p": 1.0
+    },
+    {
+     "start": 280.78,
+     "end": 281.06,
+     "word": " explicar",
+     "p": 0.998
+    },
+    {
+     "start": 281.06,
+     "end": 281.38,
+     "word": " tudo",
+     "p": 0.991
+    },
+    {
+     "start": 281.38,
+     "end": 281.58,
+     "word": " o",
+     "p": 0.749
+    },
+    {
+     "start": 281.58,
+     "end": 281.62,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 281.62,
+     "end": 281.86,
+     "word": " você",
+     "p": 0.999
+    },
+    {
+     "start": 281.86,
+     "end": 282.18,
+     "word": " precisa",
+     "p": 0.978
+    },
+    {
+     "start": 282.18,
+     "end": 282.58,
+     "word": " saber",
+     "p": 0.999
+    },
+    {
+     "start": 282.58,
+     "end": 282.88,
+     "word": " para",
+     "p": 0.83
+    },
+    {
+     "start": 282.88,
+     "end": 287.3,
+     "word": " conseguir",
+     "p": 0.467
+    },
+    {
+     "start": 287.3,
+     "end": 288.18,
+     "word": " reproduzir",
+     "p": 0.999
+    },
+    {
+     "start": 288.18,
+     "end": 288.3,
+     "word": " as",
+     "p": 0.998
+    },
+    {
+     "start": 288.3,
+     "end": 288.74,
+     "word": " formas",
+     "p": 0.996
+    }
+   ]
+  },
+  {
+   "start": 288.74,
+   "end": 292.48,
+   "text": "e entender o que você está fazendo, mesmo que você esteja começando agora.",
+   "words": [
+    {
+     "start": 288.74,
+     "end": 289.02,
+     "word": " e",
+     "p": 0.804
+    },
+    {
+     "start": 289.02,
+     "end": 289.26,
+     "word": " entender",
+     "p": 0.996
+    },
+    {
+     "start": 289.26,
+     "end": 289.54,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 289.54,
+     "end": 289.64,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 289.64,
+     "end": 289.84,
+     "word": " você",
+     "p": 0.995
+    },
+    {
+     "start": 289.84,
+     "end": 289.96,
+     "word": " está",
+     "p": 0.981
+    },
+    {
+     "start": 289.96,
+     "end": 290.36,
+     "word": " fazendo,",
+     "p": 1.0
+    },
+    {
+     "start": 290.62,
+     "end": 291.18,
+     "word": " mesmo",
+     "p": 0.999
+    },
+    {
+     "start": 291.18,
+     "end": 291.36,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 291.36,
+     "end": 291.52,
+     "word": " você",
+     "p": 0.996
+    },
+    {
+     "start": 291.52,
+     "end": 291.78,
+     "word": " esteja",
+     "p": 1.0
+    },
+    {
+     "start": 291.78,
+     "end": 292.24,
+     "word": " começando",
+     "p": 1.0
+    },
+    {
+     "start": 292.24,
+     "end": 292.48,
+     "word": " agora.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 292.48,
+   "end": 306.0,
+   "text": "agora. E você vai ver que elas são super simples de fazer.",
+   "words": [
+    {
+     "start": 292.48,
+     "end": 292.56,
+     "word": " agora.",
+     "p": 0.024
+    },
+    {
+     "start": 298.72,
+     "end": 299.38,
+     "word": " E",
+     "p": 0.932
+    },
+    {
+     "start": 299.38,
+     "end": 299.62,
+     "word": " você",
+     "p": 0.99
+    },
+    {
+     "start": 299.62,
+     "end": 299.84,
+     "word": " vai",
+     "p": 0.998
+    },
+    {
+     "start": 299.84,
+     "end": 300.1,
+     "word": " ver",
+     "p": 0.998
+    },
+    {
+     "start": 300.1,
+     "end": 300.78,
+     "word": " que",
+     "p": 0.977
+    },
+    {
+     "start": 300.78,
+     "end": 303.82,
+     "word": " elas",
+     "p": 0.509
+    },
+    {
+     "start": 303.82,
+     "end": 304.64,
+     "word": " são",
+     "p": 0.998
+    },
+    {
+     "start": 304.64,
+     "end": 305.06,
+     "word": " super",
+     "p": 0.987
+    },
+    {
+     "start": 305.06,
+     "end": 305.4,
+     "word": " simples",
+     "p": 0.998
+    },
+    {
+     "start": 305.4,
+     "end": 305.72,
+     "word": " de",
+     "p": 0.997
+    },
+    {
+     "start": 305.72,
+     "end": 306.0,
+     "word": " fazer.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 318.40000000000003,
+   "end": 334.76,
+   "text": "Aliás, se você gosta desse universo e tem interesse em aprender mais",
+   "words": [
+    {
+     "start": 318.40000000000003,
+     "end": 319.48,
+     "word": " Aliás,",
+     "p": 0.905
+    },
+    {
+     "start": 319.48,
+     "end": 320.56,
+     "word": " se",
+     "p": 0.939
+    },
+    {
+     "start": 320.56,
+     "end": 320.7,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 320.7,
+     "end": 321.06,
+     "word": " gosta",
+     "p": 0.996
+    },
+    {
+     "start": 321.06,
+     "end": 321.4,
+     "word": " desse",
+     "p": 0.996
+    },
+    {
+     "start": 321.4,
+     "end": 321.86,
+     "word": " universo",
+     "p": 0.998
+    },
+    {
+     "start": 321.86,
+     "end": 326.2,
+     "word": " e",
+     "p": 0.517
+    },
+    {
+     "start": 326.2,
+     "end": 328.04,
+     "word": " tem",
+     "p": 1.0
+    },
+    {
+     "start": 328.04,
+     "end": 328.58,
+     "word": " interesse",
+     "p": 1.0
+    },
+    {
+     "start": 328.58,
+     "end": 328.82,
+     "word": " em",
+     "p": 0.995
+    },
+    {
+     "start": 328.82,
+     "end": 334.32,
+     "word": " aprender",
+     "p": 0.999
+    },
+    {
+     "start": 334.32,
+     "end": 334.76,
+     "word": " mais",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 334.76,
+   "end": 338.86,
+   "text": "Talvez você queira conhecer o meu outro curso, meus primeiros cosméticos naturais.",
+   "words": [
+    {
+     "start": 334.76,
+     "end": 335.12,
+     "word": " Talvez",
+     "p": 0.694
+    },
+    {
+     "start": 335.12,
+     "end": 335.32,
+     "word": " você",
+     "p": 0.995
+    },
+    {
+     "start": 335.32,
+     "end": 335.68,
+     "word": " queira",
+     "p": 0.999
+    },
+    {
+     "start": 335.68,
+     "end": 336.0,
+     "word": " conhecer",
+     "p": 0.999
+    },
+    {
+     "start": 336.0,
+     "end": 336.32,
+     "word": " o",
+     "p": 0.948
+    },
+    {
+     "start": 336.32,
+     "end": 336.46,
+     "word": " meu",
+     "p": 0.999
+    },
+    {
+     "start": 336.46,
+     "end": 336.7,
+     "word": " outro",
+     "p": 0.998
+    },
+    {
+     "start": 336.7,
+     "end": 337.1,
+     "word": " curso,",
+     "p": 0.999
+    },
+    {
+     "start": 337.18,
+     "end": 337.32,
+     "word": " meus",
+     "p": 0.85
+    },
+    {
+     "start": 337.32,
+     "end": 337.76,
+     "word": " primeiros",
+     "p": 0.997
+    },
+    {
+     "start": 337.76,
+     "end": 338.32,
+     "word": " cosméticos",
+     "p": 0.999
+    },
+    {
+     "start": 338.32,
+     "end": 338.86,
+     "word": " naturais.",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 348.52,
+   "end": 356.26,
+   "text": "Nele eu te ensino os conceitos básicos da cosmética natural.",
+   "words": [
+    {
+     "start": 348.52,
+     "end": 349.14,
+     "word": " Nele",
+     "p": 0.989
+    },
+    {
+     "start": 349.14,
+     "end": 349.26,
+     "word": " eu",
+     "p": 0.931
+    },
+    {
+     "start": 349.26,
+     "end": 349.56,
+     "word": " te",
+     "p": 0.494
+    },
+    {
+     "start": 349.56,
+     "end": 349.78,
+     "word": " ensino",
+     "p": 1.0
+    },
+    {
+     "start": 349.78,
+     "end": 349.92,
+     "word": " os",
+     "p": 1.0
+    },
+    {
+     "start": 349.92,
+     "end": 350.34,
+     "word": " conceitos",
+     "p": 1.0
+    },
+    {
+     "start": 350.34,
+     "end": 350.92,
+     "word": " básicos",
+     "p": 1.0
+    },
+    {
+     "start": 350.92,
+     "end": 351.06,
+     "word": " da",
+     "p": 0.999
+    },
+    {
+     "start": 351.06,
+     "end": 356.0,
+     "word": " cosmética",
+     "p": 0.997
+    },
+    {
+     "start": 356.0,
+     "end": 356.26,
+     "word": " natural.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 356.6,
+   "end": 359.2,
+   "text": "E a gente faz do zero cinco cosméticos.",
+   "words": [
+    {
+     "start": 356.6,
+     "end": 357.14,
+     "word": " E",
+     "p": 0.997
+    },
+    {
+     "start": 357.14,
+     "end": 357.24,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 357.24,
+     "end": 357.42,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 357.42,
+     "end": 357.74,
+     "word": " faz",
+     "p": 1.0
+    },
+    {
+     "start": 357.74,
+     "end": 357.92,
+     "word": " do",
+     "p": 0.523
+    },
+    {
+     "start": 357.92,
+     "end": 358.12,
+     "word": " zero",
+     "p": 0.838
+    },
+    {
+     "start": 358.12,
+     "end": 358.38,
+     "word": " cinco",
+     "p": 0.875
+    },
+    {
+     "start": 358.38,
+     "end": 359.2,
+     "word": " cosméticos.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 359.2,
+   "end": 367.56,
+   "text": "O shampoo em barra, condicionador em barra, desodorante em três formatos diferentes,",
+   "words": [
+    {
+     "start": 359.2,
+     "end": 359.94,
+     "word": " O",
+     "p": 0.322
+    },
+    {
+     "start": 359.94,
+     "end": 360.68,
+     "word": " shampoo",
+     "p": 0.789
+    },
+    {
+     "start": 360.68,
+     "end": 363.3,
+     "word": " em",
+     "p": 0.878
+    },
+    {
+     "start": 363.3,
+     "end": 363.72,
+     "word": " barra,",
+     "p": 0.999
+    },
+    {
+     "start": 363.76,
+     "end": 364.42,
+     "word": " condicionador",
+     "p": 0.998
+    },
+    {
+     "start": 364.42,
+     "end": 364.56,
+     "word": " em",
+     "p": 0.999
+    },
+    {
+     "start": 364.56,
+     "end": 365.04,
+     "word": " barra,",
+     "p": 1.0
+    },
+    {
+     "start": 365.08,
+     "end": 365.88,
+     "word": " desodorante",
+     "p": 0.999
+    },
+    {
+     "start": 365.88,
+     "end": 366.32,
+     "word": " em",
+     "p": 0.997
+    },
+    {
+     "start": 366.32,
+     "end": 366.76,
+     "word": " três",
+     "p": 0.866
+    },
+    {
+     "start": 366.76,
+     "end": 367.32,
+     "word": " formatos",
+     "p": 1.0
+    },
+    {
+     "start": 367.32,
+     "end": 367.56,
+     "word": " diferentes,",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 367.88,
+   "end": 372.68,
+   "text": "em barra, sólido e pastoso, bálsamo labial e a manteiga corporal.",
+   "words": [
+    {
+     "start": 367.88,
+     "end": 368.0,
+     "word": " em",
+     "p": 0.992
+    },
+    {
+     "start": 368.0,
+     "end": 368.48,
+     "word": " barra,",
+     "p": 1.0
+    },
+    {
+     "start": 368.5,
+     "end": 369.06,
+     "word": " sólido",
+     "p": 1.0
+    },
+    {
+     "start": 369.06,
+     "end": 369.3,
+     "word": " e",
+     "p": 0.998
+    },
+    {
+     "start": 369.3,
+     "end": 369.98,
+     "word": " pastoso,",
+     "p": 0.999
+    },
+    {
+     "start": 370.42,
+     "end": 371.06,
+     "word": " bálsamo",
+     "p": 0.994
+    },
+    {
+     "start": 371.06,
+     "end": 371.46,
+     "word": " labial",
+     "p": 0.995
+    },
+    {
+     "start": 371.46,
+     "end": 371.66,
+     "word": " e",
+     "p": 1.0
+    },
+    {
+     "start": 371.66,
+     "end": 371.72,
+     "word": " a",
+     "p": 0.973
+    },
+    {
+     "start": 371.72,
+     "end": 372.16,
+     "word": " manteiga",
+     "p": 1.0
+    },
+    {
+     "start": 372.16,
+     "end": 372.68,
+     "word": " corporal.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 378.52,
+   "end": 385.94,
+   "text": "É um curso bem legal porque ele já te dá a base para substituir muita coisa que você usa no dia a dia.",
+   "words": [
+    {
+     "start": 378.52,
+     "end": 379.2,
+     "word": " É",
+     "p": 0.986
+    },
+    {
+     "start": 379.2,
+     "end": 379.3,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 379.3,
+     "end": 379.52,
+     "word": " curso",
+     "p": 1.0
+    },
+    {
+     "start": 379.52,
+     "end": 379.74,
+     "word": " bem",
+     "p": 1.0
+    },
+    {
+     "start": 379.74,
+     "end": 380.0,
+     "word": " legal",
+     "p": 1.0
+    },
+    {
+     "start": 380.0,
+     "end": 380.28,
+     "word": " porque",
+     "p": 0.87
+    },
+    {
+     "start": 380.28,
+     "end": 380.46,
+     "word": " ele",
+     "p": 0.997
+    },
+    {
+     "start": 380.46,
+     "end": 380.58,
+     "word": " já",
+     "p": 1.0
+    },
+    {
+     "start": 380.58,
+     "end": 380.72,
+     "word": " te",
+     "p": 1.0
+    },
+    {
+     "start": 380.72,
+     "end": 380.96,
+     "word": " dá",
+     "p": 1.0
+    },
+    {
+     "start": 380.96,
+     "end": 381.04,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 381.04,
+     "end": 381.56,
+     "word": " base",
+     "p": 1.0
+    },
+    {
+     "start": 381.56,
+     "end": 382.14,
+     "word": " para",
+     "p": 0.798
+    },
+    {
+     "start": 382.14,
+     "end": 383.36,
+     "word": " substituir",
+     "p": 1.0
+    },
+    {
+     "start": 383.36,
+     "end": 383.64,
+     "word": " muita",
+     "p": 1.0
+    },
+    {
+     "start": 383.64,
+     "end": 384.04,
+     "word": " coisa",
+     "p": 1.0
+    },
+    {
+     "start": 384.04,
+     "end": 384.38,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 384.38,
+     "end": 384.78,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 384.78,
+     "end": 385.12,
+     "word": " usa",
+     "p": 1.0
+    },
+    {
+     "start": 385.12,
+     "end": 385.28,
+     "word": " no",
+     "p": 1.0
+    },
+    {
+     "start": 385.28,
+     "end": 385.5,
+     "word": " dia",
+     "p": 1.0
+    },
+    {
+     "start": 385.5,
+     "end": 385.62,
+     "word": " a",
+     "p": 0.993
+    },
+    {
+     "start": 385.62,
+     "end": 385.94,
+     "word": " dia.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 385.94,
+   "end": 392.98,
+   "text": "Então dá aquela sensação de realmente estar trocando os cosméticos do seu banheiro quase todos.",
+   "words": [
+    {
+     "start": 385.94,
+     "end": 386.14,
+     "word": " Então",
+     "p": 0.638
+    },
+    {
+     "start": 386.14,
+     "end": 386.34,
+     "word": " dá",
+     "p": 0.751
+    },
+    {
+     "start": 386.34,
+     "end": 386.6,
+     "word": " aquela",
+     "p": 1.0
+    },
+    {
+     "start": 386.6,
+     "end": 387.16,
+     "word": " sensação",
+     "p": 1.0
+    },
+    {
+     "start": 387.16,
+     "end": 387.46,
+     "word": " de",
+     "p": 0.992
+    },
+    {
+     "start": 387.46,
+     "end": 387.8,
+     "word": " realmente",
+     "p": 0.994
+    },
+    {
+     "start": 387.8,
+     "end": 388.72,
+     "word": " estar",
+     "p": 0.924
+    },
+    {
+     "start": 388.72,
+     "end": 389.68,
+     "word": " trocando",
+     "p": 1.0
+    },
+    {
+     "start": 389.68,
+     "end": 390.34,
+     "word": " os",
+     "p": 0.986
+    },
+    {
+     "start": 390.34,
+     "end": 390.94,
+     "word": " cosméticos",
+     "p": 1.0
+    },
+    {
+     "start": 390.94,
+     "end": 391.14,
+     "word": " do",
+     "p": 1.0
+    },
+    {
+     "start": 391.14,
+     "end": 391.34,
+     "word": " seu",
+     "p": 1.0
+    },
+    {
+     "start": 391.34,
+     "end": 391.84,
+     "word": " banheiro",
+     "p": 1.0
+    },
+    {
+     "start": 391.84,
+     "end": 392.56,
+     "word": " quase",
+     "p": 0.898
+    },
+    {
+     "start": 392.56,
+     "end": 392.98,
+     "word": " todos.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 402.78000000000003,
+   "end": 406.46,
+   "text": "Mas você não precisa ter feito esse curso para estar aqui, beleza?",
+   "words": [
+    {
+     "start": 402.78000000000003,
+     "end": 403.42,
+     "word": " Mas",
+     "p": 0.991
+    },
+    {
+     "start": 403.42,
+     "end": 403.68,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 403.68,
+     "end": 403.86,
+     "word": " não",
+     "p": 1.0
+    },
+    {
+     "start": 403.86,
+     "end": 404.1,
+     "word": " precisa",
+     "p": 1.0
+    },
+    {
+     "start": 404.1,
+     "end": 404.3,
+     "word": " ter",
+     "p": 1.0
+    },
+    {
+     "start": 404.3,
+     "end": 404.5,
+     "word": " feito",
+     "p": 1.0
+    },
+    {
+     "start": 404.5,
+     "end": 404.68,
+     "word": " esse",
+     "p": 0.997
+    },
+    {
+     "start": 404.68,
+     "end": 405.02,
+     "word": " curso",
+     "p": 1.0
+    },
+    {
+     "start": 405.02,
+     "end": 405.24,
+     "word": " para",
+     "p": 0.788
+    },
+    {
+     "start": 405.24,
+     "end": 405.46,
+     "word": " estar",
+     "p": 1.0
+    },
+    {
+     "start": 405.46,
+     "end": 405.76,
+     "word": " aqui,",
+     "p": 1.0
+    },
+    {
+     "start": 405.92,
+     "end": 406.46,
+     "word": " beleza?",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 406.8,
+   "end": 411.28,
+   "text": "O carnaval natural foi pensado para ser totalmente independente.",
+   "words": [
+    {
+     "start": 406.8,
+     "end": 407.34,
+     "word": " O",
+     "p": 0.971
+    },
+    {
+     "start": 407.34,
+     "end": 407.86,
+     "word": " carnaval",
+     "p": 0.863
+    },
+    {
+     "start": 407.86,
+     "end": 408.14,
+     "word": " natural",
+     "p": 0.999
+    },
+    {
+     "start": 408.14,
+     "end": 408.54,
+     "word": " foi",
+     "p": 0.955
+    },
+    {
+     "start": 408.54,
+     "end": 409.28,
+     "word": " pensado",
+     "p": 1.0
+    },
+    {
+     "start": 409.28,
+     "end": 409.44,
+     "word": " para",
+     "p": 1.0
+    },
+    {
+     "start": 409.44,
+     "end": 409.7,
+     "word": " ser",
+     "p": 1.0
+    },
+    {
+     "start": 409.7,
+     "end": 410.26,
+     "word": " totalmente",
+     "p": 1.0
+    },
+    {
+     "start": 410.26,
+     "end": 411.28,
+     "word": " independente.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 415.94,
+   "end": 420.64,
+   "text": "Então eu vou explicar tudo o que você precisa para fazer os nossos cosméticos de carnaval.",
+   "words": [
+    {
+     "start": 415.94,
+     "end": 416.16,
+     "word": " Então",
+     "p": 0.918
+    },
+    {
+     "start": 416.16,
+     "end": 416.32,
+     "word": " eu",
+     "p": 0.689
+    },
+    {
+     "start": 416.32,
+     "end": 416.46,
+     "word": " vou",
+     "p": 1.0
+    },
+    {
+     "start": 416.46,
+     "end": 416.78,
+     "word": " explicar",
+     "p": 0.999
+    },
+    {
+     "start": 416.78,
+     "end": 417.02,
+     "word": " tudo",
+     "p": 0.999
+    },
+    {
+     "start": 417.02,
+     "end": 417.14,
+     "word": " o",
+     "p": 0.676
+    },
+    {
+     "start": 417.14,
+     "end": 417.22,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 417.22,
+     "end": 417.38,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 417.38,
+     "end": 417.8,
+     "word": " precisa",
+     "p": 1.0
+    },
+    {
+     "start": 417.8,
+     "end": 417.98,
+     "word": " para",
+     "p": 0.789
+    },
+    {
+     "start": 417.98,
+     "end": 418.32,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 418.32,
+     "end": 419.22,
+     "word": " os",
+     "p": 0.978
+    },
+    {
+     "start": 419.22,
+     "end": 419.46,
+     "word": " nossos",
+     "p": 1.0
+    },
+    {
+     "start": 419.46,
+     "end": 420.04,
+     "word": " cosméticos",
+     "p": 0.999
+    },
+    {
+     "start": 420.04,
+     "end": 420.22,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 420.22,
+     "end": 420.64,
+     "word": " carnaval.",
+     "p": 0.984
+    }
+   ]
+  },
+  {
+   "start": 424.74,
+   "end": 430.94,
+   "text": "E assim como no meu outro curso, o meu objetivo é que você realmente entenda o que está fazendo",
+   "words": [
+    {
+     "start": 424.74,
+     "end": 425.26,
+     "word": " E",
+     "p": 0.995
+    },
+    {
+     "start": 425.26,
+     "end": 425.56,
+     "word": " assim",
+     "p": 0.999
+    },
+    {
+     "start": 425.56,
+     "end": 425.84,
+     "word": " como",
+     "p": 1.0
+    },
+    {
+     "start": 425.84,
+     "end": 426.06,
+     "word": " no",
+     "p": 1.0
+    },
+    {
+     "start": 426.06,
+     "end": 426.2,
+     "word": " meu",
+     "p": 1.0
+    },
+    {
+     "start": 426.2,
+     "end": 426.4,
+     "word": " outro",
+     "p": 1.0
+    },
+    {
+     "start": 426.4,
+     "end": 426.84,
+     "word": " curso,",
+     "p": 1.0
+    },
+    {
+     "start": 426.86,
+     "end": 426.98,
+     "word": " o",
+     "p": 0.888
+    },
+    {
+     "start": 426.98,
+     "end": 427.08,
+     "word": " meu",
+     "p": 1.0
+    },
+    {
+     "start": 427.08,
+     "end": 427.48,
+     "word": " objetivo",
+     "p": 1.0
+    },
+    {
+     "start": 427.48,
+     "end": 428.06,
+     "word": " é",
+     "p": 0.997
+    },
+    {
+     "start": 428.06,
+     "end": 428.52,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 428.52,
+     "end": 428.9,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 428.9,
+     "end": 429.26,
+     "word": " realmente",
+     "p": 0.999
+    },
+    {
+     "start": 429.26,
+     "end": 430.1,
+     "word": " entenda",
+     "p": 1.0
+    },
+    {
+     "start": 430.1,
+     "end": 430.3,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 430.3,
+     "end": 430.44,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 430.44,
+     "end": 430.56,
+     "word": " está",
+     "p": 0.974
+    },
+    {
+     "start": 430.56,
+     "end": 430.94,
+     "word": " fazendo",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 430.94,
+   "end": 437.9,
+   "text": "e não fique simplesmente copiando as receitas.",
+   "words": [
+    {
+     "start": 430.94,
+     "end": 431.22,
+     "word": " e",
+     "p": 0.883
+    },
+    {
+     "start": 431.22,
+     "end": 431.34,
+     "word": " não",
+     "p": 1.0
+    },
+    {
+     "start": 431.34,
+     "end": 431.6,
+     "word": " fique",
+     "p": 1.0
+    },
+    {
+     "start": 431.6,
+     "end": 432.2,
+     "word": " simplesmente",
+     "p": 0.999
+    },
+    {
+     "start": 432.2,
+     "end": 433.66,
+     "word": " copiando",
+     "p": 0.999
+    },
+    {
+     "start": 433.66,
+     "end": 433.98,
+     "word": " as",
+     "p": 0.939
+    },
+    {
+     "start": 433.98,
+     "end": 437.9,
+     "word": " receitas.",
+     "p": 0.993
+    }
+   ]
+  },
+  {
+   "start": 453.1,
+   "end": 459.58,
+   "text": "Então, além de fazer os produtos, eu quero que vocês comecem a desenvolver o olhar um pouquinho mais crítico",
+   "words": [
+    {
+     "start": 453.1,
+     "end": 453.82,
+     "word": " Então,",
+     "p": 0.853
+    },
+    {
+     "start": 453.92,
+     "end": 454.16,
+     "word": " além",
+     "p": 0.999
+    },
+    {
+     "start": 454.16,
+     "end": 454.54,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 454.54,
+     "end": 454.74,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 454.74,
+     "end": 454.9,
+     "word": " os",
+     "p": 1.0
+    },
+    {
+     "start": 454.9,
+     "end": 455.42,
+     "word": " produtos,",
+     "p": 1.0
+    },
+    {
+     "start": 455.5,
+     "end": 455.6,
+     "word": " eu",
+     "p": 0.994
+    },
+    {
+     "start": 455.6,
+     "end": 455.82,
+     "word": " quero",
+     "p": 1.0
+    },
+    {
+     "start": 455.82,
+     "end": 455.96,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 455.96,
+     "end": 456.16,
+     "word": " vocês",
+     "p": 0.999
+    },
+    {
+     "start": 456.16,
+     "end": 456.74,
+     "word": " comecem",
+     "p": 0.999
+    },
+    {
+     "start": 456.74,
+     "end": 456.94,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 456.94,
+     "end": 457.48,
+     "word": " desenvolver",
+     "p": 1.0
+    },
+    {
+     "start": 457.48,
+     "end": 457.6,
+     "word": " o",
+     "p": 0.993
+    },
+    {
+     "start": 457.6,
+     "end": 457.88,
+     "word": " olhar",
+     "p": 1.0
+    },
+    {
+     "start": 457.88,
+     "end": 458.42,
+     "word": " um",
+     "p": 0.996
+    },
+    {
+     "start": 458.42,
+     "end": 458.7,
+     "word": " pouquinho",
+     "p": 0.995
+    },
+    {
+     "start": 458.7,
+     "end": 458.96,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 458.96,
+     "end": 459.58,
+     "word": " crítico",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 459.58,
+   "end": 463.3,
+   "text": "de entender o que cada ingrediente está fazendo ali naquela composição",
+   "words": [
+    {
+     "start": 459.58,
+     "end": 459.78,
+     "word": " de",
+     "p": 0.644
+    },
+    {
+     "start": 459.78,
+     "end": 460.2,
+     "word": " entender",
+     "p": 0.999
+    },
+    {
+     "start": 460.2,
+     "end": 460.44,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 460.44,
+     "end": 460.58,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 460.58,
+     "end": 460.86,
+     "word": " cada",
+     "p": 1.0
+    },
+    {
+     "start": 460.86,
+     "end": 461.38,
+     "word": " ingrediente",
+     "p": 0.999
+    },
+    {
+     "start": 461.38,
+     "end": 461.6,
+     "word": " está",
+     "p": 0.974
+    },
+    {
+     "start": 461.6,
+     "end": 461.98,
+     "word": " fazendo",
+     "p": 1.0
+    },
+    {
+     "start": 461.98,
+     "end": 462.32,
+     "word": " ali",
+     "p": 0.964
+    },
+    {
+     "start": 462.32,
+     "end": 462.62,
+     "word": " naquela",
+     "p": 1.0
+    },
+    {
+     "start": 462.62,
+     "end": 463.3,
+     "word": " composição",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 463.3,
+   "end": 470.74,
+   "text": "e como pequenas alterações podem mudar completamente a fórmula, o resultado final de um produto.",
+   "words": [
+    {
+     "start": 463.3,
+     "end": 463.92,
+     "word": " e",
+     "p": 0.831
+    },
+    {
+     "start": 463.92,
+     "end": 464.16,
+     "word": " como",
+     "p": 0.999
+    },
+    {
+     "start": 464.16,
+     "end": 464.72,
+     "word": " pequenas",
+     "p": 1.0
+    },
+    {
+     "start": 464.72,
+     "end": 465.32,
+     "word": " alterações",
+     "p": 1.0
+    },
+    {
+     "start": 465.32,
+     "end": 465.72,
+     "word": " podem",
+     "p": 0.999
+    },
+    {
+     "start": 465.72,
+     "end": 466.06,
+     "word": " mudar",
+     "p": 1.0
+    },
+    {
+     "start": 466.06,
+     "end": 466.66,
+     "word": " completamente",
+     "p": 0.999
+    },
+    {
+     "start": 466.66,
+     "end": 467.1,
+     "word": " a",
+     "p": 0.985
+    },
+    {
+     "start": 467.1,
+     "end": 467.62,
+     "word": " fórmula,",
+     "p": 1.0
+    },
+    {
+     "start": 467.68,
+     "end": 468.24,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 468.24,
+     "end": 468.6,
+     "word": " resultado",
+     "p": 1.0
+    },
+    {
+     "start": 468.6,
+     "end": 469.0,
+     "word": " final",
+     "p": 0.999
+    },
+    {
+     "start": 469.0,
+     "end": 469.46,
+     "word": " de",
+     "p": 0.83
+    },
+    {
+     "start": 469.46,
+     "end": 470.08,
+     "word": " um",
+     "p": 0.999
+    },
+    {
+     "start": 470.08,
+     "end": 470.74,
+     "word": " produto.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 476.0,
+   "end": 480.2,
+   "text": "Mas não se preocupa que a gente não vai aprofundar tanto assim na teoria.",
+   "words": [
+    {
+     "start": 476.0,
+     "end": 476.48,
+     "word": " Mas",
+     "p": 0.825
+    },
+    {
+     "start": 476.48,
+     "end": 476.66,
+     "word": " não",
+     "p": 0.994
+    },
+    {
+     "start": 476.66,
+     "end": 476.82,
+     "word": " se",
+     "p": 1.0
+    },
+    {
+     "start": 476.82,
+     "end": 477.3,
+     "word": " preocupa",
+     "p": 0.932
+    },
+    {
+     "start": 477.3,
+     "end": 477.38,
+     "word": " que",
+     "p": 0.986
+    },
+    {
+     "start": 477.38,
+     "end": 477.48,
+     "word": " a",
+     "p": 0.998
+    },
+    {
+     "start": 477.48,
+     "end": 477.62,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 477.62,
+     "end": 477.86,
+     "word": " não",
+     "p": 1.0
+    },
+    {
+     "start": 477.86,
+     "end": 478.12,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 478.12,
+     "end": 478.9,
+     "word": " aprofundar",
+     "p": 0.999
+    },
+    {
+     "start": 478.9,
+     "end": 479.26,
+     "word": " tanto",
+     "p": 0.998
+    },
+    {
+     "start": 479.26,
+     "end": 479.62,
+     "word": " assim",
+     "p": 0.999
+    },
+    {
+     "start": 479.62,
+     "end": 479.8,
+     "word": " na",
+     "p": 0.999
+    },
+    {
+     "start": 479.8,
+     "end": 480.2,
+     "word": " teoria.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 480.2,
+   "end": 483.12,
+   "text": "Esse aqui é um curso bem prático, bem mão na massa.",
+   "words": [
+    {
+     "start": 480.2,
+     "end": 480.42,
+     "word": " Esse",
+     "p": 0.936
+    },
+    {
+     "start": 480.42,
+     "end": 480.58,
+     "word": " aqui",
+     "p": 0.99
+    },
+    {
+     "start": 480.58,
+     "end": 480.7,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 480.7,
+     "end": 480.76,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 480.76,
+     "end": 481.04,
+     "word": " curso",
+     "p": 1.0
+    },
+    {
+     "start": 481.04,
+     "end": 481.72,
+     "word": " bem",
+     "p": 0.999
+    },
+    {
+     "start": 481.72,
+     "end": 482.2,
+     "word": " prático,",
+     "p": 1.0
+    },
+    {
+     "start": 482.26,
+     "end": 482.46,
+     "word": " bem",
+     "p": 1.0
+    },
+    {
+     "start": 482.46,
+     "end": 482.68,
+     "word": " mão",
+     "p": 0.999
+    },
+    {
+     "start": 482.68,
+     "end": 482.84,
+     "word": " na",
+     "p": 0.983
+    },
+    {
+     "start": 482.84,
+     "end": 483.12,
+     "word": " massa.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 486.29999999999995,
+   "end": 491.4,
+   "text": "Bem direto ao ponto, para dar tempo de fazer seus cosméticos daqui até o carnaval.",
+   "words": [
+    {
+     "start": 486.29999999999995,
+     "end": 486.78,
+     "word": " Bem",
+     "p": 0.997
+    },
+    {
+     "start": 486.78,
+     "end": 487.26,
+     "word": " direto",
+     "p": 1.0
+    },
+    {
+     "start": 487.26,
+     "end": 487.32,
+     "word": " ao",
+     "p": 1.0
+    },
+    {
+     "start": 487.32,
+     "end": 487.7,
+     "word": " ponto,",
+     "p": 1.0
+    },
+    {
+     "start": 487.86,
+     "end": 488.24,
+     "word": " para",
+     "p": 0.709
+    },
+    {
+     "start": 488.24,
+     "end": 488.44,
+     "word": " dar",
+     "p": 1.0
+    },
+    {
+     "start": 488.44,
+     "end": 488.78,
+     "word": " tempo",
+     "p": 1.0
+    },
+    {
+     "start": 488.78,
+     "end": 489.0,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 489.0,
+     "end": 489.18,
+     "word": " fazer",
+     "p": 0.999
+    },
+    {
+     "start": 489.18,
+     "end": 489.42,
+     "word": " seus",
+     "p": 0.999
+    },
+    {
+     "start": 489.42,
+     "end": 490.08,
+     "word": " cosméticos",
+     "p": 1.0
+    },
+    {
+     "start": 490.08,
+     "end": 490.4,
+     "word": " daqui",
+     "p": 1.0
+    },
+    {
+     "start": 490.4,
+     "end": 490.72,
+     "word": " até",
+     "p": 0.999
+    },
+    {
+     "start": 490.72,
+     "end": 490.92,
+     "word": " o",
+     "p": 0.999
+    },
+    {
+     "start": 490.92,
+     "end": 491.4,
+     "word": " carnaval.",
+     "p": 0.954
+    }
+   ]
+  },
+  {
+   "start": 498.22,
+   "end": 502.0,
+   "text": "Para dar tempo de fazer seus cosméticos daqui até o carnaval.",
+   "words": [
+    {
+     "start": 498.22,
+     "end": 498.7,
+     "word": " Para",
+     "p": 0.952
+    },
+    {
+     "start": 498.7,
+     "end": 498.92,
+     "word": " dar",
+     "p": 1.0
+    },
+    {
+     "start": 498.92,
+     "end": 499.18,
+     "word": " tempo",
+     "p": 1.0
+    },
+    {
+     "start": 499.18,
+     "end": 499.38,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 499.38,
+     "end": 499.56,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 499.56,
+     "end": 499.78,
+     "word": " seus",
+     "p": 1.0
+    },
+    {
+     "start": 499.78,
+     "end": 500.42,
+     "word": " cosméticos",
+     "p": 1.0
+    },
+    {
+     "start": 500.42,
+     "end": 500.78,
+     "word": " daqui",
+     "p": 1.0
+    },
+    {
+     "start": 500.78,
+     "end": 501.36,
+     "word": " até",
+     "p": 1.0
+    },
+    {
+     "start": 501.36,
+     "end": 501.56,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 501.56,
+     "end": 502.0,
+     "word": " carnaval.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 502.52,
+   "end": 503.46,
+   "text": "Vamos começar?",
+   "words": [
+    {
+     "start": 502.52,
+     "end": 503.0,
+     "word": " Vamos",
+     "p": 0.997
+    },
+    {
+     "start": 503.0,
+     "end": 503.46,
+     "word": " começar?",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 509.02000000000004,
+   "end": 510.42,
+   "text": "Vamos lá.",
+   "words": [
+    {
+     "start": 509.02000000000004,
+     "end": 510.42,
+     "word": " Vamos",
+     "p": 0.055
+    },
+    {
+     "start": 510.42,
+     "end": 510.42,
+     "word": " lá.",
+     "p": 0.924
+    }
+   ]
+  }
+ ]
+}

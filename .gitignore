@@ -1,0 +1,9 @@
+*.mp4
+*.MP4
+*.mov
+*.wav
+*.part
+brutos/
+cfr/
+audio/
+finais/
