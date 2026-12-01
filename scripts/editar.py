@@ -20,7 +20,8 @@ PRE, POS = 0.20, 0.25      # folga mínima antes/depois da fala
 XF = 0.020                 # crossfade de áudio em cada junção
 PAUSA_INTERNA_MAX = 0.45   # silêncio entre falas dentro de um trecho acima disso é comprimido
 PAUSA_INTERNA = 0.30       # ... para este valor
-ZOOM_SALTO_MIN = 0.8       # só alterna o enquadramento se o corte removeu pelo menos isso (s)
+SALTO_MIN = 0.8            # corte que remove pelo menos isso (s) ganha dissolve de vídeo
+DISSOLVE = 6               # quadros de dissolve (6 = 0,2 s), centrado na junção
 
 TONEMAP = ("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,"
            "tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p")
@@ -163,30 +164,46 @@ def audio(fonte, quadros, tmp):
     return o
 
 def video(fonte, quadros, tmp, cfg):
-    sel = "+".join(f"between(n,{a},{b-1})" for a, b in quadros)
+    """Renderiza cada trecho (com quadros extras de folga) e junta com dissolve curto nos saltos."""
+    D = cfg.get("dissolve", DISSOLVE); h = D // 2
+    n = len(quadros)
+    dis = [False] + [((quadros[i][0] - quadros[i - 1][1]) / FPS >= SALTO_MIN) and D > 0 and
+                     (quadros[i][1] - quadros[i][0]) > 3 * D and (quadros[i - 1][1] - quadros[i - 1][0]) > 3 * D
+                     for i in range(1, n)]
+    # passo 1: uma única decodificação, seleção por número de quadro (sincronia exata com o áudio)
+    ext, off = [], 0
+    for i, (a, b) in enumerate(quadros):
+        ea = a - (h if dis[i] else 0)
+        eb = b + (h if i + 1 < n and dis[i + 1] else 0)
+        ext.append((ea, eb, off)); off += eb - ea
+    sel = "+".join(f"between(n,{ea},{eb-1})" for ea, eb, _ in ext)
+    inter = os.path.join(tmp, "intermediario.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-stats", "-y", "-i", fonte, "-an",
+                    "-vf", f"fps={FPS},select='{sel}',setpts=N/{FPS}/TB,{TONEMAP}",
+                    "-c:v", "libx264", "-preset", "ultrafast", "-crf", "12", "-g", "1",
+                    "-video_track_timescale", str(FPS), inter], check=True)
+    # passo 2: cada trecho lido do intermediário (todo quadro é quadro-chave -> corte exato)
+    segs, args, fc = [], [], []
+    for i, (ea, eb, o0) in enumerate(ext):
+        args += ["-ss", f"{(o0 - 0.25) / FPS:.6f}" if o0 > 0 else "0", "-i", inter]
+        fc.append(f"[{i}:v]trim=end_frame={eb - ea},settb=1/{FPS},setpts=N/{FPS}/TB,format=yuv420p[s{i}]")
+        segs.append((inter, eb - ea))
+    cur, cur_len = "s0", segs[0][1]
+    for i in range(1, n):
+        out = f"c{i}"
+        if dis[i]:
+            fc.append(f"[{cur}][s{i}]xfade=transition=fade:duration={D / FPS:.6f}:offset={(cur_len - D) / FPS:.6f},settb=1/{FPS}[{out}]")
+            cur_len += segs[i][1] - D
+        else:
+            fc.append(f"[{cur}][s{i}]concat=n=2:v=1:a=0,settb=1/{FPS}[{out}]")
+            cur_len += segs[i][1]
+        cur = out
     o = os.path.join(tmp, "video.mp4")
-    vf = f"fps={FPS},select='{sel}',setpts=N/{FPS}/TB,{TONEMAP}"
-    z = cfg.get("zoom", 1.15)
-    if z and z > 1:
-        # alterna aberto / fechado a cada corte com salto real (disfarça jump cut)
-        zw, zh = int(1920 / z) // 2 * 2, int(1080 / z) // 2 * 2
-        cx, cy = cfg.get("zoom_centro", [0.54, 0.5])
-        x = int(min(max(cx * 1920 - zw / 2, 0), 1920 - zw)); y = int(min(max(cy * 1080 - zh / 2, 0), 1080 - zh))
-        fechado, estado, pos = [], False, 0
-        for i, (a, b) in enumerate(quadros):
-            if i > 0 and (a - quadros[i - 1][1]) / FPS >= ZOOM_SALTO_MIN:
-                estado = not estado
-            if estado:
-                fechado.append((pos, pos + (b - a) - 1))
-            pos += b - a
-        if fechado:
-            en = "+".join(f"between(n,{a},{b})" for a, b in fechado)
-            vf += (f",split[a][b];[b]crop={zw}:{zh}:{x}:{y},scale=1920:1080:flags=lanczos[z];"
-                   f"[a][z]overlay=0:0:enable='{en}',format=yuv420p")
-    subprocess.run(["ffmpeg", "-v", "error", "-stats", "-y", "-i", fonte, "-an", "-filter_complex", f"[0:v]{vf}",
-                    "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-profile:v", "high",
+    subprocess.run(["ffmpeg", "-v", "error", "-stats", "-y", *args, "-filter_complex", ";".join(fc),
+                    "-map", f"[{cur}]", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-profile:v", "high",
                     "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709",
                     "-colorspace", "bt709", "-r", str(FPS), o], check=True)
+    print(f"video: {cur_len} quadros, {sum(dis)} dissolves")
     return o
 
 def main():

@@ -1,7 +1,7 @@
 inicio,fim,duracao,inicio_tc,fim_tc,tipo,justificativa,texto_removido
 0.0,26.533,26.533,00:00.000,00:26.533,espera; inicio; refeita,"antes da aula: sentando e ajustando (ruídos de manuseio) | primeira tentativa da saudação, abandonada; refeita em 26.8s | ajustando microfone/cabelo entre tentativas",Seja muito bem-vindo!
 30.067,30.3,0.233,00:30.067,00:30.300,pausa,pausa de 0.23s encurtada (sem fala),
-37.1,45.433,8.333,00:37.100,00:45.433,pausa,pausa de 8.33s encurtada (sem fala),
+34.733,45.433,10.7,00:34.733,00:45.433,pausa,pausa de 10.70s encurtada (sem fala),
 51.967,107.867,55.9,00:51.967,01:47.867,refeita,3 tentativas da frase dos microplásticos; mantida a 4ª (108.0s),São milhões de pequenas partículas de plástico | São milhões de pequenas partículas de plástico que acabam indo parar na natureza e demoram milhares de anos | São milhões de partículas de plástico que acabam indo parar na natureza
 116.0,120.9,4.9,01:56.000,02:00.900,pausa,pausa de 4.90s encurtada (sem fala),
 124.4,128.3,3.9,02:04.400,02:08.300,refeita,primeira versão; refeita completa em 128.4s,"Não sei se vocês já sabem, mas já foi encontrado."

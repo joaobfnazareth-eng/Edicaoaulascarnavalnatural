@@ -1,7 +1,7 @@
 {
  "fonte": "brutos/0CE79673-112C-47E4-BD6D-27242E2EDFF6.MP4",
  "duracao_fonte": 518.063,
- "duracao_final": 181.333,
+ "duracao_final": 178.967,
  "trechos_mantidos": [
   {
    "inicio": 26.533,
@@ -11,9 +11,9 @@
   },
   {
    "inicio": 30.3,
-   "fim": 37.1,
+   "fim": 34.733,
    "inicio_tc": "00:30.300",
-   "fim_tc": "00:37.100"
+   "fim_tc": "00:34.733"
   },
   {
    "inicio": 45.433,
@@ -218,13 +218,13 @@
    "texto_removido": ""
   },
   {
-   "inicio": 37.1,
+   "inicio": 34.733,
    "fim": 45.433,
-   "duracao": 8.333,
-   "inicio_tc": "00:37.100",
+   "duracao": 10.7,
+   "inicio_tc": "00:34.733",
    "fim_tc": "00:45.433",
    "tipo": "pausa",
-   "justificativa": "pausa de 8.33s encurtada (sem fala)",
+   "justificativa": "pausa de 10.70s encurtada (sem fala)",
    "texto_removido": ""
   },
   {
