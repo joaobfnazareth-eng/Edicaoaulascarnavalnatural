@@ -21,7 +21,7 @@ XF = 0.020                 # crossfade de áudio em cada junção
 PAUSA_INTERNA_MAX = 0.45   # silêncio entre falas dentro de um trecho acima disso é comprimido
 PAUSA_INTERNA = 0.30       # ... para este valor
 SALTO_MIN = 0.8            # corte que remove pelo menos isso (s) ganha dissolve de vídeo
-DISSOLVE = 6               # quadros de dissolve (6 = 0,2 s), centrado na junção
+DISSOLVE = 2               # quadros de dissolve (2 = ~0,07 s, "corte macio"), centrado na junção
 
 TONEMAP = ("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,"
            "tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p")
