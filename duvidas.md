@@ -37,3 +37,12 @@ EDL completa (o que saiu, por quê e o texto removido): `cortes/M1-01_Introducao
 9. **Áudio normalizado para −16 LUFS** (padrão para vídeo na web). O original estava muito baixo (média −36 dB). → Ok?
 10. **Cor:** o iPhone gravou em HDR (HLG / Dolby Vision). Converti para SDR (BT.709) com tone mapping, senão a imagem fica lavada. → Confira pele e parede.
 11. **Rotação (v7):** o quadro estava inclinado ~2° (lado direito mais baixo, medido pelas prateleiras). Girei 2,0° no sentido anti-horário, com ampliação de ~6% para não aparecer canto preto (corta uma faixa fina nas bordas). → Ok? Vale para as outras aulas se a câmera não foi mexida — vou medir em cada arquivo.
+
+### Legendas (M1-01)
+
+12. **Arquivos:** `legendas/M1-01_Introducao.srt` e `.vtt` (53 legendas, máx. 2 linhas de 42 caracteres, sincronizadas com o início/fim real da voz). Texto revisado à mão em `legendas/M1-01_texto_revisado.txt`.
+13. **Escolhas de texto:**
+    - "Seja muito bem-vinda, bem-vindo" — o Whisper ouve "bem-vindo, bem-vindo"; usei a forma do roteiro.
+    - "reproduzir as **fórmulas**" (final ~01:13) — ela fala "formas"; na legenda corrigi para "fórmulas". → Prefere legenda fiel à fala?
+    - "glitters", "bioglitter", "Meus Primeiros Cosméticos Naturais", "Carnaval" com maiúscula.
+14. **Formato:** entrego SRT/VTT separados (para subir na plataforma, ativa/desativa). Também gerei uma prévia com a legenda gravada na imagem. → Quer a versão final com legenda gravada?
