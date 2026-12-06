@@ -1,0 +1,387 @@
+{
+ "fonte": "brutos/B042602F-42A8-4566-8509-F0646BE18746.MP4",
+ "duracao_fonte": 312.625,
+ "duracao_final": 138.233,
+ "trechos_mantidos": [
+  {
+   "inicio": 61.6,
+   "fim": 64.433,
+   "inicio_tc": "01:01.600",
+   "fim_tc": "01:04.433"
+  },
+  {
+   "inicio": 64.633,
+   "fim": 69.533,
+   "inicio_tc": "01:04.633",
+   "fim_tc": "01:09.533"
+  },
+  {
+   "inicio": 69.733,
+   "fim": 70.967,
+   "inicio_tc": "01:09.733",
+   "fim_tc": "01:10.967"
+  },
+  {
+   "inicio": 77.267,
+   "fim": 81.767,
+   "inicio_tc": "01:17.267",
+   "fim_tc": "01:21.767"
+  },
+  {
+   "inicio": 87.2,
+   "fim": 93.4,
+   "inicio_tc": "01:27.200",
+   "fim_tc": "01:33.400"
+  },
+  {
+   "inicio": 97.4,
+   "fim": 108.567,
+   "inicio_tc": "01:37.400",
+   "fim_tc": "01:48.567"
+  },
+  {
+   "inicio": 108.9,
+   "fim": 110.333,
+   "inicio_tc": "01:48.900",
+   "fim_tc": "01:50.333"
+  },
+  {
+   "inicio": 132.333,
+   "fim": 141.767,
+   "inicio_tc": "02:12.333",
+   "fim_tc": "02:21.767"
+  },
+  {
+   "inicio": 142.0,
+   "fim": 147.967,
+   "inicio_tc": "02:22.000",
+   "fim_tc": "02:27.967"
+  },
+  {
+   "inicio": 150.867,
+   "fim": 152.533,
+   "inicio_tc": "02:30.867",
+   "fim_tc": "02:32.533"
+  },
+  {
+   "inicio": 152.833,
+   "fim": 167.433,
+   "inicio_tc": "02:32.833",
+   "fim_tc": "02:47.433"
+  },
+  {
+   "inicio": 167.967,
+   "fim": 182.833,
+   "inicio_tc": "02:47.967",
+   "fim_tc": "03:02.833"
+  },
+  {
+   "inicio": 183.133,
+   "fim": 189.1,
+   "inicio_tc": "03:03.133",
+   "fim_tc": "03:09.100"
+  },
+  {
+   "inicio": 189.533,
+   "fim": 192.567,
+   "inicio_tc": "03:09.533",
+   "fim_tc": "03:12.567"
+  },
+  {
+   "inicio": 195.3,
+   "fim": 197.833,
+   "inicio_tc": "03:15.300",
+   "fim_tc": "03:17.833"
+  },
+  {
+   "inicio": 198.067,
+   "fim": 200.033,
+   "inicio_tc": "03:18.067",
+   "fim_tc": "03:20.033"
+  },
+  {
+   "inicio": 208.633,
+   "fim": 212.833,
+   "inicio_tc": "03:28.633",
+   "fim_tc": "03:32.833"
+  },
+  {
+   "inicio": 213.067,
+   "fim": 221.167,
+   "inicio_tc": "03:33.067",
+   "fim_tc": "03:41.167"
+  },
+  {
+   "inicio": 236.967,
+   "fim": 243.267,
+   "inicio_tc": "03:56.967",
+   "fim_tc": "04:03.267"
+  },
+  {
+   "inicio": 243.433,
+   "fim": 245.767,
+   "inicio_tc": "04:03.433",
+   "fim_tc": "04:05.767"
+  },
+  {
+   "inicio": 252.367,
+   "fim": 257.333,
+   "inicio_tc": "04:12.367",
+   "fim_tc": "04:17.333"
+  },
+  {
+   "inicio": 257.6,
+   "fim": 270.133,
+   "inicio_tc": "04:17.600",
+   "fim_tc": "04:30.133"
+  },
+  {
+   "inicio": 283.933,
+   "fim": 291.433,
+   "inicio_tc": "04:43.933",
+   "fim_tc": "04:51.433"
+  }
+ ],
+ "remocoes": [
+  {
+   "inicio": 0.0,
+   "fim": 61.6,
+   "duracao": 61.6,
+   "inicio_tc": "00:00.000",
+   "fim_tc": "01:01.600",
+   "tipo": "refeita",
+   "justificativa": "1ª versão completa da abertura ('Para quem nunca fez cosmético antes...'); ela recomeçou a abertura depois de 'piu piu piu' — mantida a última versão",
+   "texto_removido": "Para quem nunca... | Para quem nunca fez cosmético antes, essa aqui é uma parte importante, talvez tenha algum estranhamento na hora de você ler as fórmulas, então vou explicar um pouquinho de como que eu coloco elas aqui no curso, que é a forma como vocês também vão encontrar na internet, se vocês forem pesquisar outras receitas. | Piu, piu, piu | Antes da gente começar..."
+  },
+  {
+   "inicio": 64.433,
+   "fim": 64.633,
+   "duracao": 0.2,
+   "inicio_tc": "01:04.433",
+   "fim_tc": "01:04.633",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.20s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 69.533,
+   "fim": 69.733,
+   "duracao": 0.2,
+   "inicio_tc": "01:09.533",
+   "fim_tc": "01:09.733",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.20s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 70.967,
+   "fim": 77.267,
+   "duracao": 6.3,
+   "inicio_tc": "01:10.967",
+   "fim_tc": "01:17.267",
+   "tipo": "pausa",
+   "justificativa": "pausa de 6.30s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 81.767,
+   "fim": 87.2,
+   "duracao": 5.433,
+   "inicio_tc": "01:21.767",
+   "fim_tc": "01:27.200",
+   "tipo": "pausa",
+   "justificativa": "pausa de 5.43s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 93.4,
+   "fim": 97.4,
+   "duracao": 4.0,
+   "inicio_tc": "01:33.400",
+   "fim_tc": "01:37.400",
+   "tipo": "pausa",
+   "justificativa": "pausa de 4.00s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 108.567,
+   "fim": 108.9,
+   "duracao": 0.333,
+   "inicio_tc": "01:48.567",
+   "fim_tc": "01:48.900",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.33s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 110.333,
+   "fim": 132.333,
+   "duracao": 22.0,
+   "inicio_tc": "01:50.333",
+   "fim_tc": "02:12.333",
+   "tipo": "refeita",
+   "justificativa": "1ª versão de 'Então, a quantidade em grama...'",
+   "texto_removido": "Então, a quantidade em grama, ela mostra, né? Se eu pegar isso aqui e pesar, quanto exatamente eu vou colocar naquela fórmula ali."
+  },
+  {
+   "inicio": 141.767,
+   "fim": 142.0,
+   "duracao": 0.233,
+   "inicio_tc": "02:21.767",
+   "fim_tc": "02:22.000",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.23s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 147.967,
+   "fim": 150.867,
+   "duracao": 2.9,
+   "inicio_tc": "02:27.967",
+   "fim_tc": "02:30.867",
+   "tipo": "pausa",
+   "justificativa": "pausa de 2.90s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 152.533,
+   "fim": 152.833,
+   "duracao": 0.3,
+   "inicio_tc": "02:32.533",
+   "fim_tc": "02:32.833",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.30s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 167.433,
+   "fim": 167.967,
+   "duracao": 0.533,
+   "inicio_tc": "02:47.433",
+   "fim_tc": "02:47.967",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.53s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 182.833,
+   "fim": 183.133,
+   "duracao": 0.3,
+   "inicio_tc": "03:02.833",
+   "fim_tc": "03:03.133",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.30s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 189.1,
+   "fim": 189.533,
+   "duracao": 0.433,
+   "inicio_tc": "03:09.100",
+   "fim_tc": "03:09.533",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.43s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 192.567,
+   "fim": 195.3,
+   "duracao": 2.733,
+   "inicio_tc": "03:12.567",
+   "fim_tc": "03:15.300",
+   "tipo": "pausa",
+   "justificativa": "pausa de 2.73s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 197.833,
+   "fim": 198.067,
+   "duracao": 0.233,
+   "inicio_tc": "03:17.833",
+   "fim_tc": "03:18.067",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.23s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 200.033,
+   "fim": 208.633,
+   "duracao": 8.6,
+   "inicio_tc": "03:20.033",
+   "fim_tc": "03:28.633",
+   "tipo": "pausa",
+   "justificativa": "pausa de 8.60s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 212.833,
+   "fim": 213.067,
+   "duracao": 0.233,
+   "inicio_tc": "03:32.833",
+   "fim_tc": "03:33.067",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.23s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 221.167,
+   "fim": 236.967,
+   "duracao": 15.8,
+   "inicio_tc": "03:41.167",
+   "fim_tc": "03:56.967",
+   "tipo": "refeita",
+   "justificativa": "'Tem essa calculadora e também a calculadora de compras que ajuda a...' interrompida e refeita",
+   "texto_removido": "Tem essa calculadora e também a calculadora de compras que ajuda a..."
+  },
+  {
+   "inicio": 243.267,
+   "fim": 243.433,
+   "duracao": 0.167,
+   "inicio_tc": "04:03.267",
+   "fim_tc": "04:03.433",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.17s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 245.767,
+   "fim": 252.367,
+   "duracao": 6.6,
+   "inicio_tc": "04:05.767",
+   "fim_tc": "04:12.367",
+   "tipo": "refeita",
+   "justificativa": "'para fazer' repetido 3x; mantida a última ('Para fazer aqueles cosméticos específicos')",
+   "texto_removido": "para fazer | A... | Para fazer aquele..."
+  },
+  {
+   "inicio": 257.333,
+   "fim": 257.6,
+   "duracao": 0.267,
+   "inicio_tc": "04:17.333",
+   "fim_tc": "04:17.600",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.27s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 270.133,
+   "fim": 283.933,
+   "duracao": 13.8,
+   "inicio_tc": "04:30.133",
+   "fim_tc": "04:43.933",
+   "tipo": "pausa",
+   "justificativa": "pausa longa + 'E se...' interrompido",
+   "texto_removido": "E se..."
+  },
+  {
+   "inicio": 291.433,
+   "fim": 312.625,
+   "duracao": 21.192,
+   "inicio_tc": "04:51.433",
+   "fim_tc": "05:12.625",
+   "tipo": "fim",
+   "justificativa": "depois da última fala",
+   "texto_removido": ""
+  }
+ ]
+}

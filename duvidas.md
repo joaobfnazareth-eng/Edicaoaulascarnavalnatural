@@ -56,3 +56,11 @@ Mesma régua aprovada na M1-01: cortes justos, corte macio de 2 quadros, rotaç�
 3. **Emenda "Geralmente a gente começa seguindo uma fórmula já pronta" + "e aí aos pouquinhos…"** (final ~02:11–02:15): a refeita começava direto em "E aí aos pouquinhos", então juntei o começo da 1ª tentativa com a 2ª para não perder a ideia. Também tirei um "Então…" arrastado antes disso. → Escute a junção.
 4. **"adicionar mais cor"** (final ~01:32): a transcrição automática ouviu "couro"; na fala está "cor". Sem alteração.
 5. **"Não tenham medo. De experimentar sempre."** no fim repete o que ela já disse — mantive (repetição de fechamento, didática).
+
+## M2-05 Como ler as fórmulas (bruto `B042602F…MP4`, 5:13 → final 2:18)
+
+1. **Abertura gravada duas vezes** — bruto 00:26 e 01:01 (depois de um "piu piu piu"). Mantive a **última** ("Antes da gente entrar em cada um dos cosméticos…").
+   A 1ª tinha uma ideia que a última não tem: *"talvez tenha algum estranhamento na hora de você ler as fórmulas… é a forma como vocês também vão encontrar na internet, se forem pesquisar outras receitas."* → Quer que eu inclua essa frase?
+2. **"…que você precisa comprar / para fazer aqueles cosméticos específicos"** (final ~01:52): ela repetiu "para fazer" 3 vezes; emendei com a última. → Escute a junção.
+3. **"Porque se você, eu tô fazendo, por exemplo…"** (final ~00:49): autocorreção no meio da fala contínua, sem pausa para cortar com segurança. Mantive.
+4. **Roteiro:** o Notion começa esta aula com "Chegou a hora de colocar a mão na massa…" e termina com "Agora sim, bora começar". Isso **não está** nesta gravação (talvez em outro arquivo).

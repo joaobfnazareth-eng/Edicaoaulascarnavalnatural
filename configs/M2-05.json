@@ -1,0 +1,139 @@
+{
+ "fonte": "brutos/B042602F-42A8-4566-8509-F0646BE18746.MP4",
+ "saida": "M2-05_Como-ler-as-formulas.mp4",
+ "cabeca": 0.15,
+ "cauda": 0.6,
+ "rotacao": 2.0,
+ "falas": [
+  [
+   61.74,
+   69.48,
+   "frase"
+  ],
+  [
+   69.8,
+   70.94,
+   "junta"
+  ],
+  [
+   77.3,
+   81.74,
+   "junta"
+  ],
+  [
+   87.22,
+   93.34,
+   "frase"
+  ],
+  [
+   97.34,
+   108.5,
+   "frase"
+  ],
+  [
+   108.96,
+   110.32,
+   "frase"
+  ],
+  [
+   132.38,
+   140.8,
+   "frase"
+  ],
+  [
+   141.12,
+   141.72,
+   "frase"
+  ],
+  [
+   142.08,
+   147.94,
+   "frase"
+  ],
+  [
+   150.92,
+   167.64,
+   "frase"
+  ],
+  [
+   168.04,
+   189.1,
+   "frase"
+  ],
+  [
+   189.62,
+   192.54,
+   "frase"
+  ],
+  [
+   195.18,
+   199.98,
+   "frase"
+  ],
+  [
+   208.7,
+   221.1,
+   "frase"
+  ],
+  [
+   237.02,
+   245.77,
+   "junta",
+   0.0
+  ],
+  [
+   252.46,
+   270.08,
+   "frase"
+  ],
+  [
+   284.0,
+   290.88,
+   "fim"
+  ]
+ ],
+ "remocoes": [
+  {
+   "inicio": 0,
+   "fim": 61.5,
+   "tipo": "refeita",
+   "justificativa": "1ª versão completa da abertura ('Para quem nunca fez cosmético antes...'); ela recomeçou a abertura depois de 'piu piu piu' — mantida a última versão",
+   "texto": "Para quem nunca... | Para quem nunca fez cosmético antes, essa aqui é uma parte importante, talvez tenha algum estranhamento na hora de você ler as fórmulas, então vou explicar um pouquinho de como que eu coloco elas aqui no curso, que é a forma como vocês também vão encontrar na internet, se vocês forem pesquisar outras receitas. | Piu, piu, piu | Antes da gente começar..."
+  },
+  {
+   "inicio": 110.5,
+   "fim": 132.2,
+   "tipo": "refeita",
+   "justificativa": "1ª versão de 'Então, a quantidade em grama...'",
+   "texto": "Então, a quantidade em grama, ela mostra, né? Se eu pegar isso aqui e pesar, quanto exatamente eu vou colocar naquela fórmula ali."
+  },
+  {
+   "inicio": 221.2,
+   "fim": 236.9,
+   "tipo": "refeita",
+   "justificativa": "'Tem essa calculadora e também a calculadora de compras que ajuda a...' interrompida e refeita",
+   "texto": "Tem essa calculadora e também a calculadora de compras que ajuda a..."
+  },
+  {
+   "inicio": 245.8,
+   "fim": 252.4,
+   "tipo": "refeita",
+   "justificativa": "'para fazer' repetido 3x; mantida a última ('Para fazer aqueles cosméticos específicos')",
+   "texto": "para fazer | A... | Para fazer aquele..."
+  },
+  {
+   "inicio": 270.2,
+   "fim": 283.9,
+   "tipo": "pausa",
+   "justificativa": "pausa longa + 'E se...' interrompido",
+   "texto": "E se..."
+  },
+  {
+   "inicio": 291.0,
+   "fim": 400,
+   "tipo": "fim",
+   "justificativa": "depois da última fala",
+   "texto": ""
+  }
+ ]
+}

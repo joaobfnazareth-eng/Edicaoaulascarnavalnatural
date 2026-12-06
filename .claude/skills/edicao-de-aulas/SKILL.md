@@ -79,8 +79,13 @@ Whisper em ruído — ignore.
 - `remocoes` só anota a EDL (por quê saiu, texto removido).
 - `rotacao`: rode `scripts/medir_rotacao.py <bruto>` e confira num quadro. Positivo = gira anti-horário (lado direito
   estava mais baixo). Abaixo de ~0,4° deixe 0. O script amplia o mínimo para não aparecer canto preto.
-- Emenda precisa no meio de uma tomada: `scripts/trecho.py <wav16> ini-fim` dá o tempo de cada palavra
-  (o Whisper adianta ~0,35–0,5 s em relação à energia; confirme pelo início real da voz).
+- Emenda precisa no meio de uma tomada: `scripts/trecho.py <wav16> ini-fim` dá o tempo aproximado de cada
+  palavra (o Whisper erra de 0 a 0,7 s). Para cravar o ponto, use `scripts/testar_corte.py <wav16> <ini> f1 f2 f3`:
+  transcreve o áudio cortado em cada candidato — escolha o primeiro em que a palavra sai inteira, de preferência
+  num vale de energia. Prefira emendar onde a fala recomeça igual ("comprar | para fazer aqueles…" usando o
+  "para fazer" da última tentativa) em vez de cortar no meio de fala contínua.
+- Abertura inteira gravada duas vezes (ela "reseta" e recomeça a aula): fica a última; anote a 1ª em `duvidas.md`
+  com o que ela tinha de diferente.
 
 ### 4. Conferir a EDL e renderizar
 ```
