@@ -1,0 +1,79 @@
+inicio,fim,duracao,inicio_tc,fim_tc,tipo,justificativa,texto_removido
+0.0,40.0,40.0,00:00.000,00:40.000,inicio,falsos começos e 1ª versão da abertura,"Então, como eu disse antes... | Então, como eu já tinha comentado... | Então antes de começar a gente vai falar um pouquinho dos ingredientes que a gente vai usar, principalmente da parte de pigmentos."
+46.833,53.667,6.833,00:46.833,00:53.667,pausa,pausa de 6.83s encurtada (sem fala),
+57.933,58.2,0.267,00:57.933,00:58.200,pausa,pausa de 0.27s encurtada (sem fala),
+59.0,59.4,0.4,00:59.000,00:59.400,pausa,pausa de 0.40s encurtada (sem fala),
+66.733,82.133,15.4,01:06.733,01:22.133,pausa,pausa de 15.40s encurtada (sem fala),
+85.567,85.867,0.3,01:25.567,01:25.867,pausa,pausa de 0.30s encurtada (sem fala),
+89.467,91.9,2.433,01:29.467,01:31.900,refeita,"emenda: 'mas se você já fez algum outro cosmético antes,' + 'você vai ver que os princípios são os mesmos' (refeita)",você vai ver que os princípios são...
+99.4,124.133,24.733,01:39.400,02:04.133,refeita,versões interrompidas de 'Então vamos falar agora sobre os responsáveis...',Então vamos falar agora sobre os responsáveis por trazer essa cor. para os nossos... | Então vamos falar agora sobre os responsáveis.
+129.5,162.7,33.2,02:09.500,02:42.700,refeita,2 versões anteriores de 'acho importante falar da origem desses materiais...',"E é que eu acho que é importante trazer isso de uma forma um pouquinho mais detalhada, porque tem... | ...porque tem muita confusão na hora de comprar."
+172.333,183.833,11.5,02:52.333,03:03.833,refeita,"'Então, quando a gente está falando de pigmentos...' e 'E existem basicamente duas grandes famílias.' refeitos","Então, quando a gente está falando de pigmentos... | E existem basicamente duas grandes famílias."
+189.167,197.933,8.767,03:09.167,03:17.933,refeita,"'Então, quando a gente está falando de pigmentos...' e 'E existem basicamente duas grandes famílias.' refeitos","Então, quando a gente está falando de pigmentos... | E existem basicamente duas grandes famílias."
+200.6,200.767,0.167,03:20.600,03:20.767,pausa,pausa de 0.17s encurtada (sem fala),
+204.033,204.333,0.3,03:24.033,03:24.333,pausa,pausa de 0.30s encurtada (sem fala),
+205.333,238.7,33.367,03:25.333,03:58.700,refeita,"várias tentativas de 'começando pelos óxidos / óxido de ferro, ele é um composto'","Então, vamos começar pelos óxidos, o óxido de ferro. | Então, começando pelos óxidos. | Então, começando pelo óxido de ferro. Ele é um... ele é um Composto."
+242.667,245.1,2.433,04:02.667,04:05.100,refeita,emenda: '...composto mineral' + 'que a gente encontra na natureza' (refeita),que a gente encontra na...
+250.4,256.6,6.2,04:10.400,04:16.600,pausa,pausa de 6.20s encurtada (sem fala),
+266.567,345.333,78.767,04:26.567,05:45.333,refeita,3 versões anteriores do trecho óxido vermelho/amarelo/preto (inclui comentário interrompido sobre um batom); mantida a última,"Então existe o óxido de ferro vermelho, amarelo e preto, e a combinação entre eles dá para criar uma enorme gama de cores... | Então basicamente a gente tem o óxido de ferro vermelho, amarelo e preto. (2x) | E a partir da combinação dessas três cores... e até mais alaranjado. E os vermelhos, claro, por exemplo, de batom. Que esse daqui é um... É um óxido de ferro misturado com... Com o mi."
+349.033,349.4,0.367,05:49.033,05:49.400,pausa,pausa de 0.37s encurtada (sem fala),
+358.467,358.667,0.2,05:58.467,05:58.667,pausa,pausa de 0.20s encurtada (sem fala),
+368.0,372.167,4.167,06:08.000,06:12.167,pausa,pausa de 4.17s encurtada (sem fala),
+378.033,378.267,0.233,06:18.033,06:18.267,pausa,pausa de 0.23s encurtada (sem fala),
+381.067,393.2,12.133,06:21.067,06:33.200,pausa,pausa de 12.13s encurtada (sem fala),
+403.833,453.3,49.467,06:43.833,07:33.300,refeita,2 versões anteriores de 'Isso não significa necessariamente que eles são ruins...',E isso não necessariamente significa que ele não pode ser usado na cosmética natural. | E isso não necessariamente significa que eles sejam ruins... grau de pureza maior desses minerais que estão ali. | Isso não significa necessariamente que você não possa usar...
+459.433,459.733,0.3,07:39.433,07:39.733,pausa,pausa de 0.30s encurtada (sem fala),
+474.4,474.7,0.3,07:54.400,07:54.700,pausa,pausa de 0.30s encurtada (sem fala),
+476.233,485.8,9.567,07:56.233,08:05.800,pausa,pausa de 9.57s encurtada (sem fala),
+490.067,493.467,3.4,08:10.067,08:13.467,pausa,pausa de 3.40s encurtada (sem fala),
+498.067,498.3,0.233,08:18.067,08:18.300,pausa,pausa de 0.23s encurtada (sem fala),
+499.7,510.9,11.2,08:19.700,08:30.900,refeita,"'Então, ou você compra de fornecedores que...' interrompido","Então, ou você compra de fornecedores que..."
+515.0,523.667,8.667,08:35.000,08:43.667,refeita,"emenda: '...que eu indico aqui,' + 'ou você lê as especificações técnicas' (a 1ª continuação 'ou você sempre faz uma verificação muito...' foi abandonada)",ou você sempre faz uma verificação muito...
+529.567,536.567,7.0,08:49.567,08:56.567,refeita,'E também o controle...' interrompido,E também o controle...
+543.3,556.233,12.933,09:03.300,09:16.233,refeita,'Agora a gente vai falar das micas.' refeito,Agora a gente vai falar das micas.
+560.033,560.2,0.167,09:20.033,09:20.200,pausa,pausa de 0.17s encurtada (sem fala),
+563.933,567.767,3.833,09:23.933,09:27.767,pausa,pausa de 3.83s encurtada (sem fala),
+570.667,582.8,12.133,09:30.667,09:42.800,pausa,pausa de 12.13s encurtada (sem fala),
+583.967,587.567,3.6,09:43.967,09:47.567,refeita,emenda: 'E elas têm uma estrutura' + 'que é como se fossem várias folhas...' (refeita),que é como se fossem várias...
+592.333,592.667,0.333,09:52.333,09:52.667,pausa,pausa de 0.33s encurtada (sem fala),
+597.067,597.233,0.167,09:57.067,09:57.233,pausa,pausa de 0.17s encurtada (sem fala),
+598.533,613.0,14.467,09:58.533,10:13.000,pausa,"pausa gesticulando/pensando, sem fala",
+618.033,618.267,0.233,10:18.033,10:18.267,pausa,pausa de 0.23s encurtada (sem fala),
+622.233,640.433,18.2,10:22.233,10:40.433,refeita,pausa + 'Nem sempre as micas que a gente compra...' interrompido 2x,Nem sempre as micas que a gente compra... | Nem sempre.
+648.967,653.867,4.9,10:48.967,10:53.867,pausa,pausa de 4.90s encurtada (sem fala),
+659.367,666.433,7.067,10:59.367,11:06.433,pausa,pausa de 7.07s encurtada (sem fala),
+672.7,677.533,4.833,11:12.700,11:17.533,refeita,emenda: '...diferentes efeitos' + 'relacionando cor com brilho' (refeita),relacionando cor com brilho.
+680.3,680.6,0.3,11:20.300,11:20.600,pausa,pausa de 0.30s encurtada (sem fala),
+682.9,683.133,0.233,11:22.900,11:23.133,pausa,pausa de 0.23s encurtada (sem fala),
+686.6,688.9,2.3,11:26.600,11:28.900,pausa,pausa de 2.30s encurtada (sem fala),
+692.067,700.733,8.667,11:32.067,11:40.733,pausa,pausa de 8.67s encurtada (sem fala),
+706.733,706.933,0.2,11:46.733,11:46.933,pausa,pausa de 0.20s encurtada (sem fala),
+708.333,727.8,19.467,11:48.333,12:07.800,refeita,"'Então, como que a gente evita cair?' refeito","Então, como que a gente evita cair?"
+731.467,731.7,0.233,12:11.467,12:11.700,pausa,pausa de 0.23s encurtada (sem fala),
+734.533,742.3,7.767,12:14.533,12:22.300,pausa,pausa de 7.77s encurtada (sem fala),
+746.433,746.667,0.233,12:26.433,12:26.667,pausa,pausa de 0.23s encurtada (sem fala),
+755.067,774.933,19.867,12:35.067,12:54.933,refeita,versões anteriores de 'procurar o nome INCI e o Color Index',Então você sempre vai procurar o nome INCI e também o Color Index daqui. | E também o Color Index daquele...
+778.8,779.033,0.233,12:58.800,12:59.033,pausa,pausa de 0.23s encurtada (sem fala),
+785.967,786.5,0.533,13:05.967,13:06.500,pausa,pausa de 0.53s encurtada (sem fala),
+789.0,792.067,3.067,13:09.000,13:12.067,pausa,pausa de 3.07s encurtada (sem fala),
+795.9,806.5,10.6,13:15.900,13:26.500,pausa,pausa de 10.60s encurtada (sem fala),
+808.367,808.633,0.267,13:28.367,13:28.633,pausa,pausa de 0.27s encurtada (sem fala),
+820.367,833.4,13.033,13:40.367,13:53.400,refeita,"'E pra facilitar, né, essa nossa...' interrompido","E pra facilitar, né, essa nossa..."
+841.9,842.1,0.2,14:01.900,14:02.100,pausa,pausa de 0.20s encurtada (sem fala),
+858.433,858.633,0.2,14:18.433,14:18.633,pausa,pausa de 0.20s encurtada (sem fala),
+865.967,885.067,19.1,14:25.967,14:45.067,refeita,'E se você ainda é novo nesse universo...' interrompido 2x,E se você ainda é novo nesse universo a gente... | E se você ainda é novo...
+892.433,893.033,0.6,14:52.433,14:53.033,pausa,pausa de 0.60s encurtada (sem fala),
+895.2,905.9,10.7,14:55.200,15:05.900,refeita,"'Então, é um ótimo lugar para começar, porque...' interrompido","Então, é um ótimo lugar para começar, porque..."
+916.0,916.2,0.2,15:16.000,15:16.200,pausa,pausa de 0.20s encurtada (sem fala),
+934.367,934.7,0.333,15:34.367,15:34.700,pausa,pausa de 0.33s encurtada (sem fala),
+937.533,945.067,7.533,15:37.533,15:45.067,pausa,pausa de 7.53s encurtada (sem fala),
+954.2,954.667,0.467,15:54.200,15:54.667,pausa,pausa de 0.47s encurtada (sem fala),
+956.633,956.8,0.167,15:56.633,15:56.800,pausa,pausa de 0.17s encurtada (sem fala),
+958.367,958.567,0.2,15:58.367,15:58.567,pausa,pausa de 0.20s encurtada (sem fala),
+966.9,967.1,0.2,16:06.900,16:07.100,pausa,pausa de 0.20s encurtada (sem fala),
+975.033,980.733,5.7,16:15.033,16:20.733,pausa,pausa de 5.70s encurtada (sem fala),
+985.367,985.6,0.233,16:25.367,16:25.600,pausa,pausa de 0.23s encurtada (sem fala),
+988.833,995.733,6.9,16:28.833,16:35.733,refeita,'E geralmente os fornecedores também colocam a indicação.' refeito,E geralmente os fornecedores também colocam a indicação.
+998.8,999.033,0.233,16:38.800,16:39.033,pausa,pausa de 0.23s encurtada (sem fala),
+1002.9,1046.433,43.533,16:42.900,17:26.433,refeita,repetição 'Aquele pigmento ali.' + 2 versões do fechamento; mantida a última,Aquele pigmento ali. | Acho que com isso vocês já conseguem ter uma base melhor em entender sobre... | Acho que com isso vocês já conseguem ter uma base melhor. E a gente pode finalmente começar a de fato colocar a mão na massa.
+1054.433,1069.532,15.098,17:34.433,17:49.532,fim,depois da última fala,

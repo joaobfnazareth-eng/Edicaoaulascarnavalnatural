@@ -91,3 +91,21 @@ Mesma régua aprovada na M1-01: cortes justos, corte macio de 2 quadros, rotaç�
    - "…compartilhar fotos, imagens / e como está sendo esse processo para você?" (~00:37).
 
    → Escute as junções.
+
+## M2-04 Pigmentos (bruto `E9F338EE…MP4`, 17:50 → final ~6:56)
+
+Aula com muitas refeitas (mais de 20). Regra aplicada em todas: fica a última versão completa. O que foi removido está na EDL, com o texto: `cortes/M2-04_Pigmentos.edl.csv`.
+
+1. **Óxido de ferro vermelho/amarelo/preto:** ela explicou 4 vezes (bruto 04:34–05:48). Mantive a última: "Então a gente tem o óxido de ferro, o vermelho, o amarelo e o preto. E com esses três combinados…".
+   Numa das versões anteriores ela começou a mostrar um produto ("Que esse daqui é um… óxido de ferro misturado com… com o mi[ca]") e parou no meio. → Era para mostrar algo ali?
+2. **Cinco emendas de frase recomeçada:**
+   - "…já fez algum outro cosmético antes, / você vai ver que os princípios são os mesmos";
+   - "…ele é um composto mineral / que a gente encontra na natureza";
+   - "…de fornecedores confiáveis, que eu indico aqui, / ou você lê as especificações técnicas";
+   - "E elas têm uma estrutura / que é como se fossem várias folhas…";
+   - "…crie diferentes efeitos / relacionando cor com brilho".
+
+   → Escute as junções.
+3. **Pausas cortadas** (bruto 09:58, 10:22, 13:40, 14:26): ela gesticulando ou pensando, sem demonstração.
+4. **Fechamento:** mantive a última versão ("Acho que com isso vocês já conseguem ter uma base melhor sobre os pigmentos e a gente já consegue finalmente começar a praticar."). A anterior terminava com "colocar a mão na massa".
+5. **"mica sintética":** a transcrição automática ouviu "micossintética", mas é só grafia, e o áudio está normal.

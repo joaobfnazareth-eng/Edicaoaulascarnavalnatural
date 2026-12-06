@@ -76,6 +76,10 @@ Whisper em ruído — ignore.
   vira corte exato e não é reajustado) e ~`0.65` para segurar um sorriso/gesto (~0,5 s a mais que o normal).
 - Pausas ≤ 1 s entre falas consecutivas mantidas ficam como estão; silêncios internos > 0,35 s viram ~0,18 s
   (`sem_comprimir` protege demonstrações em silêncio).
+- **Pausas longas (> ~8 s) entre falas mantidas:** antes de cortar, olhe os quadros com
+  `scripts/ver_pausas.sh <bruto> <raiz>/tmp/<cod> ini-fim ...`. Se ela está mostrando algo que acabou de explicar
+  (ex.: a esponja manchada), mantenha 1–2 s dessa imagem (4º campo da fala ≈ 1,5). Olhando anotações, pensando,
+  limpando as mãos → corte, e liste em `duvidas.md` com timecode do bruto.
 - `remocoes` só anota a EDL (por quê saiu, texto removido).
 - `rotacao`: rode `scripts/medir_rotacao.py <bruto>` e confira num quadro. Positivo = gira anti-horário (lado direito
   estava mais baixo). Abaixo de ~0,4° deixe 0. O script amplia o mínimo para não aparecer canto preto.
