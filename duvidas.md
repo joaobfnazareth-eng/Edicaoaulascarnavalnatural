@@ -1,6 +1,6 @@
 # Dúvidas para aprovação
 
-## M1-01 Introdução (bruto `0CE79673…MP4`, 8:38 → final 2:52, v6)
+## M1-01 Introdução (bruto `0CE79673…MP4`, 8:38 → final 2:52, v7)
 
 Timecodes: **bruto** = arquivo original; **final** = `finais/M1-01_Introducao.mp4`.
 EDL completa (o que saiu, por quê e o texto removido): `cortes/M1-01_Introducao.edl.csv`.
@@ -36,3 +36,4 @@ EDL completa (o que saiu, por quê e o texto removido): `cortes/M1-01_Introducao
 8. **Jump cuts (v6):** sem zoom. Cada corte que remove ≥ 0,8 s ganha um dissolve de 2 quadros (~0,07 s, "corte macio") centrado na junção, sem alterar duração nem sincronia (conferido quadro a quadro). → Ficou bom ou prefere corte 100% seco?
 9. **Áudio normalizado para −16 LUFS** (padrão para vídeo na web). O original estava muito baixo (média −36 dB). → Ok?
 10. **Cor:** o iPhone gravou em HDR (HLG / Dolby Vision). Converti para SDR (BT.709) com tone mapping, senão a imagem fica lavada. → Confira pele e parede.
+11. **Rotação (v7):** o quadro estava inclinado ~2° (lado direito mais baixo, medido pelas prateleiras). Girei 2,0° no sentido anti-horário, com ampliação de ~6% para não aparecer canto preto (corta uma faixa fina nas bordas). → Ok? Vale para as outras aulas se a câmera não foi mexida — vou medir em cada arquivo.

@@ -181,6 +181,17 @@ def audio(fonte, quadros, tmp):
     ww.writeframes(np.clip(out, -32768, 32767).astype(np.int16).tobytes()); ww.close()
     return o
 
+def rotacao(cfg):
+    """Endireita o quadro: cfg["rotacao"] em graus, positivo = gira no sentido anti-horário.
+    Amplia o mínimo necessário para não aparecer canto preto."""
+    import math
+    g = cfg.get("rotacao", 0)
+    if not g:
+        return ""
+    t = math.radians(abs(g)); z = math.cos(t) + 16 / 9 * math.sin(t)
+    return (f",rotate={-g}*PI/180:ow=iw:oh=ih:c=black,scale=trunc(iw*{z:.4f}/2)*2:trunc(ih*{z:.4f}/2)*2:flags=lanczos,"
+            f"crop=1920:1080,format=yuv420p")
+
 def video(fonte, quadros, tmp, cfg):
     """Renderiza cada trecho (com quadros extras de folga) e junta com dissolve curto nos saltos."""
     D = cfg.get("dissolve", DISSOLVE); h = D // 2
@@ -197,7 +208,7 @@ def video(fonte, quadros, tmp, cfg):
     sel = "+".join(f"between(n,{ea},{eb-1})" for ea, eb, _ in ext)
     inter = os.path.join(tmp, "intermediario.mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-stats", "-y", "-i", fonte, "-an",
-                    "-vf", f"fps={FPS},select='{sel}',setpts=N/{FPS}/TB,{TONEMAP}",
+                    "-vf", f"fps={FPS},select='{sel}',setpts=N/{FPS}/TB,{TONEMAP}{rotacao(cfg)}",
                     "-c:v", "libx264", "-preset", "ultrafast", "-crf", "12", "-g", "1",
                     "-video_track_timescale", str(FPS), inter], check=True)
     # passo 2: cada trecho lido do intermediário (todo quadro é quadro-chave -> corte exato)

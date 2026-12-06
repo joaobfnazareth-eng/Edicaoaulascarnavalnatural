@@ -1,7 +1,7 @@
 {
  "fonte": "brutos/0CE79673-112C-47E4-BD6D-27242E2EDFF6.MP4",
  "duracao_fonte": 518.063,
- "duracao_final": 172.267,
+ "duracao_final": 172.433,
  "trechos_mantidos": [
   {
    "inicio": 26.7,
@@ -185,9 +185,9 @@
   },
   {
    "inicio": 425.2,
-   "fim": 431.0,
+   "fim": 431.167,
    "inicio_tc": "07:05.200",
-   "fim_tc": "07:11.000"
+   "fim_tc": "07:11.167"
   },
   {
    "inicio": 435.433,
@@ -538,10 +538,10 @@
    "texto_removido": ""
   },
   {
-   "inicio": 431.0,
+   "inicio": 431.167,
    "fim": 435.433,
-   "duracao": 4.433,
-   "inicio_tc": "07:11.000",
+   "duracao": 4.267,
+   "inicio_tc": "07:11.167",
    "fim_tc": "07:15.433",
    "tipo": "refeita",
    "justificativa": "primeira versão da frase; refeita em 435.5s",

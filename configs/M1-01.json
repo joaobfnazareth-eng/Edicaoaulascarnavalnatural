@@ -123,7 +123,7 @@
   ],
   [
    425.26,
-   431.0,
+   431.16,
    "junta",
    0.0
   ],
@@ -276,7 +276,7 @@
    "texto": "O shampoo…"
   },
   {
-   "inicio": 431.0,
+   "inicio": 431.16,
    "fim": 435.4,
    "tipo": "refeita",
    "justificativa": "primeira versão da frase; refeita em 435.5s",
@@ -297,5 +297,6 @@
    "texto": "Vamos lá."
   }
  ],
- "zoom": 0
+ "zoom": 0,
+ "rotacao": 2.0
 }
