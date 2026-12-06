@@ -1,0 +1,25 @@
+inicio,fim,duracao,inicio_tc,fim_tc,tipo,justificativa,texto_removido
+0.0,27.833,27.833,00:00.000,00:27.833,inicio,antes da fala; 1ª tentativa 'Eu organizei...' interrompida,Eu organizei...
+31.2,69.667,38.467,00:31.200,01:09.667,refeita,2 versões anteriores de 'Primeiro a gente vai falar...'; mantida a 3ª (completa),Primeiro a gente vai falar um pouquinho dos ingredientes... (2x)
+75.6,75.933,0.333,01:15.600,01:15.933,pausa,pausa de 0.33s encurtada (sem fala),
+83.133,88.533,5.4,01:23.133,01:28.533,pausa,pausa de 5.40s encurtada (sem fala),
+93.033,98.033,5.0,01:33.033,01:38.033,pausa,pausa de 5.00s encurtada (sem fala),
+108.233,117.633,9.4,01:48.233,01:57.633,pausa,pausa de 9.40s encurtada (sem fala),
+131.833,132.267,0.433,02:11.833,02:12.267,pausa,pausa de 0.43s encurtada (sem fala),
+134.467,140.6,6.133,02:14.467,02:20.600,pausa,pausa de 6.13s encurtada (sem fala),
+143.0,157.9,14.9,02:23.000,02:37.900,refeita,1ª versão interrompida de 'Uma coisa importante que eu sempre falo...',"Uma coisa importante que eu sempre falo em todos os cursos, mas aqui a gente está trabalhando com pigmento, então... É..."
+163.2,163.567,0.367,02:43.200,02:43.567,pausa,pausa de 0.37s encurtada (sem fala),
+183.8,184.067,0.267,03:03.800,03:04.067,pausa,pausa de 0.27s encurtada (sem fala),
+189.033,201.333,12.3,03:09.033,03:21.333,pausa,pausa de 12.30s encurtada (sem fala),
+210.5,210.733,0.233,03:30.500,03:30.733,pausa,pausa de 0.23s encurtada (sem fala),
+214.567,214.733,0.167,03:34.567,03:34.733,pausa,pausa de 0.17s encurtada (sem fala),
+225.967,226.133,0.167,03:45.967,03:46.133,pausa,pausa de 0.17s encurtada (sem fala),
+231.733,265.633,33.9,03:51.733,04:25.633,refeita,versões anteriores de 'E a minha última dica...' e 'Não tenham medo...'; mantida a última,"E a minha última dica para aproveitar esse curso da melhor forma possível é aproveitar... | E a minha última dica é que vocês aproveitem o processo. | Não tenham medo de errar, de experimentar, de fazer de novo, de refazer."
+268.4,268.867,0.467,04:28.400,04:28.867,pausa,pausa de 0.47s encurtada (sem fala),
+276.467,276.8,0.333,04:36.467,04:36.800,pausa,pausa de 0.33s encurtada (sem fala),
+279.733,279.9,0.167,04:39.733,04:39.900,pausa,pausa de 0.17s encurtada (sem fala),
+287.333,294.2,6.867,04:47.333,04:54.200,hesitacao,'Então...' arrastado antes de recomeçar,Então...
+298.233,307.433,9.2,04:58.233,05:07.433,refeita,emenda: mantido 'Geralmente a gente começa seguindo uma fórmula já pronta' da 1ª versão + 'e aí aos pouquinhos...' da 2ª,E aí aos pouquinhos a gente vai...
+316.533,322.267,5.733,05:16.533,05:22.267,pausa,pausa de 5.73s encurtada (sem fala),
+329.333,329.567,0.233,05:29.333,05:29.567,pausa,pausa de 0.23s encurtada (sem fala),
+331.833,348.963,17.13,05:31.833,05:48.963,fim,depois da última fala,

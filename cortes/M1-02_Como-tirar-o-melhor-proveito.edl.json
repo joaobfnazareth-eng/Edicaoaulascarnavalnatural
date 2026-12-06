@@ -1,0 +1,387 @@
+{
+ "fonte": "brutos/F93DCE5C-F6EF-4542-8B5E-668A2BF07143.MP4",
+ "duracao_fonte": 348.963,
+ "duracao_final": 153.533,
+ "trechos_mantidos": [
+  {
+   "inicio": 27.833,
+   "fim": 31.2,
+   "inicio_tc": "00:27.833",
+   "fim_tc": "00:31.200"
+  },
+  {
+   "inicio": 69.667,
+   "fim": 75.6,
+   "inicio_tc": "01:09.667",
+   "fim_tc": "01:15.600"
+  },
+  {
+   "inicio": 75.933,
+   "fim": 83.133,
+   "inicio_tc": "01:15.933",
+   "fim_tc": "01:23.133"
+  },
+  {
+   "inicio": 88.533,
+   "fim": 93.033,
+   "inicio_tc": "01:28.533",
+   "fim_tc": "01:33.033"
+  },
+  {
+   "inicio": 98.033,
+   "fim": 108.233,
+   "inicio_tc": "01:38.033",
+   "fim_tc": "01:48.233"
+  },
+  {
+   "inicio": 117.633,
+   "fim": 131.833,
+   "inicio_tc": "01:57.633",
+   "fim_tc": "02:11.833"
+  },
+  {
+   "inicio": 132.267,
+   "fim": 134.467,
+   "inicio_tc": "02:12.267",
+   "fim_tc": "02:14.467"
+  },
+  {
+   "inicio": 140.6,
+   "fim": 143.0,
+   "inicio_tc": "02:20.600",
+   "fim_tc": "02:23.000"
+  },
+  {
+   "inicio": 157.9,
+   "fim": 163.2,
+   "inicio_tc": "02:37.900",
+   "fim_tc": "02:43.200"
+  },
+  {
+   "inicio": 163.567,
+   "fim": 183.8,
+   "inicio_tc": "02:43.567",
+   "fim_tc": "03:03.800"
+  },
+  {
+   "inicio": 184.067,
+   "fim": 189.033,
+   "inicio_tc": "03:04.067",
+   "fim_tc": "03:09.033"
+  },
+  {
+   "inicio": 201.333,
+   "fim": 210.5,
+   "inicio_tc": "03:21.333",
+   "fim_tc": "03:30.500"
+  },
+  {
+   "inicio": 210.733,
+   "fim": 214.567,
+   "inicio_tc": "03:30.733",
+   "fim_tc": "03:34.567"
+  },
+  {
+   "inicio": 214.733,
+   "fim": 225.967,
+   "inicio_tc": "03:34.733",
+   "fim_tc": "03:45.967"
+  },
+  {
+   "inicio": 226.133,
+   "fim": 231.733,
+   "inicio_tc": "03:46.133",
+   "fim_tc": "03:51.733"
+  },
+  {
+   "inicio": 265.633,
+   "fim": 268.4,
+   "inicio_tc": "04:25.633",
+   "fim_tc": "04:28.400"
+  },
+  {
+   "inicio": 268.867,
+   "fim": 276.467,
+   "inicio_tc": "04:28.867",
+   "fim_tc": "04:36.467"
+  },
+  {
+   "inicio": 276.8,
+   "fim": 279.733,
+   "inicio_tc": "04:36.800",
+   "fim_tc": "04:39.733"
+  },
+  {
+   "inicio": 279.9,
+   "fim": 287.333,
+   "inicio_tc": "04:39.900",
+   "fim_tc": "04:47.333"
+  },
+  {
+   "inicio": 294.2,
+   "fim": 298.233,
+   "inicio_tc": "04:54.200",
+   "fim_tc": "04:58.233"
+  },
+  {
+   "inicio": 307.433,
+   "fim": 316.533,
+   "inicio_tc": "05:07.433",
+   "fim_tc": "05:16.533"
+  },
+  {
+   "inicio": 322.267,
+   "fim": 329.333,
+   "inicio_tc": "05:22.267",
+   "fim_tc": "05:29.333"
+  },
+  {
+   "inicio": 329.567,
+   "fim": 331.833,
+   "inicio_tc": "05:29.567",
+   "fim_tc": "05:31.833"
+  }
+ ],
+ "remocoes": [
+  {
+   "inicio": 0.0,
+   "fim": 27.833,
+   "duracao": 27.833,
+   "inicio_tc": "00:00.000",
+   "fim_tc": "00:27.833",
+   "tipo": "inicio",
+   "justificativa": "antes da fala; 1ª tentativa 'Eu organizei...' interrompida",
+   "texto_removido": "Eu organizei..."
+  },
+  {
+   "inicio": 31.2,
+   "fim": 69.667,
+   "duracao": 38.467,
+   "inicio_tc": "00:31.200",
+   "fim_tc": "01:09.667",
+   "tipo": "refeita",
+   "justificativa": "2 versões anteriores de 'Primeiro a gente vai falar...'; mantida a 3ª (completa)",
+   "texto_removido": "Primeiro a gente vai falar um pouquinho dos ingredientes... (2x)"
+  },
+  {
+   "inicio": 75.6,
+   "fim": 75.933,
+   "duracao": 0.333,
+   "inicio_tc": "01:15.600",
+   "fim_tc": "01:15.933",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.33s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 83.133,
+   "fim": 88.533,
+   "duracao": 5.4,
+   "inicio_tc": "01:23.133",
+   "fim_tc": "01:28.533",
+   "tipo": "pausa",
+   "justificativa": "pausa de 5.40s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 93.033,
+   "fim": 98.033,
+   "duracao": 5.0,
+   "inicio_tc": "01:33.033",
+   "fim_tc": "01:38.033",
+   "tipo": "pausa",
+   "justificativa": "pausa de 5.00s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 108.233,
+   "fim": 117.633,
+   "duracao": 9.4,
+   "inicio_tc": "01:48.233",
+   "fim_tc": "01:57.633",
+   "tipo": "pausa",
+   "justificativa": "pausa de 9.40s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 131.833,
+   "fim": 132.267,
+   "duracao": 0.433,
+   "inicio_tc": "02:11.833",
+   "fim_tc": "02:12.267",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.43s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 134.467,
+   "fim": 140.6,
+   "duracao": 6.133,
+   "inicio_tc": "02:14.467",
+   "fim_tc": "02:20.600",
+   "tipo": "pausa",
+   "justificativa": "pausa de 6.13s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 143.0,
+   "fim": 157.9,
+   "duracao": 14.9,
+   "inicio_tc": "02:23.000",
+   "fim_tc": "02:37.900",
+   "tipo": "refeita",
+   "justificativa": "1ª versão interrompida de 'Uma coisa importante que eu sempre falo...'",
+   "texto_removido": "Uma coisa importante que eu sempre falo em todos os cursos, mas aqui a gente está trabalhando com pigmento, então... É..."
+  },
+  {
+   "inicio": 163.2,
+   "fim": 163.567,
+   "duracao": 0.367,
+   "inicio_tc": "02:43.200",
+   "fim_tc": "02:43.567",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.37s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 183.8,
+   "fim": 184.067,
+   "duracao": 0.267,
+   "inicio_tc": "03:03.800",
+   "fim_tc": "03:04.067",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.27s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 189.033,
+   "fim": 201.333,
+   "duracao": 12.3,
+   "inicio_tc": "03:09.033",
+   "fim_tc": "03:21.333",
+   "tipo": "pausa",
+   "justificativa": "pausa de 12.30s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 210.5,
+   "fim": 210.733,
+   "duracao": 0.233,
+   "inicio_tc": "03:30.500",
+   "fim_tc": "03:30.733",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.23s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 214.567,
+   "fim": 214.733,
+   "duracao": 0.167,
+   "inicio_tc": "03:34.567",
+   "fim_tc": "03:34.733",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.17s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 225.967,
+   "fim": 226.133,
+   "duracao": 0.167,
+   "inicio_tc": "03:45.967",
+   "fim_tc": "03:46.133",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.17s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 231.733,
+   "fim": 265.633,
+   "duracao": 33.9,
+   "inicio_tc": "03:51.733",
+   "fim_tc": "04:25.633",
+   "tipo": "refeita",
+   "justificativa": "versões anteriores de 'E a minha última dica...' e 'Não tenham medo...'; mantida a última",
+   "texto_removido": "E a minha última dica para aproveitar esse curso da melhor forma possível é aproveitar... | E a minha última dica é que vocês aproveitem o processo. | Não tenham medo de errar, de experimentar, de fazer de novo, de refazer."
+  },
+  {
+   "inicio": 268.4,
+   "fim": 268.867,
+   "duracao": 0.467,
+   "inicio_tc": "04:28.400",
+   "fim_tc": "04:28.867",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.47s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 276.467,
+   "fim": 276.8,
+   "duracao": 0.333,
+   "inicio_tc": "04:36.467",
+   "fim_tc": "04:36.800",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.33s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 279.733,
+   "fim": 279.9,
+   "duracao": 0.167,
+   "inicio_tc": "04:39.733",
+   "fim_tc": "04:39.900",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.17s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 287.333,
+   "fim": 294.2,
+   "duracao": 6.867,
+   "inicio_tc": "04:47.333",
+   "fim_tc": "04:54.200",
+   "tipo": "hesitacao",
+   "justificativa": "'Então...' arrastado antes de recomeçar",
+   "texto_removido": "Então..."
+  },
+  {
+   "inicio": 298.233,
+   "fim": 307.433,
+   "duracao": 9.2,
+   "inicio_tc": "04:58.233",
+   "fim_tc": "05:07.433",
+   "tipo": "refeita",
+   "justificativa": "emenda: mantido 'Geralmente a gente começa seguindo uma fórmula já pronta' da 1ª versão + 'e aí aos pouquinhos...' da 2ª",
+   "texto_removido": "E aí aos pouquinhos a gente vai..."
+  },
+  {
+   "inicio": 316.533,
+   "fim": 322.267,
+   "duracao": 5.733,
+   "inicio_tc": "05:16.533",
+   "fim_tc": "05:22.267",
+   "tipo": "pausa",
+   "justificativa": "pausa de 5.73s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 329.333,
+   "fim": 329.567,
+   "duracao": 0.233,
+   "inicio_tc": "05:29.333",
+   "fim_tc": "05:29.567",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.23s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 331.833,
+   "fim": 348.963,
+   "duracao": 17.13,
+   "inicio_tc": "05:31.833",
+   "fim_tc": "05:48.963",
+   "tipo": "fim",
+   "justificativa": "depois da última fala",
+   "texto_removido": ""
+  }
+ ]
+}

@@ -46,3 +46,13 @@ EDL completa (o que saiu, por quê e o texto removido): `cortes/M1-01_Introducao
     - "reproduzir as **fórmulas**" (final ~01:13) — ela fala "formas"; na legenda corrigi para "fórmulas". → Prefere legenda fiel à fala?
     - "glitters", "bioglitter", "Meus Primeiros Cosméticos Naturais", "Carnaval" com maiúscula.
 14. **Formato:** entrego SRT/VTT separados (para subir na plataforma, ativa/desativa). Também gerei uma prévia com a legenda gravada na imagem. → Quer a versão final com legenda gravada?
+
+## M1-02 Como tirar o melhor proveito (bruto `F93DCE5C…MP4`, 5:49 → final 2:33)
+
+Mesma régua aprovada na M1-01: cortes justos, corte macio de 2 quadros, rotação de 2,0°, −16 LUFS. EDL: `cortes/M1-02_Como-tirar-o-melhor-proveito.edl.csv`.
+
+1. **"E ela dá uma base muito legal / para a gente conseguir ter bons resultados"** (final ~00:47): ela parou 6 s no meio da frase; emendei sem pausa.
+2. **"E a minha última dica…"** (final ~01:50): 3 tentativas. Mantive a última: "E a minha última dica é aproveitem o processo. Não tenham medo de experimentar…". A 1ª versão de "Não tenham medo" dizia "de errar, de experimentar, de fazer de novo, de refazer"; a mantida diz só "de experimentar". → Ok?
+3. **Emenda "Geralmente a gente começa seguindo uma fórmula já pronta" + "e aí aos pouquinhos…"** (final ~02:11–02:15): a refeita começava direto em "E aí aos pouquinhos", então juntei o começo da 1ª tentativa com a 2ª para não perder a ideia. Também tirei um "Então…" arrastado antes disso. → Escute a junção.
+4. **"adicionar mais cor"** (final ~01:32): a transcrição automática ouviu "couro"; na fala está "cor". Sem alteração.
+5. **"Não tenham medo. De experimentar sempre."** no fim repete o que ela já disse — mantive (repetição de fechamento, didática).

@@ -1,0 +1,152 @@
+{
+ "fonte": "brutos/F93DCE5C-F6EF-4542-8B5E-668A2BF07143.MP4",
+ "saida": "M1-02_Como-tirar-o-melhor-proveito.mp4",
+ "cabeca": 0.15,
+ "cauda": 0.6,
+ "rotacao": 2.0,
+ "falas": [
+  [
+   27.98,
+   31.18,
+   "frase"
+  ],
+  [
+   69.72,
+   75.6,
+   "frase"
+  ],
+  [
+   76.0,
+   83.1,
+   "frase"
+  ],
+  [
+   88.6,
+   93.02,
+   "frase"
+  ],
+  [
+   98.08,
+   108.2,
+   "frase"
+  ],
+  [
+   117.68,
+   131.78,
+   "frase"
+  ],
+  [
+   132.36,
+   134.46,
+   "junta"
+  ],
+  [
+   140.62,
+   142.94,
+   "frase"
+  ],
+  [
+   157.94,
+   189.0,
+   "frase"
+  ],
+  [
+   201.08,
+   210.48,
+   "frase"
+  ],
+  [
+   210.8,
+   231.7,
+   "frase"
+  ],
+  [
+   265.68,
+   268.38,
+   "frase"
+  ],
+  [
+   268.7,
+   276.42,
+   "frase"
+  ],
+  [
+   276.86,
+   287.25,
+   "frase",
+   0.08
+  ],
+  [
+   294.24,
+   298.18,
+   "junta",
+   0.06
+  ],
+  [
+   307.46,
+   316.78,
+   "frase"
+  ],
+  [
+   322.32,
+   329.26,
+   "frase"
+  ],
+  [
+   329.64,
+   331.28,
+   "fim"
+  ]
+ ],
+ "remocoes": [
+  {
+   "inicio": 0,
+   "fim": 27.8,
+   "tipo": "inicio",
+   "justificativa": "antes da fala; 1ª tentativa 'Eu organizei...' interrompida",
+   "texto": "Eu organizei..."
+  },
+  {
+   "inicio": 43.9,
+   "fim": 64.0,
+   "tipo": "refeita",
+   "justificativa": "2 versões anteriores de 'Primeiro a gente vai falar...'; mantida a 3ª (completa)",
+   "texto": "Primeiro a gente vai falar um pouquinho dos ingredientes... (2x)"
+  },
+  {
+   "inicio": 148.2,
+   "fim": 156.3,
+   "tipo": "refeita",
+   "justificativa": "1ª versão interrompida de 'Uma coisa importante que eu sempre falo...'",
+   "texto": "Uma coisa importante que eu sempre falo em todos os cursos, mas aqui a gente está trabalhando com pigmento, então... É..."
+  },
+  {
+   "inicio": 237.2,
+   "fim": 262.0,
+   "tipo": "refeita",
+   "justificativa": "versões anteriores de 'E a minha última dica...' e 'Não tenham medo...'; mantida a última",
+   "texto": "E a minha última dica para aproveitar esse curso da melhor forma possível é aproveitar... | E a minha última dica é que vocês aproveitem o processo. | Não tenham medo de errar, de experimentar, de fazer de novo, de refazer."
+  },
+  {
+   "inicio": 287.3,
+   "fim": 289.0,
+   "tipo": "hesitacao",
+   "justificativa": "'Então...' arrastado antes de recomeçar",
+   "texto": "Então..."
+  },
+  {
+   "inicio": 298.2,
+   "fim": 307.3,
+   "tipo": "refeita",
+   "justificativa": "emenda: mantido 'Geralmente a gente começa seguindo uma fórmula já pronta' da 1ª versão + 'e aí aos pouquinhos...' da 2ª",
+   "texto": "E aí aos pouquinhos a gente vai..."
+  },
+  {
+   "inicio": 331.5,
+   "fim": 400,
+   "tipo": "fim",
+   "justificativa": "depois da última fala",
+   "texto": ""
+  }
+ ]
+}
