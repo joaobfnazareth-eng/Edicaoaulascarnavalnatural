@@ -14,12 +14,12 @@ import numpy as np
 FPS = 30
 SR = 48000
 SPF = SR // FPS            # amostras por quadro
-ALVO = {"junta": 0.10, "lista": 0.18, "frase": 0.28}
+ALVO = {"junta": 0.08, "lista": 0.12, "frase": 0.14}
 LIMIAR_PAUSA = 1.0         # pausas até isso ficam como estão
 PRE, POS = 0.20, 0.25      # folga mínima antes/depois da fala
 XF = 0.020                 # crossfade de áudio em cada junção
-PAUSA_INTERNA_MAX = 0.45   # silêncio entre falas dentro de um trecho acima disso é comprimido
-PAUSA_INTERNA = 0.30       # ... para este valor
+PAUSA_INTERNA_MAX = 0.35   # silêncio entre falas dentro de um trecho acima disso é comprimido
+PAUSA_INTERNA = 0.18       # ... para este valor
 SALTO_MIN = 0.8            # corte que remove pelo menos isso (s) ganha dissolve de vídeo
 DISSOLVE = 2               # quadros de dissolve (2 = ~0,07 s, "corte macio"), centrado na junção
 
@@ -29,8 +29,29 @@ TONEMAP = ("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,"
 def q(t):  # alinha ao quadro
     return int(round(t * FPS))
 
-def montar_trechos(cfg):
-    falas = cfg["falas"]
+def refinar(falas, wav16, frac=0.45):
+    """Recalcula início/fim de cada fala com limiar firme (onde a voz começa/termina de fato)."""
+    w = wave.open(wav16); sr = w.getframerate()
+    a = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+    hop = int(sr * 0.01); n = len(a) // hop
+    db = 20 * np.log10(np.sqrt(np.mean(a[:n * hop].reshape(n, hop) ** 2, axis=1)) + 1e-9)
+    floor, p95 = np.percentile(db, 10), np.percentile(db, 95)
+    on = db > floor + (p95 - floor) * frac
+    out = []
+    for f in falas:
+        A, B = f[0], f[1]
+        ia, ib = int((A - 0.1) * 100), min(int((B + 0.1) * 100), n)
+        idx = np.where(on[ia:ib])[0]
+        g = list(f)
+        if len(idx):
+            g[0] = max(A - 0.1, (ia + idx[0]) / 100)
+            if len(f) <= 3:   # fim marcado à mão (corte exato) não é mexido
+                g[1] = min(B + 0.1, (ia + idx[-1] + 1) / 100)
+        out.append(g)
+    return out
+
+def montar_trechos(cfg, wav16=None):
+    falas = refinar(cfg["falas"], wav16) if wav16 else cfg["falas"]
     trechos = []
     ini = falas[0][0] - cfg.get("cabeca", 0.25)
     for i, f in enumerate(falas):
@@ -45,13 +66,10 @@ def montar_trechos(cfg):
         if contiguo or (gap <= LIMIAR_PAUSA and gap >= 0 and rot != "corte"):
             continue  # mantém a pausa inteira, trecho segue
         alvo = ALVO[rot]
-        if alvo < 0.3:          # mesma frase: emenda colada, folga mínima dos dois lados
-            pos = alvo / 2
-        else:
-            pos = alvo * 0.55
+        pos = alvo * 0.55
         if pos_max is not None:
             pos = pos_max
-        pre = max(0.05 if pos_max is None else 0.12, alvo - pos)
+        pre = max(0.04, alvo - pos)
         if gap >= 0:
             pos = min(pos, gap / 2 + 0.001)
             pre = min(pre, gap / 2)
@@ -213,8 +231,8 @@ def main():
     fonte = os.path.join(raiz, cfg["fonte"])
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                          "-of", "csv=p=0", fonte]))
-    quadros = montar_trechos(cfg)
     wav16 = os.path.join(raiz, "audio", os.path.splitext(os.path.basename(cfg["fonte"]))[0] + ".wav")
+    quadros = montar_trechos(cfg, wav16)
     quadros = comprimir(cfg, quadros, wav16)
     keep, linhas = edl(cfg, quadros, dur)
     nome = os.path.splitext(cfg["saida"])[0]

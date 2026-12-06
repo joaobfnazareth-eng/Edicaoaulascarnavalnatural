@@ -1,8 +1,8 @@
 {
  "fonte": "brutos/0CE79673-112C-47E4-BD6D-27242E2EDFF6.MP4",
  "saida": "M1-01_Introducao.mp4",
- "cabeca": 0.3,
- "cauda": 0.9,
+ "cabeca": 0.15,
+ "cauda": 0.6,
  "falas": [
   [
    26.82,
@@ -29,7 +29,7 @@
    120.94,
    124.2,
    "frase",
-   0.2
+   0.08
   ],
   [
    128.42,
