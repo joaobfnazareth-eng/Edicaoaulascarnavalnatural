@@ -64,3 +64,30 @@ Mesma régua aprovada na M1-01: cortes justos, corte macio de 2 quadros, rotaç�
 2. **"…que você precisa comprar / para fazer aqueles cosméticos específicos"** (final ~01:52): ela repetiu "para fazer" 3 vezes; emendei com a última. → Escute a junção.
 3. **"Porque se você, eu tô fazendo, por exemplo…"** (final ~00:49): autocorreção no meio da fala contínua, sem pausa para cortar com segurança. Mantive.
 4. **Roteiro:** o Notion começa esta aula com "Chegou a hora de colocar a mão na massa…" e termina com "Agora sim, bora começar". Isso **não está** nesta gravação (talvez em outro arquivo).
+
+## M1-03 Utensílios e matérias-primas (bruto `F1AB16F0…MP4`, 10:26 → final 5:59)
+
+1. **Abertura:** 2 versões (bruto 00:12 e 00:45); mantive a 2ª, que é a completa.
+2. **Balança, pilha × USB** (final ~01:12): 4 tentativas, e mantive a última. Duas coisas das versões anteriores ficaram de fora:
+   - "é um item super barato";
+   - "Essa aqui, por acaso, é de pilha porque eu estava precisando de uma nova".
+
+   → Quer alguma delas de volta?
+3. **Esponja manchada** (final ~02:58): depois de "ela vai ficar manchada", mantive ~1,5 s dela mostrando a esponja. Cortei o resto da pausa, que eram uns 13 s olhando os dedos azuis, e uma versão interrompida de "E outro item…".
+4. **Pausas cortadas sem demonstração:**
+   - olhando as anotações (bruto 04:16, 06:45);
+   - limpando os dedos (05:09);
+   - mexendo no conta-gotas antes de "No mais, mãos sempre lavadas" (08:25).
+
+   → Se algum desses momentos era para aparecer, me avise.
+5. **Emenda "…se ainda não leu, / o meu e-book gratuito para a produção de cosméticos artesanais"** (final ~05:33): a 1ª tentativa parou em "o meu e-book gratuito de…". → Escute a junção.
+6. **Data:** ela diz "a nova regulamentação da Anvisa que saiu agora em 2026". → Confirme se o ano está certo.
+
+## Extra — Grupo de WhatsApp (bruto `384FA130…MP4`, 2:03 → final 1:20)
+
+1. Três emendas de frase recomeçada:
+   - "…que vocês participem. / E sempre mandem as perguntas…" (final ~00:14);
+   - "Então, sempre que possível, / eu estou lá comentando…" (~00:28);
+   - "…compartilhar fotos, imagens / e como está sendo esse processo para você?" (~00:37).
+
+   → Escute as junções.

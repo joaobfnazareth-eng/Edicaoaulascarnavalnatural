@@ -1,0 +1,466 @@
+{
+ "fonte": "brutos/E9F338EE-704B-46D7-8C62-A37F6259D6CB.MP4",
+ "saida": "M2-04_Pigmentos.mp4",
+ "cabeca": 0.15,
+ "cauda": 0.6,
+ "rotacao": 2.0,
+ "falas": [
+  [
+   40.16,
+   46.8,
+   "frase"
+  ],
+  [
+   53.7,
+   57.88,
+   "lista"
+  ],
+  [
+   58.28,
+   59.1,
+   "lista"
+  ],
+  [
+   59.48,
+   66.74,
+   "frase"
+  ],
+  [
+   82.18,
+   89.47,
+   "junta",
+   0.0
+  ],
+  [
+   91.98,
+   99.36,
+   "frase"
+  ],
+  [
+   124.2,
+   129.46,
+   "frase"
+  ],
+  [
+   162.76,
+   172.3,
+   "frase"
+  ],
+  [
+   183.88,
+   189.14,
+   "frase"
+  ],
+  [
+   197.98,
+   204.02,
+   "lista"
+  ],
+  [
+   204.4,
+   205.34,
+   "frase"
+  ],
+  [
+   238.76,
+   242.67,
+   "junta",
+   0.0
+  ],
+  [
+   245.12,
+   250.36,
+   "frase"
+  ],
+  [
+   256.66,
+   266.5,
+   "frase"
+  ],
+  [
+   345.38,
+   348.96,
+   "frase"
+  ],
+  [
+   349.48,
+   367.96,
+   "frase"
+  ],
+  [
+   372.24,
+   381.0,
+   "frase"
+  ],
+  [
+   393.26,
+   403.76,
+   "frase"
+  ],
+  [
+   453.36,
+   476.22,
+   "frase"
+  ],
+  [
+   485.84,
+   490.08,
+   "junta"
+  ],
+  [
+   493.48,
+   499.68,
+   "frase"
+  ],
+  [
+   510.94,
+   515.0,
+   "junta",
+   0.0
+  ],
+  [
+   523.76,
+   529.5,
+   "frase"
+  ],
+  [
+   536.62,
+   543.28,
+   "frase"
+  ],
+  [
+   556.14,
+   563.9,
+   "frase"
+  ],
+  [
+   567.82,
+   570.64,
+   "frase"
+  ],
+  [
+   582.86,
+   583.96,
+   "junta",
+   0.0
+  ],
+  [
+   587.62,
+   598.48,
+   "frase"
+  ],
+  [
+   613.04,
+   622.22,
+   "frase"
+  ],
+  [
+   640.48,
+   648.92,
+   "junta"
+  ],
+  [
+   653.88,
+   659.34,
+   "frase"
+  ],
+  [
+   666.2,
+   672.7,
+   "junta",
+   0.0
+  ],
+  [
+   677.62,
+   680.36,
+   "frase"
+  ],
+  [
+   680.68,
+   686.58,
+   "junta"
+  ],
+  [
+   688.94,
+   692.0,
+   "frase"
+  ],
+  [
+   700.78,
+   708.32,
+   "frase"
+  ],
+  [
+   727.84,
+   734.5,
+   "frase"
+  ],
+  [
+   742.34,
+   755.08,
+   "frase"
+  ],
+  [
+   774.98,
+   778.72,
+   "frase"
+  ],
+  [
+   779.1,
+   786.1,
+   "frase"
+  ],
+  [
+   786.58,
+   789.0,
+   "junta"
+  ],
+  [
+   792.08,
+   795.9,
+   "frase"
+  ],
+  [
+   806.54,
+   820.32,
+   "frase"
+  ],
+  [
+   833.44,
+   865.92,
+   "frase"
+  ],
+  [
+   885.12,
+   892.4,
+   "frase"
+  ],
+  [
+   893.1,
+   895.2,
+   "frase"
+  ],
+  [
+   905.96,
+   934.36,
+   "frase"
+  ],
+  [
+   934.78,
+   937.5,
+   "frase"
+  ],
+  [
+   945.14,
+   954.14,
+   "frase"
+  ],
+  [
+   954.76,
+   966.82,
+   "frase"
+  ],
+  [
+   967.18,
+   974.98,
+   "frase"
+  ],
+  [
+   980.44,
+   988.8,
+   "frase"
+  ],
+  [
+   995.78,
+   998.76,
+   "frase"
+  ],
+  [
+   999.1,
+   1002.84,
+   "frase"
+  ],
+  [
+   1046.5,
+   1053.88,
+   "fim"
+  ]
+ ],
+ "remocoes": [
+  {
+   "inicio": 0,
+   "fim": 40.0,
+   "tipo": "inicio",
+   "justificativa": "falsos começos e 1ª versão da abertura",
+   "texto": "Então, como eu disse antes... | Então, como eu já tinha comentado... | Então antes de começar a gente vai falar um pouquinho dos ingredientes que a gente vai usar, principalmente da parte de pigmentos."
+  },
+  {
+   "inicio": 89.5,
+   "fim": 91.9,
+   "tipo": "refeita",
+   "justificativa": "emenda: 'mas se você já fez algum outro cosmético antes,' + 'você vai ver que os princípios são os mesmos' (refeita)",
+   "texto": "você vai ver que os princípios são..."
+  },
+  {
+   "inicio": 99.5,
+   "fim": 124.1,
+   "tipo": "refeita",
+   "justificativa": "versões interrompidas de 'Então vamos falar agora sobre os responsáveis...'",
+   "texto": "Então vamos falar agora sobre os responsáveis por trazer essa cor. para os nossos... | Então vamos falar agora sobre os responsáveis."
+  },
+  {
+   "inicio": 129.6,
+   "fim": 162.6,
+   "tipo": "refeita",
+   "justificativa": "2 versões anteriores de 'acho importante falar da origem desses materiais...'",
+   "texto": "E é que eu acho que é importante trazer isso de uma forma um pouquinho mais detalhada, porque tem... | ...porque tem muita confusão na hora de comprar."
+  },
+  {
+   "inicio": 172.4,
+   "fim": 197.9,
+   "tipo": "refeita",
+   "justificativa": "'Então, quando a gente está falando de pigmentos...' e 'E existem basicamente duas grandes famílias.' refeitos",
+   "texto": "Então, quando a gente está falando de pigmentos... | E existem basicamente duas grandes famílias."
+  },
+  {
+   "inicio": 205.4,
+   "fim": 238.6,
+   "tipo": "refeita",
+   "justificativa": "várias tentativas de 'começando pelos óxidos / óxido de ferro, ele é um composto'",
+   "texto": "Então, vamos começar pelos óxidos, o óxido de ferro. | Então, começando pelos óxidos. | Então, começando pelo óxido de ferro. Ele é um... ele é um Composto."
+  },
+  {
+   "inicio": 242.7,
+   "fim": 245.0,
+   "tipo": "refeita",
+   "justificativa": "emenda: '...composto mineral' + 'que a gente encontra na natureza' (refeita)",
+   "texto": "que a gente encontra na..."
+  },
+  {
+   "inicio": 266.6,
+   "fim": 345.2,
+   "tipo": "refeita",
+   "justificativa": "3 versões anteriores do trecho óxido vermelho/amarelo/preto (inclui comentário interrompido sobre um batom); mantida a última",
+   "texto": "Então existe o óxido de ferro vermelho, amarelo e preto, e a combinação entre eles dá para criar uma enorme gama de cores... | Então basicamente a gente tem o óxido de ferro vermelho, amarelo e preto. (2x) | E a partir da combinação dessas três cores... e até mais alaranjado. E os vermelhos, claro, por exemplo, de batom. Que esse daqui é um... É um óxido de ferro misturado com... Com o mi."
+  },
+  {
+   "inicio": 403.9,
+   "fim": 453.2,
+   "tipo": "refeita",
+   "justificativa": "2 versões anteriores de 'Isso não significa necessariamente que eles são ruins...'",
+   "texto": "E isso não necessariamente significa que ele não pode ser usado na cosmética natural. | E isso não necessariamente significa que eles sejam ruins... grau de pureza maior desses minerais que estão ali. | Isso não significa necessariamente que você não possa usar..."
+  },
+  {
+   "inicio": 499.8,
+   "fim": 510.8,
+   "tipo": "refeita",
+   "justificativa": "'Então, ou você compra de fornecedores que...' interrompido",
+   "texto": "Então, ou você compra de fornecedores que..."
+  },
+  {
+   "inicio": 515.0,
+   "fim": 523.6,
+   "tipo": "refeita",
+   "justificativa": "emenda: '...que eu indico aqui,' + 'ou você lê as especificações técnicas' (a 1ª continuação 'ou você sempre faz uma verificação muito...' foi abandonada)",
+   "texto": "ou você sempre faz uma verificação muito..."
+  },
+  {
+   "inicio": 529.6,
+   "fim": 536.5,
+   "tipo": "refeita",
+   "justificativa": "'E também o controle...' interrompido",
+   "texto": "E também o controle..."
+  },
+  {
+   "inicio": 543.4,
+   "fim": 556.0,
+   "tipo": "refeita",
+   "justificativa": "'Agora a gente vai falar das micas.' refeito",
+   "texto": "Agora a gente vai falar das micas."
+  },
+  {
+   "inicio": 584.0,
+   "fim": 587.5,
+   "tipo": "refeita",
+   "justificativa": "emenda: 'E elas têm uma estrutura' + 'que é como se fossem várias folhas...' (refeita)",
+   "texto": "que é como se fossem várias..."
+  },
+  {
+   "inicio": 598.6,
+   "fim": 612.9,
+   "tipo": "pausa",
+   "justificativa": "pausa gesticulando/pensando, sem fala",
+   "texto": ""
+  },
+  {
+   "inicio": 622.3,
+   "fim": 640.4,
+   "tipo": "refeita",
+   "justificativa": "pausa + 'Nem sempre as micas que a gente compra...' interrompido 2x",
+   "texto": "Nem sempre as micas que a gente compra... | Nem sempre."
+  },
+  {
+   "inicio": 672.7,
+   "fim": 677.5,
+   "tipo": "refeita",
+   "justificativa": "emenda: '...diferentes efeitos' + 'relacionando cor com brilho' (refeita)",
+   "texto": "relacionando cor com brilho."
+  },
+  {
+   "inicio": 708.4,
+   "fim": 727.7,
+   "tipo": "refeita",
+   "justificativa": "'Então, como que a gente evita cair?' refeito",
+   "texto": "Então, como que a gente evita cair?"
+  },
+  {
+   "inicio": 755.2,
+   "fim": 774.9,
+   "tipo": "refeita",
+   "justificativa": "versões anteriores de 'procurar o nome INCI e o Color Index'",
+   "texto": "Então você sempre vai procurar o nome INCI e também o Color Index daqui. | E também o Color Index daquele..."
+  },
+  {
+   "inicio": 820.4,
+   "fim": 833.3,
+   "tipo": "refeita",
+   "justificativa": "'E pra facilitar, né, essa nossa...' interrompido",
+   "texto": "E pra facilitar, né, essa nossa..."
+  },
+  {
+   "inicio": 866.0,
+   "fim": 885.0,
+   "tipo": "refeita",
+   "justificativa": "'E se você ainda é novo nesse universo...' interrompido 2x",
+   "texto": "E se você ainda é novo nesse universo a gente... | E se você ainda é novo..."
+  },
+  {
+   "inicio": 895.3,
+   "fim": 905.8,
+   "tipo": "refeita",
+   "justificativa": "'Então, é um ótimo lugar para começar, porque...' interrompido",
+   "texto": "Então, é um ótimo lugar para começar, porque..."
+  },
+  {
+   "inicio": 988.9,
+   "fim": 995.7,
+   "tipo": "refeita",
+   "justificativa": "'E geralmente os fornecedores também colocam a indicação.' refeito",
+   "texto": "E geralmente os fornecedores também colocam a indicação."
+  },
+  {
+   "inicio": 1002.9,
+   "fim": 1046.4,
+   "tipo": "refeita",
+   "justificativa": "repetição 'Aquele pigmento ali.' + 2 versões do fechamento; mantida a última",
+   "texto": "Aquele pigmento ali. | Acho que com isso vocês já conseguem ter uma base melhor em entender sobre... | Acho que com isso vocês já conseguem ter uma base melhor. E a gente pode finalmente começar a de fato colocar a mão na massa."
+  },
+  {
+   "inicio": 1054.5,
+   "fim": 1100,
+   "tipo": "fim",
+   "justificativa": "depois da última fala",
+   "texto": ""
+  }
+ ]
+}

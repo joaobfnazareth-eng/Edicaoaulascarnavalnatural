@@ -1,0 +1,15 @@
+inicio,fim,duracao,inicio_tc,fim_tc,tipo,justificativa,texto_removido
+0.0,10.4,10.4,00:00.000,00:10.400,inicio,antes da primeira fala,
+13.133,13.533,0.4,00:13.133,00:13.533,pausa,pausa de 0.40s encurtada (sem fala),
+25.067,31.433,6.367,00:25.067,00:31.433,refeita,'e sempre que possível mandem as perguntas diretamente lá' refeito logo em seguida,e sempre que possível mandem as perguntas diretamente lá.
+44.333,47.467,3.133,00:44.333,00:47.467,pausa,pausa de 3.13s encurtada (sem fala),
+48.867,52.867,4.0,00:48.867,00:52.867,refeita,'eu estou lá.' repetido; mantida a versão que continua a frase,eu estou lá.
+55.933,56.433,0.5,00:55.933,00:56.433,pausa,pausa de 0.50s encurtada (sem fala),
+62.067,66.967,4.9,01:02.067,01:06.967,refeita,'e como está sendo fazer' refeito como 'E como está sendo esse processo para você?',e como está sendo fazer.
+75.4,75.667,0.267,01:15.400,01:15.667,pausa,pausa de 0.27s encurtada (sem fala),
+91.533,91.8,0.267,01:31.533,01:31.800,pausa,pausa de 0.27s encurtada (sem fala),
+98.033,98.333,0.3,01:38.033,01:38.333,pausa,pausa de 0.30s encurtada (sem fala),
+99.867,100.167,0.3,01:39.867,01:40.167,pausa,pausa de 0.30s encurtada (sem fala),
+102.2,102.367,0.167,01:42.200,01:42.367,pausa,pausa de 0.17s encurtada (sem fala),
+105.067,105.6,0.533,01:45.067,01:45.600,pausa,pausa de 0.53s encurtada (sem fala),
+111.0,122.788,11.788,01:51.000,02:02.788,fim,depois da última fala,

@@ -1,0 +1,87 @@
+{
+ "fonte": "brutos/384FA130-30A4-4516-85DB-8246A3BB212B.MP4",
+ "saida": "Extra_Grupo-de-WhatsApp.mp4",
+ "cabeca": 0.15,
+ "cauda": 0.6,
+ "rotacao": 2.0,
+ "falas": [
+  [
+   10.56,
+   25.07,
+   "frase",
+   0.0
+  ],
+  [
+   31.44,
+   44.28,
+   "frase"
+  ],
+  [
+   47.24,
+   48.86,
+   "junta",
+   0.0
+  ],
+  [
+   52.94,
+   62.05,
+   "junta",
+   0.0
+  ],
+  [
+   67.04,
+   91.48,
+   "frase"
+  ],
+  [
+   91.88,
+   98.02,
+   "frase"
+  ],
+  [
+   98.4,
+   102.16,
+   "frase"
+  ],
+  [
+   102.46,
+   105.04,
+   "frase"
+  ],
+  [
+   105.68,
+   110.44,
+   "fim"
+  ]
+ ],
+ "remocoes": [
+  {
+   "inicio": 25.1,
+   "fim": 31.4,
+   "tipo": "refeita",
+   "justificativa": "'e sempre que possível mandem as perguntas diretamente lá' refeito logo em seguida",
+   "texto": "e sempre que possível mandem as perguntas diretamente lá."
+  },
+  {
+   "inicio": 48.9,
+   "fim": 52.9,
+   "tipo": "refeita",
+   "justificativa": "'eu estou lá.' repetido; mantida a versão que continua a frase",
+   "texto": "eu estou lá."
+  },
+  {
+   "inicio": 62.1,
+   "fim": 67.0,
+   "tipo": "refeita",
+   "justificativa": "'e como está sendo fazer' refeito como 'E como está sendo esse processo para você?'",
+   "texto": "e como está sendo fazer."
+  },
+  {
+   "inicio": 111,
+   "fim": 200,
+   "tipo": "fim",
+   "justificativa": "depois da última fala",
+   "texto": ""
+  }
+ ]
+}

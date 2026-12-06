@@ -1,0 +1,227 @@
+{
+ "fonte": "brutos/384FA130-30A4-4516-85DB-8246A3BB212B.MP4",
+ "duracao_fonte": 122.788,
+ "duracao_final": 79.467,
+ "trechos_mantidos": [
+  {
+   "inicio": 10.4,
+   "fim": 13.133,
+   "inicio_tc": "00:10.400",
+   "fim_tc": "00:13.133"
+  },
+  {
+   "inicio": 13.533,
+   "fim": 25.067,
+   "inicio_tc": "00:13.533",
+   "fim_tc": "00:25.067"
+  },
+  {
+   "inicio": 31.433,
+   "fim": 44.333,
+   "inicio_tc": "00:31.433",
+   "fim_tc": "00:44.333"
+  },
+  {
+   "inicio": 47.467,
+   "fim": 48.867,
+   "inicio_tc": "00:47.467",
+   "fim_tc": "00:48.867"
+  },
+  {
+   "inicio": 52.867,
+   "fim": 55.933,
+   "inicio_tc": "00:52.867",
+   "fim_tc": "00:55.933"
+  },
+  {
+   "inicio": 56.433,
+   "fim": 62.067,
+   "inicio_tc": "00:56.433",
+   "fim_tc": "01:02.067"
+  },
+  {
+   "inicio": 66.967,
+   "fim": 75.4,
+   "inicio_tc": "01:06.967",
+   "fim_tc": "01:15.400"
+  },
+  {
+   "inicio": 75.667,
+   "fim": 91.533,
+   "inicio_tc": "01:15.667",
+   "fim_tc": "01:31.533"
+  },
+  {
+   "inicio": 91.8,
+   "fim": 98.033,
+   "inicio_tc": "01:31.800",
+   "fim_tc": "01:38.033"
+  },
+  {
+   "inicio": 98.333,
+   "fim": 99.867,
+   "inicio_tc": "01:38.333",
+   "fim_tc": "01:39.867"
+  },
+  {
+   "inicio": 100.167,
+   "fim": 102.2,
+   "inicio_tc": "01:40.167",
+   "fim_tc": "01:42.200"
+  },
+  {
+   "inicio": 102.367,
+   "fim": 105.067,
+   "inicio_tc": "01:42.367",
+   "fim_tc": "01:45.067"
+  },
+  {
+   "inicio": 105.6,
+   "fim": 111.0,
+   "inicio_tc": "01:45.600",
+   "fim_tc": "01:51.000"
+  }
+ ],
+ "remocoes": [
+  {
+   "inicio": 0.0,
+   "fim": 10.4,
+   "duracao": 10.4,
+   "inicio_tc": "00:00.000",
+   "fim_tc": "00:10.400",
+   "tipo": "inicio",
+   "justificativa": "antes da primeira fala",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 13.133,
+   "fim": 13.533,
+   "duracao": 0.4,
+   "inicio_tc": "00:13.133",
+   "fim_tc": "00:13.533",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.40s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 25.067,
+   "fim": 31.433,
+   "duracao": 6.367,
+   "inicio_tc": "00:25.067",
+   "fim_tc": "00:31.433",
+   "tipo": "refeita",
+   "justificativa": "'e sempre que possível mandem as perguntas diretamente lá' refeito logo em seguida",
+   "texto_removido": "e sempre que possível mandem as perguntas diretamente lá."
+  },
+  {
+   "inicio": 44.333,
+   "fim": 47.467,
+   "duracao": 3.133,
+   "inicio_tc": "00:44.333",
+   "fim_tc": "00:47.467",
+   "tipo": "pausa",
+   "justificativa": "pausa de 3.13s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 48.867,
+   "fim": 52.867,
+   "duracao": 4.0,
+   "inicio_tc": "00:48.867",
+   "fim_tc": "00:52.867",
+   "tipo": "refeita",
+   "justificativa": "'eu estou lá.' repetido; mantida a versão que continua a frase",
+   "texto_removido": "eu estou lá."
+  },
+  {
+   "inicio": 55.933,
+   "fim": 56.433,
+   "duracao": 0.5,
+   "inicio_tc": "00:55.933",
+   "fim_tc": "00:56.433",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.50s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 62.067,
+   "fim": 66.967,
+   "duracao": 4.9,
+   "inicio_tc": "01:02.067",
+   "fim_tc": "01:06.967",
+   "tipo": "refeita",
+   "justificativa": "'e como está sendo fazer' refeito como 'E como está sendo esse processo para você?'",
+   "texto_removido": "e como está sendo fazer."
+  },
+  {
+   "inicio": 75.4,
+   "fim": 75.667,
+   "duracao": 0.267,
+   "inicio_tc": "01:15.400",
+   "fim_tc": "01:15.667",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.27s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 91.533,
+   "fim": 91.8,
+   "duracao": 0.267,
+   "inicio_tc": "01:31.533",
+   "fim_tc": "01:31.800",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.27s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 98.033,
+   "fim": 98.333,
+   "duracao": 0.3,
+   "inicio_tc": "01:38.033",
+   "fim_tc": "01:38.333",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.30s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 99.867,
+   "fim": 100.167,
+   "duracao": 0.3,
+   "inicio_tc": "01:39.867",
+   "fim_tc": "01:40.167",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.30s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 102.2,
+   "fim": 102.367,
+   "duracao": 0.167,
+   "inicio_tc": "01:42.200",
+   "fim_tc": "01:42.367",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.17s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 105.067,
+   "fim": 105.6,
+   "duracao": 0.533,
+   "inicio_tc": "01:45.067",
+   "fim_tc": "01:45.600",
+   "tipo": "pausa",
+   "justificativa": "pausa de 0.53s encurtada (sem fala)",
+   "texto_removido": ""
+  },
+  {
+   "inicio": 111.0,
+   "fim": 122.788,
+   "duracao": 11.788,
+   "inicio_tc": "01:51.000",
+   "fim_tc": "02:02.788",
+   "tipo": "fim",
+   "justificativa": "depois da última fala",
+   "texto_removido": ""
+  }
+ ]
+}

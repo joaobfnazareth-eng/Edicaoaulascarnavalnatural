@@ -1,0 +1,293 @@
+{
+ "fonte": "brutos/F1AB16F0-733B-46B6-BDEA-883767F477A4.MP4",
+ "saida": "M1-03_Utensilios-e-materias-primas.mp4",
+ "cabeca": 0.15,
+ "cauda": 0.6,
+ "rotacao": 2.0,
+ "falas": [
+  [
+   45.5,
+   64.32,
+   "frase"
+  ],
+  [
+   67.58,
+   76.66,
+   "frase"
+  ],
+  [
+   82.96,
+   96.22,
+   "frase"
+  ],
+  [
+   98.02,
+   110.94,
+   "frase"
+  ],
+  [
+   111.24,
+   124.54,
+   "frase"
+  ],
+  [
+   125.02,
+   130.72,
+   "frase"
+  ],
+  [
+   181.22,
+   197.68,
+   "frase"
+  ],
+  [
+   197.98,
+   211.34,
+   "frase"
+  ],
+  [
+   214.72,
+   219.26,
+   "frase"
+  ],
+  [
+   229.14,
+   240.56,
+   "frase"
+  ],
+  [
+   241.1,
+   244.0,
+   "frase"
+  ],
+  [
+   244.34,
+   247.78,
+   "frase"
+  ],
+  [
+   248.16,
+   256.1,
+   "frase"
+  ],
+  [
+   262.52,
+   268.78,
+   "frase"
+  ],
+  [
+   269.12,
+   284.94,
+   "frase"
+  ],
+  [
+   295.6,
+   308.54,
+   "frase"
+  ],
+  [
+   318.9,
+   329.26,
+   "frase",
+   1.5
+  ],
+  [
+   362.08,
+   370.96,
+   "frase"
+  ],
+  [
+   371.36,
+   383.76,
+   "frase"
+  ],
+  [
+   384.24,
+   385.08,
+   "frase"
+  ],
+  [
+   385.42,
+   397.18,
+   "frase"
+  ],
+  [
+   397.58,
+   404.92,
+   "frase"
+  ],
+  [
+   422.46,
+   451.84,
+   "frase"
+  ],
+  [
+   459.68,
+   462.32,
+   "frase"
+  ],
+  [
+   462.62,
+   469.04,
+   "frase"
+  ],
+  [
+   469.36,
+   471.14,
+   "frase"
+  ],
+  [
+   471.52,
+   474.76,
+   "frase"
+  ],
+  [
+   475.5,
+   478.42,
+   "frase"
+  ],
+  [
+   479.0,
+   500.06,
+   "frase"
+  ],
+  [
+   500.44,
+   505.04,
+   "frase"
+  ],
+  [
+   513.66,
+   521.3,
+   "frase"
+  ],
+  [
+   529.02,
+   539.08,
+   "frase"
+  ],
+  [
+   539.4,
+   540.84,
+   "frase"
+  ],
+  [
+   541.46,
+   550.1,
+   "frase"
+  ],
+  [
+   556.24,
+   557.82,
+   "frase"
+  ],
+  [
+   558.18,
+   568.45,
+   "junta",
+   0.0
+  ],
+  [
+   577.08,
+   587.78,
+   "frase"
+  ],
+  [
+   593.3,
+   607.8,
+   "fim"
+  ]
+ ],
+ "sem_comprimir": [
+  [
+   329.2,
+   331.0
+  ]
+ ],
+ "remocoes": [
+  {
+   "inicio": 0,
+   "fim": 45.3,
+   "tipo": "refeita",
+   "justificativa": "1ª versão da abertura ('Antes de começar a gente precisa sempre...'); mantida a 2ª, completa",
+   "texto": "Antes de começar a gente precisa sempre organizar o nosso ambiente de trabalho e separar os utensílios que a gente vai usar. Eu vou mostrar um pouquinho aqui para vocês... Porque a gente não precisa de becker, de coisas mais específicas. De..."
+  },
+  {
+   "inicio": 130.8,
+   "fim": 181.1,
+   "tipo": "refeita",
+   "justificativa": "versões anteriores do trecho da balança (pilha x USB); mantida a última",
+   "texto": "Eu deixei esse modelo aqui na nossa lista de fornecedores, é um item super barato, ... | Mas, enfim, você pode adicar... | Vocês vão ver que tem dois modelos... | Porque pilha não é tão legal para o meio ambiente. Essa aqui, por acaso, é de pilha porque eu estava precisando de uma nova."
+  },
+  {
+   "inicio": 211.4,
+   "fim": 214.6,
+   "tipo": "refeita",
+   "justificativa": "'E a...' interrompido",
+   "texto": "E a..."
+  },
+  {
+   "inicio": 256.2,
+   "fim": 262.4,
+   "tipo": "pausa",
+   "justificativa": "pausa olhando anotações",
+   "texto": ""
+  },
+  {
+   "inicio": 285.0,
+   "fim": 295.5,
+   "tipo": "refeita",
+   "justificativa": "pausa + 'E eu também...' interrompido",
+   "texto": "E eu também..."
+  },
+  {
+   "inicio": 308.6,
+   "fim": 318.8,
+   "tipo": "pausa",
+   "justificativa": "pausa limpando os dedos (sem demonstração)",
+   "texto": ""
+  },
+  {
+   "inicio": 330.8,
+   "fim": 362.0,
+   "tipo": "refeita",
+   "justificativa": "mantidos ~1,5 s mostrando a esponja; depois versão interrompida de 'E outro item...'",
+   "texto": "E outro item que não está aqui na mesa agora, mas que é sempre bom, que ajuda bastante, inclusive meu dedo ficou todo azul só de pegar na esponja. | Tem que ter cuidado com... | E outro item..."
+  },
+  {
+   "inicio": 405.0,
+   "fim": 422.4,
+   "tipo": "pausa",
+   "justificativa": "pausa olhando anotações",
+   "texto": ""
+  },
+  {
+   "inicio": 505.1,
+   "fim": 513.6,
+   "tipo": "pausa",
+   "justificativa": "pausa mexendo no conta-gotas, sem explicação",
+   "texto": ""
+  },
+  {
+   "inicio": 521.4,
+   "fim": 528.9,
+   "tipo": "refeita",
+   "justificativa": "'Para higienizar' repetido",
+   "texto": "Para higienizar."
+  },
+  {
+   "inicio": 568.5,
+   "fim": 577.0,
+   "tipo": "refeita",
+   "justificativa": "emenda: 'se ainda não leu,' + 'o meu e-book gratuito para a produção...' (1ª tentativa parou em 'de...')",
+   "texto": "o meu ebook gratuito de..."
+  },
+  {
+   "inicio": 608.0,
+   "fim": 700,
+   "tipo": "fim",
+   "justificativa": "depois da última fala",
+   "texto": ""
+  }
+ ]
+}
