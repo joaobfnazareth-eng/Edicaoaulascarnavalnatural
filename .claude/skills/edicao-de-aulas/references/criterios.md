@@ -1,0 +1,30 @@
+# Critérios aprendidos com a cliente (piloto Carnaval Natural, M1-01)
+
+Cada item é uma reclamação real e o ajuste que resolveu. Use como régua.
+
+| Feedback | Causa | O que ficou valendo |
+|---|---|---|
+| "Os cortes parecem cortes, não continuidade" | Pedaços da mesma frase separados por pausa de fim de frase | Mesma frase = junção `junta` (~0,08 s total), sem respiro entre os pedaços |
+| "Ainda tem pulos; o tempo entre falas está longo" | Folgas de 0,25 s + pausas originais longas | Alvos curtos (junta 0,08 / lista 0,12 / frase 0,14 s) e compressão de silêncios internos > 0,35 s para 0,18 s |
+| "O corte depois do sorriso está bruto" | Corte logo após a última palavra, no meio de uma expressão | Segurar ~0,5 s a mais em sorrisos/gestos de fechamento (4º campo ≈ 0,65) |
+| "Zooms ficaram ruins" | Zoom alternado (punch-in) para disfarçar jump cut | **Sem zoom.** Corte direto |
+| "O dissolve ficou estranho, mais seco" | Dissolve de 6 quadros | Corte macio de 2 quadros, só quando o corte remove ≥ 0,8 s |
+| "Início e fim de cada trecho com muito espaço" | Bordas pelo limiar frouxo de detecção | Refinar bordas com limiar firme (frac 0,45) — corte justo na voz |
+| "Cortou o final de 'fazendo'" | Emenda com folga 0 colocada cedo demais (cauda da palavra é fraca) | Em emendas exatas, posicionar o fim pelo decaimento da energia, ouvindo; conferir toda palavra final de emenda |
+| "Está um pouco torto" | Celular inclinado ~2° | Medir por prateleiras/mesa (`medir_rotacao.py`) e corrigir com zoom mínimo |
+| (legendas) "A Hotmart tem legenda automática" | — | Legenda só se pedirem |
+
+## Decisões editoriais padrão (aprovadas)
+- Fala final sussurrada fora do conteúdo ("Vamos lá." indo desligar) sai.
+- Várias versões de uma frase: fica a última completa, mesmo que uma anterior use outra palavra; diferença de
+  conteúdo vai para `duvidas.md`.
+- Palavra trocada sem outra tomada (ex.: "formas" no lugar de "fórmulas") fica como foi dita e é anotada.
+- Áudio normalizado a −16 LUFS; HDR do iPhone convertido para SDR.
+
+## Armadilhas técnicas
+- Whisper no arquivo inteiro funde refeitas → sempre transcrever por região.
+- Whisper adianta os tempos de palavra ~0,35–0,5 s → nunca cortar pelo tempo do Whisper sem conferir a energia.
+- Buscar (`-ss`) trecho a trecho num bruto VFR do iPhone desalinha 1–2 quadros → decodificação única + seleção
+  por número de quadro.
+- Depois de `concat`, normalizar timebase (`settb=1/30`) antes de `xfade`.
+- Editar a config com Python/json, não sed (o JSON é reformatado e o sed falha calado).

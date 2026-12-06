@@ -1,0 +1,111 @@
+---
+name: edicao-de-aulas
+description: Edita gravações brutas de videoaulas (falando para a câmera, celular/iPhone) em aulas finais naturais — remove refeitas mantendo a última versão, encurta pausas, deixa os cortes justos na fala, endireita o quadro, converte HDR para SDR e normaliza o áudio, gerando MP4 + EDL + lista de dúvidas. Use sempre que o pedido envolver editar, cortar, limpar ou montar aulas, cursos, mini cursos, videoaulas, gravações de "talking head", tirar erros/repetições/gaguejos de vídeos falados, ou processar uma pasta de brutos de curso (Hotmart, Kiwify, YouTube etc.), mesmo que a pessoa não diga "skill" nem "edição".
+---
+
+# Edição de aulas
+
+Transforma brutos de aula (uma pessoa falando para a câmera, com várias tentativas por frase) em um vídeo que soa
+como se tivesse sido falado de uma vez. O padrão de qualidade veio de uma rodada real de ajustes com a cliente; as
+lições estão em `references/criterios.md` — leia antes de decidir cortes.
+
+## Princípios (por que cada um importa)
+
+- **Natural, não "picotado".** O público percebe corte por respiração cortada, pausa irregular e pulo de imagem. Por
+  isso os cortes são feitos *na fala* (início/fim reais da voz), não em silêncio detectado.
+- **Última versão completa fica.** Quando a pessoa refaz uma frase, a última costuma ser a boa. Exceção: se a 1ª tem
+  um pedaço que a última não tem, emende (começo da 1ª + resto da última) e registre em `duvidas.md`.
+- **Não reescrever a aula.** Não resumir, não reordenar, não tirar informação técnica, não cortar demonstração em
+  silêncio, manter repetições didáticas. Na dúvida, preserve e anote.
+- **Nunca mexer nos brutos.** Tudo é gerado em pastas separadas.
+
+## Estrutura do projeto
+
+```
+<raiz>/brutos/        originais (só leitura)
+<raiz>/audio/         <nome_do_bruto>.wav 16 kHz mono (gerado)
+<raiz>/transcricoes/  <cod>_regioes.json, <cod>_refeitas.txt
+<raiz>/cortes/        <cod>_fala.json, EDLs (<Aula>.edl.json/.csv)
+<raiz>/configs/       <Aula>.json  (decisões de edição)
+<raiz>/finais/        MP4 entregues
+<raiz>/duvidas.md     tudo que precisa de aprovação
+```
+
+Scripts em `scripts/` (desta skill). Dependências: ffmpeg com zscale, python3 + numpy, opencv-python,
+faster-whisper (modelo `large-v3`, roda em CPU int8; o download precisa dos hosts do Hugging Face liberados).
+
+## Fluxo
+
+### 1. Inventário e mapa (pedir aprovação)
+- `ffprobe` cada bruto: duração, resolução, fps, HDR (`color_transfer` = arib-std-b67/smpte2084).
+- Identifique qual bruto é qual aula comparando a transcrição com o roteiro. Roteiros costumam ser aproximados:
+  case pelo conteúdo, não pela letra. Apresente a tabela bruto → aula antes de editar.
+
+### 2. Preparar cada bruto
+```
+scripts/preparar.sh <raiz> <cod> <raiz>/brutos/<arquivo>
+```
+Gera áudio 16 kHz, regiões de fala (`fala.py`, limiar relativo frouxo) e transcreve **cada região separadamente**
+(`por_regiao.py`). Isso é essencial: transcrevendo o arquivo inteiro, o Whisper funde tentativas repetidas e as
+refeitas somem. Em CPU de 4 núcleos leva ~0,5–1× a duração do bruto; rode em segundo plano e em lote.
+
+`refeitas.py` lista as regiões numeradas, com a pausa antes de cada uma, marcando `[refeita de #k]` e
+`<- provável descarte`. É uma sugestão: leia o texto e decida. Regiões "E aí"/"Obrigado" curtas são alucinação do
+Whisper em ruído — ignore.
+
+### 3. Escrever a config da aula
+`configs/<Aula>.json`:
+```json
+{
+ "fonte": "brutos/XXXX.MP4",
+ "saida": "M1-02_Nome.mp4",
+ "cabeca": 0.15, "cauda": 0.6,
+ "rotacao": 2.0,
+ "falas": [[26.82, 30.02, "manter"], [30.44, 34.10, "frase", 0.65], [108.0, 115.94, "junta"]],
+ "sem_comprimir": [[400.0, 412.0]],
+ "remocoes": [{"inicio": 76.4, "fim": 107.9, "tipo": "refeita", "justificativa": "3 versões anteriores; mantida a última", "texto": "São milhões..."}]
+}
+```
+- `falas`: os trechos mantidos, em ordem, com tempos das regiões. O 3º campo descreve a junção **depois** da fala:
+  - `"junta"` — mesma frase continua no próximo trecho → folga total ~0,08 s (sem respiro);
+  - `"lista"` — itens de enumeração → ~0,12 s;
+  - `"frase"` — fim de frase → ~0,14 s;
+  - `"manter"` — mantém a pausa original inteira (use quando o próximo trecho é contínuo/respiro natural);
+  - `"fim"` — última fala.
+- 4º campo opcional = folga exata depois da fala, em segundos. Use `0.0` numa emenda no meio de uma tomada (o fim
+  vira corte exato e não é reajustado) e ~`0.65` para segurar um sorriso/gesto (~0,5 s a mais que o normal).
+- Pausas ≤ 1 s entre falas consecutivas mantidas ficam como estão; silêncios internos > 0,35 s viram ~0,18 s
+  (`sem_comprimir` protege demonstrações em silêncio).
+- `remocoes` só anota a EDL (por quê saiu, texto removido).
+- `rotacao`: rode `scripts/medir_rotacao.py <bruto>` e confira num quadro. Positivo = gira anti-horário (lado direito
+  estava mais baixo). Abaixo de ~0,4° deixe 0. O script amplia o mínimo para não aparecer canto preto.
+- Emenda precisa no meio de uma tomada: `scripts/trecho.py <wav16> ini-fim` dá o tempo de cada palavra
+  (o Whisper adianta ~0,35–0,5 s em relação à energia; confirme pelo início real da voz).
+
+### 4. Conferir a EDL e renderizar
+```
+python3 scripts/editar.py <raiz>/configs/<Aula>.json --so-edl   # só EDL: confira duração e cortes
+python3 scripts/editar.py <raiz>/configs/<Aula>.json            # render final
+```
+O render (detalhes em `references/tecnico.md`):
+- bordas de cada fala refinadas com limiar firme (voz real), alinhadas a quadro (1/30 s);
+- áudio montado por amostra com crossfade de 20 ms em cada junção (sem estalo, sem mudar duração);
+- vídeo: uma única decodificação selecionando quadros por número (sincronia exata), HDR→SDR (hable, BT.709)
+  automático, rotação; cortes que removem ≥ 0,8 s ganham "corte macio" de 2 quadros, os demais são secos;
+- loudnorm −16 LUFS, H.264 crf 18, AAC 192k, faststart.
+
+### 5. Verificar antes de entregar
+- Transcreva o final (`transcrever.py large-v3 <wav_do_final> <saida>`) e leia de ponta a ponta: frase cortada,
+  palavra comida no fim ("fazendo" → "fazen"), refeita que sobrou, ordem errada.
+- Para cada emenda `junta`/`0.0`, ouça ±2 s (`scripts/mapa_tempo.py <edl.json> <t_bruto>` converte tempos).
+- Extraia 1 quadro e olhe cor de pele, nível do horizonte, bordas.
+- Atualize `duvidas.md` com timecodes do **final** e do **bruto**.
+
+### 6. Entrega
+`finais/<Aula>.mp4`, `cortes/<Aula>.edl.csv/.json`, `duvidas.md`. Faça um piloto e espere aprovação antes do
+lote; depois aplique a mesma régua às demais aulas, uma de cada vez, avisando ao fim de cada uma.
+
+## Legendas (opcional)
+Plataformas como a Hotmart geram legenda automática; só faça se pedirem. `scripts/legendar.py` gera SRT/VTT a partir
+da transcrição do final + um texto revisado (uma frase por linha), com 2 linhas × 42 caracteres e quebras em
+fronteiras naturais.
