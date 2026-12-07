@@ -85,13 +85,15 @@ Whisper em ruído — ignore.
 - `remocoes` só anota a EDL (por quê saiu, texto removido).
 - `rotacao`: rode `scripts/medir_rotacao.py <bruto>` e confira num quadro. Positivo = gira anti-horário (lado direito
   estava mais baixo). Abaixo de ~0,4° deixe 0. O script amplia o mínimo para não aparecer canto preto.
-- Emenda precisa no meio de uma tomada: `scripts/trecho.py <wav16> ini-fim` dá o tempo aproximado de cada
-  palavra (o Whisper erra de 0 a 0,7 s). Para cravar o ponto, use `scripts/testar_corte.py <wav16> <ini> f1 f2 f3`:
-  transcreve o áudio cortado em cada candidato. **Cuidado: o Whisper "completa" palavras pela metade** (ele já
-  escreveu "comprar" com o "-prar" cortado). Por isso o ponto certo é o ÚLTIMO candidato antes de a próxima palavra
-  aparecer (não o primeiro em que a palavra sai inteira), num vale de energia depois da última vogal forte.
-  Confirme com `--inicio`: o áudio logo depois do corte deve começar na palavra seguinte, sem sobra da anterior. Prefira emendar onde a fala recomeça igual ("comprar | para fazer aqueles…" usando o
-  "para fazer" da última tentativa) em vez de cortar no meio de fala contínua.
+- **Emenda precisa no meio de uma tomada** (o ponto mais arriscado — a cliente pegou 3 palavras comidas):
+  1. `scripts/trecho.py <wav16> ini-fim` dá o tempo aproximado de cada palavra (o Whisper erra 0–0,7 s).
+  2. `scripts/fronteira.py <wav16> ini fim` mostra energia e formantes a cada 20 ms. O fim da palavra é onde
+     começa a consoante da palavra seguinte, depois da última vogal. Uma queda de energia no meio da palavra é
+     oclusiva interna ("t" de estru-tu-ra), não fim. Na dúvida, corte mais tarde, no começo da oclusão seguinte.
+  3. **Não confie em transcrição para validar o ponto exato**: o Whisper completa palavras truncadas
+     ("compr…" vira "comprar", "estru…" vira "estrutura") e normaliza emendas. `testar_corte.py` só serve para
+     localizar a região, não para cravar.
+  Prefira emendar onde há pausa real (silêncio ≥ 0,15 s) ou onde a fala recomeça igual.
 - Abertura inteira gravada duas vezes (ela "reseta" e recomeça a aula): fica a última; anote a 1ª em `duvidas.md`
   com o que ela tinha de diferente.
 

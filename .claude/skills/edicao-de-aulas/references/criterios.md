@@ -15,6 +15,7 @@ Cada item é uma reclamação real e o ajuste que resolveu. Use como régua.
 | "Faltou o ajuste de cor que você fez no primeiro" | Detecção de HDR falhou (ffprobe em csv devolve "arib-std-b67," com vírgula quando há Dolby Vision) e o tone mapping não rodou: imagem lavada | Detecção corrigida, log `cor:` no render e `conferir_cor.py` contra a aula aprovada antes de entregar |
 | "Cortou 'comprar' no final" (M2-05) | Ponto de emenda escolhido pelo 1º corte em que o Whisper "lia" a palavra inteira — ele completa palavras truncadas | Cortar no último ponto antes da próxima palavra, no vale de energia após a vogal final; conferir o áudio logo depois do corte |
 | "Ficou muito tempo no 'vai ficar manchada…', pausa grande" (M1-03) | Segurei 1,5 s mostrando a esponja | Mostrar objeto não justifica pausa; só preservar silêncio com ação didática; seguras de no máximo ~0,5 s |
+| "Cortando a palavra 'estrutura'" (M2-04) | Corte na queda de energia do "t" interno, validado por transcrição (que completa a palavra) | Fronteira por formantes/oclusivas (`fronteira.py`); transcrição não valida ponto exato |
 | (legendas) "A Hotmart tem legenda automática" | — | Legenda só se pedirem |
 
 ## Decisões editoriais padrão (aprovadas)

@@ -1,7 +1,7 @@
 {
  "fonte": "brutos/E9F338EE-704B-46D7-8C62-A37F6259D6CB.MP4",
  "duracao_fonte": 1069.532,
- "duracao_final": 415.767,
+ "duracao_final": 416.133,
  "trechos_mantidos": [
   {
    "inicio": 40.0,
@@ -209,9 +209,9 @@
   },
   {
    "inicio": 582.8,
-   "fim": 583.967,
+   "fim": 584.333,
    "inicio_tc": "09:42.800",
-   "fim_tc": "09:43.967"
+   "fim_tc": "09:44.333"
   },
   {
    "inicio": 587.567,
@@ -818,10 +818,10 @@
    "texto_removido": ""
   },
   {
-   "inicio": 583.967,
+   "inicio": 584.333,
    "fim": 587.567,
-   "duracao": 3.6,
-   "inicio_tc": "09:43.967",
+   "duracao": 3.233,
+   "inicio_tc": "09:44.333",
    "fim_tc": "09:47.567",
    "tipo": "refeita",
    "justificativa": "emenda: 'E elas têm uma estrutura' + 'que é como se fossem várias folhas...' (refeita)",

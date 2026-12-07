@@ -1,4 +1,4 @@
-"""Acha onde uma palavra termina (ou começa) de verdade, transcrevendo o áudio cortado em pontos candidatos.
+"""LOCALIZA (só aproximado) onde uma palavra termina/começa, transcrevendo o áudio cortado em pontos candidatos.
 
 uso: testar_corte.py <audio16k.wav> <inicio> <fim1> [fim2 ...]          # testa fins: [inicio, fimN]
      testar_corte.py <audio16k.wav> --inicio <fim> <ini1> [ini2 ...]   # testa começos: [iniN, fim]
