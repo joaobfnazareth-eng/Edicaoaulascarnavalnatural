@@ -1,7 +1,7 @@
 {
  "fonte": "brutos/F1AB16F0-733B-46B6-BDEA-883767F477A4.MP4",
  "duracao_fonte": 626.35,
- "duracao_final": 358.6,
+ "duracao_final": 357.067,
  "trechos_mantidos": [
   {
    "inicio": 45.333,
@@ -149,9 +149,9 @@
   },
   {
    "inicio": 318.833,
-   "fim": 330.767,
+   "fim": 329.233,
    "inicio_tc": "05:18.833",
-   "fim_tc": "05:30.767"
+   "fim_tc": "05:29.233"
   },
   {
    "inicio": 362.033,
@@ -580,13 +580,13 @@
    "texto_removido": ""
   },
   {
-   "inicio": 330.767,
+   "inicio": 329.233,
    "fim": 362.033,
-   "duracao": 31.267,
-   "inicio_tc": "05:30.767",
+   "duracao": 32.8,
+   "inicio_tc": "05:29.233",
    "fim_tc": "06:02.033",
    "tipo": "refeita",
-   "justificativa": "mantidos ~1,5 s mostrando a esponja; depois versão interrompida de 'E outro item...'",
+   "justificativa": "pausa mostrando a esponja + versão interrompida de 'E outro item...'",
    "texto_removido": "E outro item que não está aqui na mesa agora, mas que é sempre bom, que ajuda bastante, inclusive meu dedo ficou todo azul só de pegar na esponja. | Tem que ter cuidado com... | E outro item..."
   },
   {

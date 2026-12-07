@@ -88,8 +88,7 @@
   [
    318.9,
    329.26,
-   "frase",
-   1.5
+   "frase"
   ],
   [
    362.08,
@@ -198,12 +197,7 @@
    "fim"
   ]
  ],
- "sem_comprimir": [
-  [
-   329.2,
-   331.0
-  ]
- ],
+ "sem_comprimir": [],
  "remocoes": [
   {
    "inicio": 0,
@@ -251,7 +245,7 @@
    "inicio": 330.8,
    "fim": 362.0,
    "tipo": "refeita",
-   "justificativa": "mantidos ~1,5 s mostrando a esponja; depois versão interrompida de 'E outro item...'",
+   "justificativa": "pausa mostrando a esponja + versão interrompida de 'E outro item...'",
    "texto": "E outro item que não está aqui na mesa agora, mas que é sempre bom, que ajuda bastante, inclusive meu dedo ficou todo azul só de pegar na esponja. | Tem que ter cuidado com... | E outro item..."
   },
   {

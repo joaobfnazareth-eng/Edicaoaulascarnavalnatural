@@ -1,7 +1,7 @@
 {
  "fonte": "brutos/B042602F-42A8-4566-8509-F0646BE18746.MP4",
  "duracao_fonte": 312.625,
- "duracao_final": 138.233,
+ "duracao_final": 138.6,
  "trechos_mantidos": [
   {
    "inicio": 61.6,
@@ -119,9 +119,9 @@
   },
   {
    "inicio": 243.433,
-   "fim": 245.767,
+   "fim": 246.133,
    "inicio_tc": "04:03.433",
-   "fim_tc": "04:05.767"
+   "fim_tc": "04:06.133"
   },
   {
    "inicio": 252.367,
@@ -344,10 +344,10 @@
    "texto_removido": ""
   },
   {
-   "inicio": 245.767,
+   "inicio": 246.133,
    "fim": 252.367,
-   "duracao": 6.6,
-   "inicio_tc": "04:05.767",
+   "duracao": 6.233,
+   "inicio_tc": "04:06.133",
    "fim_tc": "04:12.367",
    "tipo": "refeita",
    "justificativa": "'para fazer' repetido 3x; mantida a última ('Para fazer aqueles cosméticos específicos')",

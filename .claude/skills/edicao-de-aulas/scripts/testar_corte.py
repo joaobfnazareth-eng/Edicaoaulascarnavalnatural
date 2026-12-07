@@ -2,8 +2,8 @@
 
 uso: testar_corte.py <audio16k.wav> <inicio> <fim1> [fim2 ...]          # testa fins: [inicio, fimN]
      testar_corte.py <audio16k.wav> --inicio <fim> <ini1> [ini2 ...]   # testa começos: [iniN, fim]
-Use o primeiro ponto em que a palavra sai inteira. Os tempos de palavra do Whisper variam de 0 a 0,7 s
-em relação à voz, então este teste é mais confiável para emendas no meio de uma tomada.
+ATENÇÃO: o Whisper completa palavras truncadas ("compr..." vira "comprar"). Escolha o ÚLTIMO ponto antes de a
+próxima palavra aparecer, num vale de energia, e confirme com --inicio que o trecho seguinte começa limpo.
 """
 import sys, wave, numpy as np
 from faster_whisper import WhisperModel

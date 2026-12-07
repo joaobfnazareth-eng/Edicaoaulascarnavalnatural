@@ -61,7 +61,7 @@ Mesma régua aprovada na M1-01: cortes justos, corte macio de 2 quadros, rotaç�
 
 1. **Abertura gravada duas vezes** — bruto 00:26 e 01:01 (depois de um "piu piu piu"). Mantive a **última** ("Antes da gente entrar em cada um dos cosméticos…").
    A 1ª tinha uma ideia que a última não tem: *"talvez tenha algum estranhamento na hora de você ler as fórmulas… é a forma como vocês também vão encontrar na internet, se forem pesquisar outras receitas."* → Quer que eu inclua essa frase?
-2. **"…que você precisa comprar / para fazer aqueles cosméticos específicos"** (final ~01:52): ela repetiu "para fazer" 3 vezes; emendei com a última. → Escute a junção.
+2. **"…que você precisa comprar / para fazer aqueles cosméticos específicos"** (final ~01:53): ela repetiu "para fazer" 3 vezes; emendei com a última. Corrigido: o "comprar" estava sendo cortado no fim.
 3. **"Porque se você, eu tô fazendo, por exemplo…"** (final ~00:49): autocorreção no meio da fala contínua, sem pausa para cortar com segurança. Mantive.
 4. **Roteiro:** o Notion começa esta aula com "Chegou a hora de colocar a mão na massa…" e termina com "Agora sim, bora começar". Isso **não está** nesta gravação (talvez em outro arquivo).
 
@@ -73,7 +73,7 @@ Mesma régua aprovada na M1-01: cortes justos, corte macio de 2 quadros, rotaç�
    - "Essa aqui, por acaso, é de pilha porque eu estava precisando de uma nova".
 
    → Quer alguma delas de volta?
-3. **Esponja manchada** (final ~02:58): depois de "ela vai ficar manchada", mantive ~1,5 s dela mostrando a esponja. Cortei o resto da pausa, que eram uns 13 s olhando os dedos azuis, e uma versão interrompida de "E outro item…".
+3. **Esponja manchada** (final ~02:58): ~~segurava 1,5 s mostrando a esponja~~ → corrigido: agora corta direto para "E outro item…" (pausa normal de frase).
 4. **Pausas cortadas sem demonstração:**
    - olhando as anotações (bruto 04:16, 06:45);
    - limpando os dedos (05:09);

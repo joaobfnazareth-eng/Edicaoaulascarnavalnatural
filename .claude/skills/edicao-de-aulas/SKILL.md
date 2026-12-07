@@ -77,16 +77,20 @@ Whisper em ruído — ignore.
 - Pausas ≤ 1 s entre falas consecutivas mantidas ficam como estão; silêncios internos > 0,35 s viram ~0,18 s
   (`sem_comprimir` protege demonstrações em silêncio).
 - **Pausas longas (> ~8 s) entre falas mantidas:** antes de cortar, olhe os quadros com
-  `scripts/ver_pausas.sh <bruto> <raiz>/tmp/<cod> ini-fim ...`. Se ela está mostrando algo que acabou de explicar
-  (ex.: a esponja manchada), mantenha 1–2 s dessa imagem (4º campo da fala ≈ 1,5). Olhando anotações, pensando,
-  limpando as mãos → corte, e liste em `duvidas.md` com timecode do bruto.
+  `scripts/ver_pausas.sh <bruto> <raiz>/tmp/<cod> ini-fim ...`. Só preserve a pausa se ela estiver *fazendo* algo que
+  o aluno precisa ver (pesar, misturar, aplicar). Mostrar um objeto que acabou de citar NÃO justifica segurar:
+  a cliente achou 1,5 s depois de "vai ficar manchada" uma pausa grande demais — use o corte normal de frase
+  (no máximo ~0,5 s a mais, como no sorriso). Olhando anotações, pensando, limpando as mãos → corte. Liste em
+  `duvidas.md` com timecode do bruto.
 - `remocoes` só anota a EDL (por quê saiu, texto removido).
 - `rotacao`: rode `scripts/medir_rotacao.py <bruto>` e confira num quadro. Positivo = gira anti-horário (lado direito
   estava mais baixo). Abaixo de ~0,4° deixe 0. O script amplia o mínimo para não aparecer canto preto.
 - Emenda precisa no meio de uma tomada: `scripts/trecho.py <wav16> ini-fim` dá o tempo aproximado de cada
   palavra (o Whisper erra de 0 a 0,7 s). Para cravar o ponto, use `scripts/testar_corte.py <wav16> <ini> f1 f2 f3`:
-  transcreve o áudio cortado em cada candidato — escolha o primeiro em que a palavra sai inteira, de preferência
-  num vale de energia. Prefira emendar onde a fala recomeça igual ("comprar | para fazer aqueles…" usando o
+  transcreve o áudio cortado em cada candidato. **Cuidado: o Whisper "completa" palavras pela metade** (ele já
+  escreveu "comprar" com o "-prar" cortado). Por isso o ponto certo é o ÚLTIMO candidato antes de a próxima palavra
+  aparecer (não o primeiro em que a palavra sai inteira), num vale de energia depois da última vogal forte.
+  Confirme com `--inicio`: o áudio logo depois do corte deve começar na palavra seguinte, sem sobra da anterior. Prefira emendar onde a fala recomeça igual ("comprar | para fazer aqueles…" usando o
   "para fazer" da última tentativa) em vez de cortar no meio de fala contínua.
 - Abertura inteira gravada duas vezes (ela "reseta" e recomeça a aula): fica a última; anote a 1ª em `duvidas.md`
   com o que ela tinha de diferente.

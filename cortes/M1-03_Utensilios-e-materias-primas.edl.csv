@@ -24,7 +24,7 @@ inicio,fim,duracao,inicio_tc,fim_tc,tipo,justificativa,texto_removido
 277.5,277.7,0.2,04:37.500,04:37.700,pausa,pausa de 0.20s encurtada (sem fala),
 284.967,295.533,10.567,04:44.967,04:55.533,refeita,pausa + 'E eu também...' interrompido,E eu também...
 308.533,318.833,10.3,05:08.533,05:18.833,pausa,pausa limpando os dedos (sem demonstração),
-330.767,362.033,31.267,05:30.767,06:02.033,refeita,"mantidos ~1,5 s mostrando a esponja; depois versão interrompida de 'E outro item...'","E outro item que não está aqui na mesa agora, mas que é sempre bom, que ajuda bastante, inclusive meu dedo ficou todo azul só de pegar na esponja. | Tem que ter cuidado com... | E outro item..."
+329.233,362.033,32.8,05:29.233,06:02.033,refeita,pausa mostrando a esponja + versão interrompida de 'E outro item...',"E outro item que não está aqui na mesa agora, mas que é sempre bom, que ajuda bastante, inclusive meu dedo ficou todo azul só de pegar na esponja. | Tem que ter cuidado com... | E outro item..."
 371.033,371.3,0.267,06:11.033,06:11.300,pausa,pausa de 0.27s encurtada (sem fala),
 379.6,379.8,0.2,06:19.600,06:19.800,pausa,pausa de 0.20s encurtada (sem fala),
 383.833,384.167,0.333,06:23.833,06:24.167,pausa,pausa de 0.33s encurtada (sem fala),
