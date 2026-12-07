@@ -107,7 +107,9 @@ O render (detalhes em `references/tecnico.md`):
 - Transcreva o final (`transcrever.py large-v3 <wav_do_final> <saida>`) e leia de ponta a ponta: frase cortada,
   palavra comida no fim ("fazendo" → "fazen"), refeita que sobrou, ordem errada.
 - Para cada emenda `junta`/`0.0`, ouça ±2 s (`scripts/mapa_tempo.py <edl.json> <t_bruto>` converte tempos).
-- Extraia 1 quadro e olhe cor de pele, nível do horizonte, bordas.
+- **Cor:** o log do render diz `cor: HDR -> SDR …` — se disser SDR num bruto de iPhone, pare. Rode
+  `scripts/conferir_cor.py <aula_aprovada.mp4> <final.mp4>` em toda aula nova (mesmo cenário = mesma saturação;
+  final lavado/acinzentado = tone mapping não rodou). Olhe também 1 quadro: pele, nível do horizonte, bordas.
 - Atualize `duvidas.md` com timecodes do **final** e do **bruto**.
 
 ### 6. Entrega

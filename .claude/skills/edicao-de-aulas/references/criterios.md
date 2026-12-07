@@ -12,6 +12,7 @@ Cada item é uma reclamação real e o ajuste que resolveu. Use como régua.
 | "Início e fim de cada trecho com muito espaço" | Bordas pelo limiar frouxo de detecção | Refinar bordas com limiar firme (frac 0,45) — corte justo na voz |
 | "Cortou o final de 'fazendo'" | Emenda com folga 0 colocada cedo demais (cauda da palavra é fraca) | Em emendas exatas, posicionar o fim pelo decaimento da energia, ouvindo; conferir toda palavra final de emenda |
 | "Está um pouco torto" | Celular inclinado ~2° | Medir por prateleiras/mesa (`medir_rotacao.py`) e corrigir com zoom mínimo |
+| "Faltou o ajuste de cor que você fez no primeiro" | Detecção de HDR falhou (ffprobe em csv devolve "arib-std-b67," com vírgula quando há Dolby Vision) e o tone mapping não rodou: imagem lavada | Detecção corrigida, log `cor:` no render e `conferir_cor.py` contra a aula aprovada antes de entregar |
 | (legendas) "A Hotmart tem legenda automática" | — | Legenda só se pedirem |
 
 ## Decisões editoriais padrão (aprovadas)
@@ -22,6 +23,7 @@ Cada item é uma reclamação real e o ajuste que resolveu. Use como régua.
 - Áudio normalizado a −16 LUFS; HDR do iPhone convertido para SDR.
 
 ## Armadilhas técnicas
+- Nunca confie em detecção automática sem conferir o resultado contra a referência aprovada: a cor errou em 5 aulas por um detalhe de parsing.
 - Whisper no arquivo inteiro funde refeitas → sempre transcrever por região.
 - Whisper adianta os tempos de palavra ~0,35–0,5 s → nunca cortar pelo tempo do Whisper sem conferir a energia.
 - Buscar (`-ss`) trecho a trecho num bruto VFR do iPhone desalinha 1–2 quadros → decodificação única + seleção

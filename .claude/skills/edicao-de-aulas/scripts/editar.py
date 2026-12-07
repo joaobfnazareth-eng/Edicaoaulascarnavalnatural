@@ -24,9 +24,14 @@ SALTO_MIN = 0.8            # corte que remove pelo menos isso (s) ganha dissolve
 DISSOLVE = 2               # quadros de dissolve (2 = ~0,07 s, "corte macio"), centrado na junção
 
 def eh_hdr(fonte):
-    trc = subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
-                                   "stream=color_transfer", "-of", "csv=p=0", fonte]).decode().strip()
-    return trc in ("arib-std-b67", "smpte2084")
+    # default=nw=1:nk=1 evita a vírgula final que o csv acrescenta quando há side data (Dolby Vision)
+    out = subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                                   "stream=color_transfer,pix_fmt", "-of", "default=nw=1:nk=1", fonte]).decode()
+    campos = [x.strip(" ,") for x in out.split()]
+    hdr = any(x in ("arib-std-b67", "smpte2084") for x in campos)
+    if not hdr and any("10le" in x for x in campos):
+        print("AVISO: vídeo 10 bits sem marcação HDR reconhecida — confira a cor (use cfg 'hdr': true se estiver lavado)")
+    return hdr
 
 TONEMAP = ("zscale=t=linear:npl=100,format=gbrpf32le,zscale=p=bt709,"
            "tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p")
@@ -210,10 +215,12 @@ def video(fonte, quadros, tmp, cfg):
         ea = a - (h if dis[i] else 0)
         eb = b + (h if i + 1 < n and dis[i + 1] else 0)
         ext.append((ea, eb, off)); off += eb - ea
+    hdr = cfg.get("hdr", eh_hdr(fonte))
+    print(f"cor: {'HDR -> SDR (tone mapping hable/BT.709)' if hdr else 'SDR, sem tone mapping'}")
     sel = "+".join(f"between(n,{ea},{eb-1})" for ea, eb, _ in ext)
     inter = os.path.join(tmp, "intermediario.mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-stats", "-y", "-i", fonte, "-an",
-                    "-vf", f"fps={FPS},select='{sel}',setpts=N/{FPS}/TB,{TONEMAP if cfg.get('hdr', eh_hdr(fonte)) else 'format=yuv420p'}{rotacao(cfg)}",
+                    "-vf", f"fps={FPS},select='{sel}',setpts=N/{FPS}/TB,{TONEMAP if hdr else 'format=yuv420p'}{rotacao(cfg)}",
                     "-c:v", "libx264", "-preset", "ultrafast", "-crf", "12", "-g", "1",
                     "-video_track_timescale", str(FPS), inter], check=True)
     # passo 2: cada trecho lido do intermediário (todo quadro é quadro-chave -> corte exato)
