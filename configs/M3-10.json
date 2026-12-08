@@ -1,0 +1,184 @@
+{
+ "fonte": "brutos2/IMG_4667.MOV",
+ "saida": "M3-10_Conservacao.mp4",
+ "cabeca": 0.15,
+ "cauda": 0.6,
+ "rotacao": 0.9,
+ "falas": [
+  [
+   162.62,
+   167.58,
+   "frase"
+  ],
+  [
+   179.1,
+   185.18,
+   "frase"
+  ],
+  [
+   194.84,
+   201.54,
+   "frase"
+  ],
+  [
+   219.86,
+   224.9,
+   "junta"
+  ],
+  [
+   225.26,
+   227.28,
+   "frase"
+  ],
+  [
+   236.72,
+   243.64,
+   "frase"
+  ],
+  [
+   250.56,
+   252.1,
+   "junta"
+  ],
+  [
+   252.6,
+   258.04,
+   "frase"
+  ],
+  [
+   268.04,
+   278.82,
+   "frase"
+  ],
+  [
+   279.22,
+   283.22,
+   "junta"
+  ],
+  [
+   283.8,
+   289.66,
+   "frase"
+  ],
+  [
+   290.04,
+   298.96,
+   "frase"
+  ],
+  [
+   312.74,
+   322.92,
+   "frase"
+  ],
+  [
+   323.28,
+   326.9,
+   "frase"
+  ],
+  [
+   327.38,
+   330.42,
+   "frase"
+  ],
+  [
+   331.9,
+   338.28,
+   "frase"
+  ],
+  [
+   340.92,
+   353.12,
+   "junta"
+  ],
+  [
+   353.68,
+   356.6,
+   "frase"
+  ],
+  [
+   358.96,
+   371.92,
+   "frase"
+  ],
+  [
+   372.24,
+   380.12,
+   "frase"
+  ],
+  [
+   389.36,
+   393.5,
+   "junta"
+  ],
+  [
+   394.08,
+   400.8,
+   "frase"
+  ],
+  [
+   405.6,
+   411.1,
+   "junta"
+  ],
+  [
+   411.48,
+   416.12,
+   "frase"
+  ],
+  [
+   419.8,
+   423.3,
+   "fim"
+  ]
+ ],
+ "remocoes": [
+  {
+   "inicio": 0.0,
+   "fim": 158.9,
+   "tipo": "outra aula",
+   "justificativa": "complemento do gloss (usado no fim da M2-09)"
+  },
+  {
+   "inicio": 159.04,
+   "fim": 161.7,
+   "tipo": "refeita",
+   "justificativa": "falso início",
+   "texto": "E agora que a gente já tá aqui com todas as..."
+  },
+  {
+   "inicio": 168.06,
+   "fim": 178.02,
+   "tipo": "refeita",
+   "justificativa": "versões anteriores; mantida a última",
+   "texto": "Queria... Queria falar com vocês um pouquinho sobre cuidados de armazenamento de validade."
+  },
+  {
+   "inicio": 189.98,
+   "fim": 193.46,
+   "tipo": "refeita",
+   "justificativa": "versão anterior",
+   "texto": "De uma forma geral, sempre mantenho os produtos fechados."
+  },
+  {
+   "inicio": 259.76,
+   "fim": 263.74,
+   "tipo": "refeita",
+   "justificativa": "versão anterior",
+   "texto": "E sobre essa validade de um ano, se a gente está trabalhando..."
+  },
+  {
+   "inicio": 305.68,
+   "fim": 311.58,
+   "tipo": "refeita",
+   "justificativa": "disse 'olhos' no lugar de 'óleos'; refeita logo depois",
+   "texto": "Sempre que você estiver trabalhando com olhos,"
+  },
+  {
+   "inicio": 330.74,
+   "fim": 331.56,
+   "tipo": "falso início",
+   "texto": "E...",
+   "justificativa": "falso início"
+  }
+ ]
+}

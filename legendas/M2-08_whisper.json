@@ -1,0 +1,9799 @@
+{
+ "duration": 659.392,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.3,
+   "text": "Agora a gente vai preparar nosso iluminador corporal.",
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.28,
+     "word": " Agora",
+     "p": 0.965
+    },
+    {
+     "start": 0.28,
+     "end": 0.48,
+     "word": " a",
+     "p": 0.953
+    },
+    {
+     "start": 0.48,
+     "end": 0.6,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 0.6,
+     "end": 0.82,
+     "word": " vai",
+     "p": 0.999
+    },
+    {
+     "start": 0.82,
+     "end": 1.34,
+     "word": " preparar",
+     "p": 1.0
+    },
+    {
+     "start": 1.34,
+     "end": 1.5,
+     "word": " nosso",
+     "p": 0.7
+    },
+    {
+     "start": 1.5,
+     "end": 2.58,
+     "word": " iluminador",
+     "p": 0.994
+    },
+    {
+     "start": 2.58,
+     "end": 3.3,
+     "word": " corporal.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 3.36,
+   "end": 7.78,
+   "text": "Essa é uma das fórmulas mais simples do curso, mas o resultado fica incrível.",
+   "words": [
+    {
+     "start": 3.36,
+     "end": 3.76,
+     "word": " Essa",
+     "p": 0.998
+    },
+    {
+     "start": 3.76,
+     "end": 3.88,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 3.88,
+     "end": 3.96,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 3.96,
+     "end": 4.1,
+     "word": " das",
+     "p": 1.0
+    },
+    {
+     "start": 4.1,
+     "end": 4.54,
+     "word": " fórmulas",
+     "p": 0.999
+    },
+    {
+     "start": 4.54,
+     "end": 4.78,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 4.78,
+     "end": 5.2,
+     "word": " simples",
+     "p": 1.0
+    },
+    {
+     "start": 5.2,
+     "end": 5.42,
+     "word": " do",
+     "p": 1.0
+    },
+    {
+     "start": 5.42,
+     "end": 5.76,
+     "word": " curso,",
+     "p": 1.0
+    },
+    {
+     "start": 5.86,
+     "end": 5.98,
+     "word": " mas",
+     "p": 1.0
+    },
+    {
+     "start": 5.98,
+     "end": 6.12,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 6.12,
+     "end": 6.54,
+     "word": " resultado",
+     "p": 1.0
+    },
+    {
+     "start": 6.54,
+     "end": 6.94,
+     "word": " fica",
+     "p": 1.0
+    },
+    {
+     "start": 6.94,
+     "end": 7.78,
+     "word": " incrível.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 8.02,
+   "end": 13.72,
+   "text": "A ideia é criar um óleo iluminador que deixe a pele com aquele aspecto perolado,",
+   "words": [
+    {
+     "start": 8.02,
+     "end": 8.2,
+     "word": " A",
+     "p": 0.999
+    },
+    {
+     "start": 8.2,
+     "end": 8.36,
+     "word": " ideia",
+     "p": 1.0
+    },
+    {
+     "start": 8.36,
+     "end": 8.52,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 8.52,
+     "end": 8.72,
+     "word": " criar",
+     "p": 1.0
+    },
+    {
+     "start": 8.72,
+     "end": 8.94,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 8.94,
+     "end": 9.28,
+     "word": " óleo",
+     "p": 0.997
+    },
+    {
+     "start": 9.28,
+     "end": 9.94,
+     "word": " iluminador",
+     "p": 0.999
+    },
+    {
+     "start": 9.94,
+     "end": 10.24,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 10.24,
+     "end": 10.56,
+     "word": " deixe",
+     "p": 0.769
+    },
+    {
+     "start": 10.56,
+     "end": 10.58,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 10.58,
+     "end": 10.84,
+     "word": " pele",
+     "p": 1.0
+    },
+    {
+     "start": 10.84,
+     "end": 10.98,
+     "word": " com",
+     "p": 1.0
+    },
+    {
+     "start": 10.98,
+     "end": 11.24,
+     "word": " aquele",
+     "p": 1.0
+    },
+    {
+     "start": 11.24,
+     "end": 12.84,
+     "word": " aspecto",
+     "p": 0.999
+    },
+    {
+     "start": 12.84,
+     "end": 13.72,
+     "word": " perolado,",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 13.76,
+   "end": 18.2,
+   "text": "que é perfeito para o carnaval, mas que também pode ser usado em qualquer outra ocasião",
+   "words": [
+    {
+     "start": 13.76,
+     "end": 13.88,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 13.88,
+     "end": 13.94,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 13.94,
+     "end": 14.58,
+     "word": " perfeito",
+     "p": 0.998
+    },
+    {
+     "start": 14.58,
+     "end": 14.72,
+     "word": " para",
+     "p": 0.904
+    },
+    {
+     "start": 14.72,
+     "end": 14.8,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 14.8,
+     "end": 15.28,
+     "word": " carnaval,",
+     "p": 0.999
+    },
+    {
+     "start": 15.28,
+     "end": 15.44,
+     "word": " mas",
+     "p": 1.0
+    },
+    {
+     "start": 15.44,
+     "end": 15.58,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 15.58,
+     "end": 15.8,
+     "word": " também",
+     "p": 1.0
+    },
+    {
+     "start": 15.8,
+     "end": 16.08,
+     "word": " pode",
+     "p": 1.0
+    },
+    {
+     "start": 16.08,
+     "end": 16.3,
+     "word": " ser",
+     "p": 1.0
+    },
+    {
+     "start": 16.3,
+     "end": 16.76,
+     "word": " usado",
+     "p": 1.0
+    },
+    {
+     "start": 16.76,
+     "end": 17.1,
+     "word": " em",
+     "p": 1.0
+    },
+    {
+     "start": 17.1,
+     "end": 17.36,
+     "word": " qualquer",
+     "p": 1.0
+    },
+    {
+     "start": 17.36,
+     "end": 17.68,
+     "word": " outra",
+     "p": 1.0
+    },
+    {
+     "start": 17.68,
+     "end": 18.2,
+     "word": " ocasião",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 18.2,
+   "end": 19.68,
+   "text": "que você queira dar um destaque.",
+   "words": [
+    {
+     "start": 18.2,
+     "end": 18.34,
+     "word": " que",
+     "p": 0.995
+    },
+    {
+     "start": 18.34,
+     "end": 18.5,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 18.5,
+     "end": 18.84,
+     "word": " queira",
+     "p": 0.999
+    },
+    {
+     "start": 18.84,
+     "end": 18.98,
+     "word": " dar",
+     "p": 1.0
+    },
+    {
+     "start": 18.98,
+     "end": 19.1,
+     "word": " um",
+     "p": 0.999
+    },
+    {
+     "start": 19.1,
+     "end": 19.68,
+     "word": " destaque.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 19.98,
+   "end": 26.58,
+   "text": "A nossa fórmula tem só três ingredientes, que são dois emolientes e a nossa mica perolada.",
+   "words": [
+    {
+     "start": 19.98,
+     "end": 20.18,
+     "word": " A",
+     "p": 1.0
+    },
+    {
+     "start": 20.18,
+     "end": 20.38,
+     "word": " nossa",
+     "p": 1.0
+    },
+    {
+     "start": 20.38,
+     "end": 20.92,
+     "word": " fórmula",
+     "p": 1.0
+    },
+    {
+     "start": 20.92,
+     "end": 21.08,
+     "word": " tem",
+     "p": 1.0
+    },
+    {
+     "start": 21.08,
+     "end": 21.3,
+     "word": " só",
+     "p": 1.0
+    },
+    {
+     "start": 21.3,
+     "end": 21.66,
+     "word": " três",
+     "p": 0.915
+    },
+    {
+     "start": 21.66,
+     "end": 22.56,
+     "word": " ingredientes,",
+     "p": 1.0
+    },
+    {
+     "start": 22.56,
+     "end": 22.94,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 22.94,
+     "end": 23.22,
+     "word": " são",
+     "p": 1.0
+    },
+    {
+     "start": 23.22,
+     "end": 23.68,
+     "word": " dois",
+     "p": 0.998
+    },
+    {
+     "start": 23.68,
+     "end": 24.4,
+     "word": " emolientes",
+     "p": 0.996
+    },
+    {
+     "start": 24.4,
+     "end": 25.16,
+     "word": " e",
+     "p": 1.0
+    },
+    {
+     "start": 25.16,
+     "end": 25.3,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 25.3,
+     "end": 25.56,
+     "word": " nossa",
+     "p": 1.0
+    },
+    {
+     "start": 25.56,
+     "end": 25.92,
+     "word": " mica",
+     "p": 0.92
+    },
+    {
+     "start": 25.92,
+     "end": 26.58,
+     "word": " perolada.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 26.58,
+   "end": 33.14,
+   "text": "Antes de falar sobre eles especificamente, deixa eu explicar rapidinho o que é um emoliente, caso você não saiba.",
+   "words": [
+    {
+     "start": 26.58,
+     "end": 26.98,
+     "word": " Antes",
+     "p": 0.722
+    },
+    {
+     "start": 26.98,
+     "end": 27.26,
+     "word": " de",
+     "p": 0.997
+    },
+    {
+     "start": 27.26,
+     "end": 27.54,
+     "word": " falar",
+     "p": 0.992
+    },
+    {
+     "start": 27.54,
+     "end": 28.04,
+     "word": " sobre",
+     "p": 0.992
+    },
+    {
+     "start": 28.04,
+     "end": 28.32,
+     "word": " eles",
+     "p": 0.981
+    },
+    {
+     "start": 28.32,
+     "end": 29.18,
+     "word": " especificamente,",
+     "p": 0.982
+    },
+    {
+     "start": 29.34,
+     "end": 29.5,
+     "word": " deixa",
+     "p": 0.967
+    },
+    {
+     "start": 29.5,
+     "end": 29.62,
+     "word": " eu",
+     "p": 0.988
+    },
+    {
+     "start": 29.62,
+     "end": 29.88,
+     "word": " explicar",
+     "p": 0.991
+    },
+    {
+     "start": 29.88,
+     "end": 30.54,
+     "word": " rapidinho",
+     "p": 0.962
+    },
+    {
+     "start": 30.54,
+     "end": 30.64,
+     "word": " o",
+     "p": 0.981
+    },
+    {
+     "start": 30.64,
+     "end": 30.72,
+     "word": " que",
+     "p": 0.996
+    },
+    {
+     "start": 30.72,
+     "end": 30.96,
+     "word": " é",
+     "p": 0.895
+    },
+    {
+     "start": 30.96,
+     "end": 31.12,
+     "word": " um",
+     "p": 0.987
+    },
+    {
+     "start": 31.12,
+     "end": 31.68,
+     "word": " emoliente,",
+     "p": 0.985
+    },
+    {
+     "start": 31.8,
+     "end": 32.1,
+     "word": " caso",
+     "p": 0.998
+    },
+    {
+     "start": 32.1,
+     "end": 32.46,
+     "word": " você",
+     "p": 0.998
+    },
+    {
+     "start": 32.46,
+     "end": 32.7,
+     "word": " não",
+     "p": 0.998
+    },
+    {
+     "start": 32.7,
+     "end": 33.14,
+     "word": " saiba.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 33.38,
+   "end": 40.92,
+   "text": "Os emolientes são ingredientes que geralmente ajudam a pele a ficar mais macia, suave, confortável.",
+   "words": [
+    {
+     "start": 33.38,
+     "end": 33.58,
+     "word": " Os",
+     "p": 0.996
+    },
+    {
+     "start": 33.58,
+     "end": 34.06,
+     "word": " emolientes",
+     "p": 0.999
+    },
+    {
+     "start": 34.06,
+     "end": 34.3,
+     "word": " são",
+     "p": 0.999
+    },
+    {
+     "start": 34.3,
+     "end": 34.94,
+     "word": " ingredientes",
+     "p": 1.0
+    },
+    {
+     "start": 34.94,
+     "end": 35.12,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 35.12,
+     "end": 35.56,
+     "word": " geralmente",
+     "p": 0.982
+    },
+    {
+     "start": 35.56,
+     "end": 36.42,
+     "word": " ajudam",
+     "p": 0.999
+    },
+    {
+     "start": 36.42,
+     "end": 36.64,
+     "word": " a",
+     "p": 0.998
+    },
+    {
+     "start": 36.64,
+     "end": 37.18,
+     "word": " pele",
+     "p": 0.999
+    },
+    {
+     "start": 37.18,
+     "end": 37.36,
+     "word": " a",
+     "p": 0.997
+    },
+    {
+     "start": 37.36,
+     "end": 37.66,
+     "word": " ficar",
+     "p": 0.999
+    },
+    {
+     "start": 37.66,
+     "end": 38.16,
+     "word": " mais",
+     "p": 0.999
+    },
+    {
+     "start": 38.16,
+     "end": 38.82,
+     "word": " macia,",
+     "p": 0.999
+    },
+    {
+     "start": 39.0,
+     "end": 39.9,
+     "word": " suave,",
+     "p": 1.0
+    },
+    {
+     "start": 39.94,
+     "end": 40.92,
+     "word": " confortável.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 41.04,
+   "end": 48.28,
+   "text": "Eles formam uma fina película sobre a pele, ajudando a reduzir a sensação de ressecamento.",
+   "words": [
+    {
+     "start": 41.04,
+     "end": 41.46,
+     "word": " Eles",
+     "p": 0.999
+    },
+    {
+     "start": 41.46,
+     "end": 42.24,
+     "word": " formam",
+     "p": 1.0
+    },
+    {
+     "start": 42.24,
+     "end": 42.54,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 42.54,
+     "end": 43.28,
+     "word": " fina",
+     "p": 0.999
+    },
+    {
+     "start": 43.28,
+     "end": 43.66,
+     "word": " película",
+     "p": 0.996
+    },
+    {
+     "start": 43.66,
+     "end": 44.54,
+     "word": " sobre",
+     "p": 1.0
+    },
+    {
+     "start": 44.54,
+     "end": 44.68,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 44.68,
+     "end": 45.08,
+     "word": " pele,",
+     "p": 1.0
+    },
+    {
+     "start": 45.2,
+     "end": 46.06,
+     "word": " ajudando",
+     "p": 1.0
+    },
+    {
+     "start": 46.06,
+     "end": 46.24,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 46.24,
+     "end": 46.74,
+     "word": " reduzir",
+     "p": 1.0
+    },
+    {
+     "start": 46.74,
+     "end": 46.82,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 46.82,
+     "end": 47.28,
+     "word": " sensação",
+     "p": 1.0
+    },
+    {
+     "start": 47.28,
+     "end": 47.48,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 47.48,
+     "end": 48.28,
+     "word": " ressecamento.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 48.66,
+   "end": 55.68,
+   "text": "Na cosmética, a gente tem vários tipos de emolientes e os mais comuns são os óleos vegetais e as manteigas vegetais.",
+   "words": [
+    {
+     "start": 48.66,
+     "end": 48.84,
+     "word": " Na",
+     "p": 1.0
+    },
+    {
+     "start": 48.84,
+     "end": 49.5,
+     "word": " cosmética,",
+     "p": 0.999
+    },
+    {
+     "start": 49.5,
+     "end": 49.66,
+     "word": " a",
+     "p": 0.993
+    },
+    {
+     "start": 49.66,
+     "end": 49.74,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 49.74,
+     "end": 50.08,
+     "word": " tem",
+     "p": 1.0
+    },
+    {
+     "start": 50.08,
+     "end": 50.48,
+     "word": " vários",
+     "p": 1.0
+    },
+    {
+     "start": 50.48,
+     "end": 50.74,
+     "word": " tipos",
+     "p": 1.0
+    },
+    {
+     "start": 50.74,
+     "end": 50.98,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 50.98,
+     "end": 51.7,
+     "word": " emolientes",
+     "p": 1.0
+    },
+    {
+     "start": 51.7,
+     "end": 52.14,
+     "word": " e",
+     "p": 0.479
+    },
+    {
+     "start": 52.14,
+     "end": 52.28,
+     "word": " os",
+     "p": 0.997
+    },
+    {
+     "start": 52.28,
+     "end": 52.46,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 52.46,
+     "end": 53.06,
+     "word": " comuns",
+     "p": 1.0
+    },
+    {
+     "start": 53.06,
+     "end": 53.28,
+     "word": " são",
+     "p": 1.0
+    },
+    {
+     "start": 53.28,
+     "end": 53.46,
+     "word": " os",
+     "p": 0.999
+    },
+    {
+     "start": 53.46,
+     "end": 53.78,
+     "word": " óleos",
+     "p": 0.987
+    },
+    {
+     "start": 53.78,
+     "end": 54.38,
+     "word": " vegetais",
+     "p": 0.998
+    },
+    {
+     "start": 54.38,
+     "end": 54.52,
+     "word": " e",
+     "p": 0.999
+    },
+    {
+     "start": 54.52,
+     "end": 54.56,
+     "word": " as",
+     "p": 0.999
+    },
+    {
+     "start": 54.56,
+     "end": 55.06,
+     "word": " manteigas",
+     "p": 0.998
+    },
+    {
+     "start": 55.06,
+     "end": 55.68,
+     "word": " vegetais.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 55.68,
+   "end": 61.62,
+   "text": "Nessa fórmula, eu escolhi trabalhar com emolientes que são mais leves do que os óleos vegetais.",
+   "words": [
+    {
+     "start": 55.68,
+     "end": 56.2,
+     "word": " Nessa",
+     "p": 0.996
+    },
+    {
+     "start": 56.2,
+     "end": 56.82,
+     "word": " fórmula,",
+     "p": 1.0
+    },
+    {
+     "start": 56.84,
+     "end": 57.02,
+     "word": " eu",
+     "p": 0.989
+    },
+    {
+     "start": 57.02,
+     "end": 57.36,
+     "word": " escolhi",
+     "p": 0.998
+    },
+    {
+     "start": 57.36,
+     "end": 57.64,
+     "word": " trabalhar",
+     "p": 1.0
+    },
+    {
+     "start": 57.64,
+     "end": 58.0,
+     "word": " com",
+     "p": 1.0
+    },
+    {
+     "start": 58.0,
+     "end": 58.48,
+     "word": " emolientes",
+     "p": 0.995
+    },
+    {
+     "start": 58.48,
+     "end": 58.8,
+     "word": " que",
+     "p": 0.998
+    },
+    {
+     "start": 58.8,
+     "end": 59.08,
+     "word": " são",
+     "p": 1.0
+    },
+    {
+     "start": 59.08,
+     "end": 59.48,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 59.48,
+     "end": 60.12,
+     "word": " leves",
+     "p": 1.0
+    },
+    {
+     "start": 60.12,
+     "end": 60.34,
+     "word": " do",
+     "p": 0.999
+    },
+    {
+     "start": 60.34,
+     "end": 60.52,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 60.52,
+     "end": 60.64,
+     "word": " os",
+     "p": 1.0
+    },
+    {
+     "start": 60.64,
+     "end": 60.92,
+     "word": " óleos",
+     "p": 0.983
+    },
+    {
+     "start": 60.92,
+     "end": 61.62,
+     "word": " vegetais.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 61.78,
+   "end": 67.4,
+   "text": "Porque a ideia aqui é que esse óleo tenha uma excelente espalhabilidade,",
+   "words": [
+    {
+     "start": 61.78,
+     "end": 62.18,
+     "word": " Porque",
+     "p": 0.996
+    },
+    {
+     "start": 62.18,
+     "end": 62.42,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 62.42,
+     "end": 62.78,
+     "word": " ideia",
+     "p": 1.0
+    },
+    {
+     "start": 62.78,
+     "end": 63.16,
+     "word": " aqui",
+     "p": 0.999
+    },
+    {
+     "start": 63.16,
+     "end": 63.32,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 63.32,
+     "end": 63.42,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 63.42,
+     "end": 63.66,
+     "word": " esse",
+     "p": 0.999
+    },
+    {
+     "start": 63.66,
+     "end": 64.1,
+     "word": " óleo",
+     "p": 1.0
+    },
+    {
+     "start": 64.1,
+     "end": 64.44,
+     "word": " tenha",
+     "p": 0.952
+    },
+    {
+     "start": 64.44,
+     "end": 64.96,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 64.96,
+     "end": 65.88,
+     "word": " excelente",
+     "p": 1.0
+    },
+    {
+     "start": 65.88,
+     "end": 67.4,
+     "word": " espalhabilidade,",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 67.44,
+   "end": 70.2,
+   "text": "que ele espalhe com facilidade na pele,",
+   "words": [
+    {
+     "start": 67.44,
+     "end": 67.54,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 67.54,
+     "end": 67.64,
+     "word": " ele",
+     "p": 0.998
+    },
+    {
+     "start": 67.64,
+     "end": 68.32,
+     "word": " espalhe",
+     "p": 0.998
+    },
+    {
+     "start": 68.32,
+     "end": 68.72,
+     "word": " com",
+     "p": 1.0
+    },
+    {
+     "start": 68.72,
+     "end": 69.56,
+     "word": " facilidade",
+     "p": 1.0
+    },
+    {
+     "start": 69.56,
+     "end": 69.84,
+     "word": " na",
+     "p": 1.0
+    },
+    {
+     "start": 69.84,
+     "end": 70.2,
+     "word": " pele,",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 70.38,
+   "end": 77.7,
+   "text": "sem deixar aquela sensação, às vezes, um pouco mais pegajosa que alguns óleos têm.",
+   "words": [
+    {
+     "start": 70.38,
+     "end": 70.88,
+     "word": " sem",
+     "p": 1.0
+    },
+    {
+     "start": 70.88,
+     "end": 71.38,
+     "word": " deixar",
+     "p": 1.0
+    },
+    {
+     "start": 71.38,
+     "end": 71.9,
+     "word": " aquela",
+     "p": 1.0
+    },
+    {
+     "start": 71.9,
+     "end": 72.8,
+     "word": " sensação,",
+     "p": 1.0
+    },
+    {
+     "start": 72.8,
+     "end": 73.32,
+     "word": " às",
+     "p": 1.0
+    },
+    {
+     "start": 73.32,
+     "end": 73.68,
+     "word": " vezes,",
+     "p": 1.0
+    },
+    {
+     "start": 73.68,
+     "end": 73.82,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 73.82,
+     "end": 74.04,
+     "word": " pouco",
+     "p": 1.0
+    },
+    {
+     "start": 74.04,
+     "end": 74.4,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 74.4,
+     "end": 75.24,
+     "word": " pegajosa",
+     "p": 0.999
+    },
+    {
+     "start": 75.24,
+     "end": 75.9,
+     "word": " que",
+     "p": 0.996
+    },
+    {
+     "start": 75.9,
+     "end": 76.84,
+     "word": " alguns",
+     "p": 1.0
+    },
+    {
+     "start": 76.84,
+     "end": 77.4,
+     "word": " óleos",
+     "p": 0.999
+    },
+    {
+     "start": 77.4,
+     "end": 77.7,
+     "word": " têm.",
+     "p": 0.993
+    }
+   ]
+  },
+  {
+   "start": 77.94,
+   "end": 82.34,
+   "text": "Então, os óleos vegetais são ótimos ingredientes, eu amo trabalhar com eles.",
+   "words": [
+    {
+     "start": 77.94,
+     "end": 78.24,
+     "word": " Então,",
+     "p": 1.0
+    },
+    {
+     "start": 78.3,
+     "end": 78.56,
+     "word": " os",
+     "p": 1.0
+    },
+    {
+     "start": 78.56,
+     "end": 78.86,
+     "word": " óleos",
+     "p": 1.0
+    },
+    {
+     "start": 78.86,
+     "end": 79.46,
+     "word": " vegetais",
+     "p": 1.0
+    },
+    {
+     "start": 79.46,
+     "end": 79.68,
+     "word": " são",
+     "p": 1.0
+    },
+    {
+     "start": 79.68,
+     "end": 80.24,
+     "word": " ótimos",
+     "p": 1.0
+    },
+    {
+     "start": 80.24,
+     "end": 80.98,
+     "word": " ingredientes,",
+     "p": 1.0
+    },
+    {
+     "start": 80.98,
+     "end": 81.1,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 81.1,
+     "end": 81.36,
+     "word": " amo",
+     "p": 1.0
+    },
+    {
+     "start": 81.36,
+     "end": 81.66,
+     "word": " trabalhar",
+     "p": 1.0
+    },
+    {
+     "start": 81.66,
+     "end": 82.04,
+     "word": " com",
+     "p": 1.0
+    },
+    {
+     "start": 82.04,
+     "end": 82.34,
+     "word": " eles.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 82.34,
+   "end": 89.84,
+   "text": "Mas nesse caso especificamente, eu estava buscando algo que fosse realmente um toque um pouquinho mais seco.",
+   "words": [
+    {
+     "start": 82.34,
+     "end": 82.68,
+     "word": " Mas",
+     "p": 0.612
+    },
+    {
+     "start": 82.68,
+     "end": 82.98,
+     "word": " nesse",
+     "p": 0.874
+    },
+    {
+     "start": 82.98,
+     "end": 83.32,
+     "word": " caso",
+     "p": 1.0
+    },
+    {
+     "start": 83.32,
+     "end": 84.42,
+     "word": " especificamente,",
+     "p": 0.889
+    },
+    {
+     "start": 84.52,
+     "end": 84.96,
+     "word": " eu",
+     "p": 0.999
+    },
+    {
+     "start": 84.96,
+     "end": 85.12,
+     "word": " estava",
+     "p": 0.806
+    },
+    {
+     "start": 85.12,
+     "end": 85.6,
+     "word": " buscando",
+     "p": 1.0
+    },
+    {
+     "start": 85.6,
+     "end": 86.08,
+     "word": " algo",
+     "p": 0.999
+    },
+    {
+     "start": 86.08,
+     "end": 86.4,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 86.4,
+     "end": 86.7,
+     "word": " fosse",
+     "p": 1.0
+    },
+    {
+     "start": 86.7,
+     "end": 87.24,
+     "word": " realmente",
+     "p": 0.998
+    },
+    {
+     "start": 87.24,
+     "end": 87.62,
+     "word": " um",
+     "p": 0.999
+    },
+    {
+     "start": 87.62,
+     "end": 88.18,
+     "word": " toque",
+     "p": 0.993
+    },
+    {
+     "start": 88.18,
+     "end": 88.3,
+     "word": " um",
+     "p": 0.998
+    },
+    {
+     "start": 88.3,
+     "end": 88.66,
+     "word": " pouquinho",
+     "p": 0.999
+    },
+    {
+     "start": 88.66,
+     "end": 89.1,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 89.1,
+     "end": 89.84,
+     "word": " seco.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 89.84,
+   "end": 94.04,
+   "text": "Que eu acho que combina perfeitamente com a ideia de um iluminador corporal líquido.",
+   "words": [
+    {
+     "start": 89.84,
+     "end": 90.04,
+     "word": " Que",
+     "p": 0.931
+    },
+    {
+     "start": 90.04,
+     "end": 90.08,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 90.08,
+     "end": 90.24,
+     "word": " acho",
+     "p": 1.0
+    },
+    {
+     "start": 90.24,
+     "end": 90.38,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 90.38,
+     "end": 90.8,
+     "word": " combina",
+     "p": 1.0
+    },
+    {
+     "start": 90.8,
+     "end": 91.54,
+     "word": " perfeitamente",
+     "p": 1.0
+    },
+    {
+     "start": 91.54,
+     "end": 91.8,
+     "word": " com",
+     "p": 1.0
+    },
+    {
+     "start": 91.8,
+     "end": 91.88,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 91.88,
+     "end": 92.1,
+     "word": " ideia",
+     "p": 1.0
+    },
+    {
+     "start": 92.1,
+     "end": 92.34,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 92.34,
+     "end": 92.5,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 92.5,
+     "end": 93.08,
+     "word": " iluminador",
+     "p": 0.999
+    },
+    {
+     "start": 93.08,
+     "end": 93.66,
+     "word": " corporal",
+     "p": 1.0
+    },
+    {
+     "start": 93.66,
+     "end": 94.04,
+     "word": " líquido.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 94.2,
+   "end": 97.2,
+   "text": "Então vou explicar rapidinho esses emolientes que a gente vai usar.",
+   "words": [
+    {
+     "start": 94.2,
+     "end": 94.46,
+     "word": " Então",
+     "p": 1.0
+    },
+    {
+     "start": 94.46,
+     "end": 94.7,
+     "word": " vou",
+     "p": 0.458
+    },
+    {
+     "start": 94.7,
+     "end": 95.16,
+     "word": " explicar",
+     "p": 1.0
+    },
+    {
+     "start": 95.16,
+     "end": 95.76,
+     "word": " rapidinho",
+     "p": 1.0
+    },
+    {
+     "start": 95.76,
+     "end": 95.9,
+     "word": " esses",
+     "p": 0.999
+    },
+    {
+     "start": 95.9,
+     "end": 96.38,
+     "word": " emolientes",
+     "p": 0.991
+    },
+    {
+     "start": 96.38,
+     "end": 96.64,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 96.64,
+     "end": 96.74,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 96.74,
+     "end": 96.82,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 96.82,
+     "end": 97.0,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 97.0,
+     "end": 97.2,
+     "word": " usar.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 97.46,
+   "end": 103.38,
+   "text": "O primeiro deles é o TAC, T-A-C-C, também conhecido como óleo de coco fracionado.",
+   "words": [
+    {
+     "start": 97.46,
+     "end": 97.78,
+     "word": " O",
+     "p": 1.0
+    },
+    {
+     "start": 97.78,
+     "end": 98.02,
+     "word": " primeiro",
+     "p": 1.0
+    },
+    {
+     "start": 98.02,
+     "end": 98.34,
+     "word": " deles",
+     "p": 1.0
+    },
+    {
+     "start": 98.34,
+     "end": 98.62,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 98.62,
+     "end": 98.8,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 98.8,
+     "end": 99.26,
+     "word": " TAC,",
+     "p": 0.959
+    },
+    {
+     "start": 99.28,
+     "end": 99.48,
+     "word": " T",
+     "p": 0.658
+    },
+    {
+     "start": 99.48,
+     "end": 99.62,
+     "word": "-A",
+     "p": 0.956
+    },
+    {
+     "start": 99.62,
+     "end": 99.78,
+     "word": "-C",
+     "p": 1.0
+    },
+    {
+     "start": 99.78,
+     "end": 100.08,
+     "word": "-C,",
+     "p": 0.999
+    },
+    {
+     "start": 100.16,
+     "end": 100.42,
+     "word": " também",
+     "p": 1.0
+    },
+    {
+     "start": 100.42,
+     "end": 101.12,
+     "word": " conhecido",
+     "p": 1.0
+    },
+    {
+     "start": 101.12,
+     "end": 101.5,
+     "word": " como",
+     "p": 1.0
+    },
+    {
+     "start": 101.5,
+     "end": 102.0,
+     "word": " óleo",
+     "p": 0.998
+    },
+    {
+     "start": 102.0,
+     "end": 102.12,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 102.12,
+     "end": 102.38,
+     "word": " coco",
+     "p": 0.999
+    },
+    {
+     "start": 102.38,
+     "end": 103.38,
+     "word": " fracionado.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 103.56,
+   "end": 109.32,
+   "text": "Ele é um emoliente de origem vegetal, com toque leve e excelente espalhabilidade.",
+   "words": [
+    {
+     "start": 103.56,
+     "end": 103.94,
+     "word": " Ele",
+     "p": 1.0
+    },
+    {
+     "start": 103.94,
+     "end": 104.12,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 104.12,
+     "end": 104.24,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 104.24,
+     "end": 104.74,
+     "word": " emoliente",
+     "p": 1.0
+    },
+    {
+     "start": 104.74,
+     "end": 105.1,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 105.1,
+     "end": 105.6,
+     "word": " origem",
+     "p": 1.0
+    },
+    {
+     "start": 105.6,
+     "end": 106.5,
+     "word": " vegetal,",
+     "p": 1.0
+    },
+    {
+     "start": 106.5,
+     "end": 106.64,
+     "word": " com",
+     "p": 1.0
+    },
+    {
+     "start": 106.64,
+     "end": 107.0,
+     "word": " toque",
+     "p": 1.0
+    },
+    {
+     "start": 107.0,
+     "end": 107.24,
+     "word": " leve",
+     "p": 1.0
+    },
+    {
+     "start": 107.24,
+     "end": 107.64,
+     "word": " e",
+     "p": 1.0
+    },
+    {
+     "start": 107.64,
+     "end": 108.28,
+     "word": " excelente",
+     "p": 1.0
+    },
+    {
+     "start": 108.28,
+     "end": 109.32,
+     "word": " espalhabilidade.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 109.32,
+   "end": 112.58,
+   "text": "Atenção na hora de comprar, porque não é o óleo de coco.",
+   "words": [
+    {
+     "start": 109.32,
+     "end": 110.12,
+     "word": " Atenção",
+     "p": 0.992
+    },
+    {
+     "start": 110.12,
+     "end": 110.28,
+     "word": " na",
+     "p": 1.0
+    },
+    {
+     "start": 110.28,
+     "end": 110.4,
+     "word": " hora",
+     "p": 1.0
+    },
+    {
+     "start": 110.4,
+     "end": 110.56,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 110.56,
+     "end": 110.9,
+     "word": " comprar,",
+     "p": 1.0
+    },
+    {
+     "start": 111.0,
+     "end": 111.26,
+     "word": " porque",
+     "p": 0.999
+    },
+    {
+     "start": 111.26,
+     "end": 111.48,
+     "word": " não",
+     "p": 1.0
+    },
+    {
+     "start": 111.48,
+     "end": 111.74,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 111.74,
+     "end": 111.96,
+     "word": " o",
+     "p": 0.997
+    },
+    {
+     "start": 111.96,
+     "end": 112.24,
+     "word": " óleo",
+     "p": 0.996
+    },
+    {
+     "start": 112.24,
+     "end": 112.38,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 112.38,
+     "end": 112.58,
+     "word": " coco.",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 113.06,
+   "end": 119.8,
+   "text": "Apesar dos nomes terem essa semelhança, olha lá no INCI para ver se é o TACC,",
+   "words": [
+    {
+     "start": 113.06,
+     "end": 113.58,
+     "word": " Apesar",
+     "p": 1.0
+    },
+    {
+     "start": 113.58,
+     "end": 113.76,
+     "word": " dos",
+     "p": 1.0
+    },
+    {
+     "start": 113.76,
+     "end": 114.24,
+     "word": " nomes",
+     "p": 1.0
+    },
+    {
+     "start": 114.24,
+     "end": 114.8,
+     "word": " terem",
+     "p": 1.0
+    },
+    {
+     "start": 114.8,
+     "end": 115.14,
+     "word": " essa",
+     "p": 1.0
+    },
+    {
+     "start": 115.14,
+     "end": 116.04,
+     "word": " semelhança,",
+     "p": 1.0
+    },
+    {
+     "start": 116.12,
+     "end": 116.66,
+     "word": " olha",
+     "p": 0.994
+    },
+    {
+     "start": 116.66,
+     "end": 116.92,
+     "word": " lá",
+     "p": 1.0
+    },
+    {
+     "start": 116.92,
+     "end": 117.2,
+     "word": " no",
+     "p": 1.0
+    },
+    {
+     "start": 117.2,
+     "end": 117.8,
+     "word": " INCI",
+     "p": 0.998
+    },
+    {
+     "start": 117.8,
+     "end": 118.22,
+     "word": " para",
+     "p": 0.684
+    },
+    {
+     "start": 118.22,
+     "end": 118.48,
+     "word": " ver",
+     "p": 1.0
+    },
+    {
+     "start": 118.48,
+     "end": 118.72,
+     "word": " se",
+     "p": 1.0
+    },
+    {
+     "start": 118.72,
+     "end": 118.82,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 118.82,
+     "end": 118.96,
+     "word": " o",
+     "p": 0.998
+    },
+    {
+     "start": 118.96,
+     "end": 119.8,
+     "word": " TACC,",
+     "p": 0.968
+    }
+   ]
+  },
+  {
+   "start": 119.84,
+   "end": 123.36,
+   "text": "que a tradução é triglicerídeo caprílico cáprico.",
+   "words": [
+    {
+     "start": 119.84,
+     "end": 120.18,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 120.18,
+     "end": 120.32,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 120.32,
+     "end": 120.76,
+     "word": " tradução",
+     "p": 1.0
+    },
+    {
+     "start": 120.76,
+     "end": 121.08,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 121.08,
+     "end": 122.12,
+     "word": " triglicerídeo",
+     "p": 0.97
+    },
+    {
+     "start": 122.12,
+     "end": 122.92,
+     "word": " caprílico",
+     "p": 0.996
+    },
+    {
+     "start": 122.92,
+     "end": 123.36,
+     "word": " cáprico.",
+     "p": 0.973
+    }
+   ]
+  },
+  {
+   "start": 123.66,
+   "end": 128.94,
+   "text": "O segundo emoliente que a gente vai usar é esse aqui, que é o coco caprilato, também tem coco no nome.",
+   "words": [
+    {
+     "start": 123.66,
+     "end": 123.86,
+     "word": " O",
+     "p": 0.802
+    },
+    {
+     "start": 123.86,
+     "end": 124.18,
+     "word": " segundo",
+     "p": 0.999
+    },
+    {
+     "start": 124.18,
+     "end": 124.6,
+     "word": " emoliente",
+     "p": 0.99
+    },
+    {
+     "start": 124.6,
+     "end": 124.86,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 124.86,
+     "end": 124.94,
+     "word": " a",
+     "p": 0.994
+    },
+    {
+     "start": 124.94,
+     "end": 125.06,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 125.06,
+     "end": 125.22,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 125.22,
+     "end": 125.44,
+     "word": " usar",
+     "p": 1.0
+    },
+    {
+     "start": 125.44,
+     "end": 125.72,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 125.72,
+     "end": 126.04,
+     "word": " esse",
+     "p": 0.995
+    },
+    {
+     "start": 126.04,
+     "end": 126.3,
+     "word": " aqui,",
+     "p": 1.0
+    },
+    {
+     "start": 126.4,
+     "end": 126.54,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 126.54,
+     "end": 126.6,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 126.6,
+     "end": 126.66,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 126.66,
+     "end": 126.92,
+     "word": " coco",
+     "p": 0.963
+    },
+    {
+     "start": 126.92,
+     "end": 127.62,
+     "word": " caprilato,",
+     "p": 0.997
+    },
+    {
+     "start": 127.72,
+     "end": 127.94,
+     "word": " também",
+     "p": 0.997
+    },
+    {
+     "start": 127.94,
+     "end": 128.16,
+     "word": " tem",
+     "p": 1.0
+    },
+    {
+     "start": 128.16,
+     "end": 128.36,
+     "word": " coco",
+     "p": 1.0
+    },
+    {
+     "start": 128.36,
+     "end": 128.64,
+     "word": " no",
+     "p": 1.0
+    },
+    {
+     "start": 128.64,
+     "end": 128.94,
+     "word": " nome.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 129.18,
+   "end": 135.48,
+   "text": "E ele tem uma característica bem interessante, justamente, de deixar a nossa fórmula um pouco mais seca.",
+   "words": [
+    {
+     "start": 129.18,
+     "end": 129.32,
+     "word": " E",
+     "p": 0.887
+    },
+    {
+     "start": 129.32,
+     "end": 129.46,
+     "word": " ele",
+     "p": 1.0
+    },
+    {
+     "start": 129.46,
+     "end": 129.6,
+     "word": " tem",
+     "p": 1.0
+    },
+    {
+     "start": 129.6,
+     "end": 129.72,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 129.72,
+     "end": 130.54,
+     "word": " característica",
+     "p": 1.0
+    },
+    {
+     "start": 130.54,
+     "end": 130.78,
+     "word": " bem",
+     "p": 1.0
+    },
+    {
+     "start": 130.78,
+     "end": 131.3,
+     "word": " interessante,",
+     "p": 1.0
+    },
+    {
+     "start": 131.38,
+     "end": 132.02,
+     "word": " justamente,",
+     "p": 1.0
+    },
+    {
+     "start": 132.22,
+     "end": 133.0,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 133.0,
+     "end": 133.36,
+     "word": " deixar",
+     "p": 1.0
+    },
+    {
+     "start": 133.36,
+     "end": 133.46,
+     "word": " a",
+     "p": 0.755
+    },
+    {
+     "start": 133.46,
+     "end": 133.66,
+     "word": " nossa",
+     "p": 1.0
+    },
+    {
+     "start": 133.66,
+     "end": 134.28,
+     "word": " fórmula",
+     "p": 1.0
+    },
+    {
+     "start": 134.28,
+     "end": 134.44,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 134.44,
+     "end": 134.66,
+     "word": " pouco",
+     "p": 1.0
+    },
+    {
+     "start": 134.66,
+     "end": 134.92,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 134.92,
+     "end": 135.48,
+     "word": " seca.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 135.48,
+   "end": 140.24,
+   "text": "Ele é muito usado na cosmética natural como um substituto aos silicones.",
+   "words": [
+    {
+     "start": 135.48,
+     "end": 135.74,
+     "word": " Ele",
+     "p": 0.758
+    },
+    {
+     "start": 135.74,
+     "end": 135.92,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 135.92,
+     "end": 136.16,
+     "word": " muito",
+     "p": 1.0
+    },
+    {
+     "start": 136.16,
+     "end": 136.72,
+     "word": " usado",
+     "p": 1.0
+    },
+    {
+     "start": 136.72,
+     "end": 136.86,
+     "word": " na",
+     "p": 0.999
+    },
+    {
+     "start": 136.86,
+     "end": 137.32,
+     "word": " cosmética",
+     "p": 0.998
+    },
+    {
+     "start": 137.32,
+     "end": 137.66,
+     "word": " natural",
+     "p": 1.0
+    },
+    {
+     "start": 137.66,
+     "end": 138.02,
+     "word": " como",
+     "p": 0.986
+    },
+    {
+     "start": 138.02,
+     "end": 138.18,
+     "word": " um",
+     "p": 0.988
+    },
+    {
+     "start": 138.18,
+     "end": 139.1,
+     "word": " substituto",
+     "p": 0.998
+    },
+    {
+     "start": 139.1,
+     "end": 139.54,
+     "word": " aos",
+     "p": 0.957
+    },
+    {
+     "start": 139.54,
+     "end": 140.24,
+     "word": " silicones.",
+     "p": 0.996
+    }
+   ]
+  },
+  {
+   "start": 140.46,
+   "end": 143.6,
+   "text": "E antes que vocês perguntem, porque eu já sei que vão perguntar,",
+   "words": [
+    {
+     "start": 140.46,
+     "end": 140.72,
+     "word": " E",
+     "p": 0.998
+    },
+    {
+     "start": 140.72,
+     "end": 141.02,
+     "word": " antes",
+     "p": 0.993
+    },
+    {
+     "start": 141.02,
+     "end": 141.2,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 141.2,
+     "end": 141.38,
+     "word": " vocês",
+     "p": 1.0
+    },
+    {
+     "start": 141.38,
+     "end": 142.08,
+     "word": " perguntem,",
+     "p": 1.0
+    },
+    {
+     "start": 142.08,
+     "end": 142.26,
+     "word": " porque",
+     "p": 0.999
+    },
+    {
+     "start": 142.26,
+     "end": 142.4,
+     "word": " eu",
+     "p": 0.999
+    },
+    {
+     "start": 142.4,
+     "end": 142.5,
+     "word": " já",
+     "p": 1.0
+    },
+    {
+     "start": 142.5,
+     "end": 142.72,
+     "word": " sei",
+     "p": 1.0
+    },
+    {
+     "start": 142.72,
+     "end": 142.82,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 142.82,
+     "end": 142.98,
+     "word": " vão",
+     "p": 1.0
+    },
+    {
+     "start": 142.98,
+     "end": 143.6,
+     "word": " perguntar,",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 143.62,
+   "end": 147.42,
+   "text": "não tem muito como substituir esses dois emolientes nessa fórmula.",
+   "words": [
+    {
+     "start": 143.62,
+     "end": 144.02,
+     "word": " não",
+     "p": 0.999
+    },
+    {
+     "start": 144.02,
+     "end": 144.22,
+     "word": " tem",
+     "p": 1.0
+    },
+    {
+     "start": 144.22,
+     "end": 144.38,
+     "word": " muito",
+     "p": 1.0
+    },
+    {
+     "start": 144.38,
+     "end": 144.66,
+     "word": " como",
+     "p": 1.0
+    },
+    {
+     "start": 144.66,
+     "end": 145.52,
+     "word": " substituir",
+     "p": 1.0
+    },
+    {
+     "start": 145.52,
+     "end": 145.74,
+     "word": " esses",
+     "p": 0.999
+    },
+    {
+     "start": 145.74,
+     "end": 146.0,
+     "word": " dois",
+     "p": 0.994
+    },
+    {
+     "start": 146.0,
+     "end": 146.58,
+     "word": " emolientes",
+     "p": 0.995
+    },
+    {
+     "start": 146.58,
+     "end": 146.9,
+     "word": " nessa",
+     "p": 0.999
+    },
+    {
+     "start": 146.9,
+     "end": 147.42,
+     "word": " fórmula.",
+     "p": 0.953
+    }
+   ]
+  },
+  {
+   "start": 147.58,
+   "end": 151.4,
+   "text": "Você pode, se você quiser, fazer a mesma coisa que eu vou fazer aqui,",
+   "words": [
+    {
+     "start": 147.58,
+     "end": 147.82,
+     "word": " Você",
+     "p": 1.0
+    },
+    {
+     "start": 147.82,
+     "end": 148.26,
+     "word": " pode,",
+     "p": 1.0
+    },
+    {
+     "start": 148.26,
+     "end": 148.46,
+     "word": " se",
+     "p": 1.0
+    },
+    {
+     "start": 148.46,
+     "end": 148.6,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 148.6,
+     "end": 148.98,
+     "word": " quiser,",
+     "p": 1.0
+    },
+    {
+     "start": 149.04,
+     "end": 149.44,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 149.44,
+     "end": 149.96,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 149.96,
+     "end": 150.24,
+     "word": " mesma",
+     "p": 1.0
+    },
+    {
+     "start": 150.24,
+     "end": 150.52,
+     "word": " coisa",
+     "p": 1.0
+    },
+    {
+     "start": 150.52,
+     "end": 150.74,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 150.74,
+     "end": 150.8,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 150.8,
+     "end": 150.86,
+     "word": " vou",
+     "p": 1.0
+    },
+    {
+     "start": 150.86,
+     "end": 151.14,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 151.14,
+     "end": 151.4,
+     "word": " aqui,",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 151.48,
+   "end": 155.78,
+   "text": "o mesmo processo, usando um óleo vegetal bem leve,",
+   "words": [
+    {
+     "start": 151.48,
+     "end": 151.64,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 151.64,
+     "end": 151.84,
+     "word": " mesmo",
+     "p": 1.0
+    },
+    {
+     "start": 151.84,
+     "end": 152.24,
+     "word": " processo,",
+     "p": 1.0
+    },
+    {
+     "start": 152.6,
+     "end": 153.0,
+     "word": " usando",
+     "p": 1.0
+    },
+    {
+     "start": 153.0,
+     "end": 153.7,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 153.7,
+     "end": 154.6,
+     "word": " óleo",
+     "p": 1.0
+    },
+    {
+     "start": 154.6,
+     "end": 155.3,
+     "word": " vegetal",
+     "p": 1.0
+    },
+    {
+     "start": 155.3,
+     "end": 155.48,
+     "word": " bem",
+     "p": 1.0
+    },
+    {
+     "start": 155.48,
+     "end": 155.78,
+     "word": " leve,",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 156.0,
+   "end": 160.64,
+   "text": "como, por exemplo, o óleo de amêndoas, o óleo de semente de uva, até o de girassol.",
+   "words": [
+    {
+     "start": 156.0,
+     "end": 156.18,
+     "word": " como,",
+     "p": 1.0
+    },
+    {
+     "start": 156.24,
+     "end": 156.36,
+     "word": " por",
+     "p": 1.0
+    },
+    {
+     "start": 156.36,
+     "end": 156.66,
+     "word": " exemplo,",
+     "p": 1.0
+    },
+    {
+     "start": 156.78,
+     "end": 156.84,
+     "word": " o",
+     "p": 0.995
+    },
+    {
+     "start": 156.84,
+     "end": 157.04,
+     "word": " óleo",
+     "p": 1.0
+    },
+    {
+     "start": 157.04,
+     "end": 157.16,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 157.16,
+     "end": 157.84,
+     "word": " amêndoas,",
+     "p": 0.999
+    },
+    {
+     "start": 157.84,
+     "end": 157.96,
+     "word": " o",
+     "p": 0.999
+    },
+    {
+     "start": 157.96,
+     "end": 158.14,
+     "word": " óleo",
+     "p": 1.0
+    },
+    {
+     "start": 158.14,
+     "end": 158.26,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 158.26,
+     "end": 158.6,
+     "word": " semente",
+     "p": 0.999
+    },
+    {
+     "start": 158.6,
+     "end": 158.78,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 158.78,
+     "end": 159.24,
+     "word": " uva,",
+     "p": 1.0
+    },
+    {
+     "start": 159.36,
+     "end": 159.8,
+     "word": " até",
+     "p": 1.0
+    },
+    {
+     "start": 159.8,
+     "end": 159.94,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 159.94,
+     "end": 160.06,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 160.06,
+     "end": 160.64,
+     "word": " girassol.",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 160.78,
+   "end": 163.42,
+   "text": "Mas a proposta vai ficar um pouquinho diferente.",
+   "words": [
+    {
+     "start": 160.78,
+     "end": 161.26,
+     "word": " Mas",
+     "p": 1.0
+    },
+    {
+     "start": 161.26,
+     "end": 161.6,
+     "word": " a",
+     "p": 0.993
+    },
+    {
+     "start": 161.6,
+     "end": 162.14,
+     "word": " proposta",
+     "p": 1.0
+    },
+    {
+     "start": 162.14,
+     "end": 162.3,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 162.3,
+     "end": 162.54,
+     "word": " ficar",
+     "p": 1.0
+    },
+    {
+     "start": 162.54,
+     "end": 162.7,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 162.7,
+     "end": 163.02,
+     "word": " pouquinho",
+     "p": 1.0
+    },
+    {
+     "start": 163.02,
+     "end": 163.42,
+     "word": " diferente.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 163.42,
+   "end": 173.04,
+   "text": "Se você quiser testar, sem problemas, mas recomendo também que, se possível, teste com esses dois emolientes e compare, veja a diferença entre as duas fórmulas.",
+   "words": [
+    {
+     "start": 163.42,
+     "end": 163.98,
+     "word": " Se",
+     "p": 0.449
+    },
+    {
+     "start": 163.98,
+     "end": 164.3,
+     "word": " você",
+     "p": 0.994
+    },
+    {
+     "start": 164.3,
+     "end": 164.58,
+     "word": " quiser",
+     "p": 0.996
+    },
+    {
+     "start": 164.58,
+     "end": 165.08,
+     "word": " testar,",
+     "p": 0.998
+    },
+    {
+     "start": 165.08,
+     "end": 165.26,
+     "word": " sem",
+     "p": 0.987
+    },
+    {
+     "start": 165.26,
+     "end": 165.6,
+     "word": " problemas,",
+     "p": 0.997
+    },
+    {
+     "start": 165.92,
+     "end": 166.12,
+     "word": " mas",
+     "p": 0.997
+    },
+    {
+     "start": 166.12,
+     "end": 166.74,
+     "word": " recomendo",
+     "p": 0.992
+    },
+    {
+     "start": 166.74,
+     "end": 166.98,
+     "word": " também",
+     "p": 0.986
+    },
+    {
+     "start": 166.98,
+     "end": 167.22,
+     "word": " que,",
+     "p": 0.981
+    },
+    {
+     "start": 167.24,
+     "end": 167.34,
+     "word": " se",
+     "p": 1.0
+    },
+    {
+     "start": 167.34,
+     "end": 167.82,
+     "word": " possível,",
+     "p": 1.0
+    },
+    {
+     "start": 167.92,
+     "end": 168.34,
+     "word": " teste",
+     "p": 0.993
+    },
+    {
+     "start": 168.34,
+     "end": 168.6,
+     "word": " com",
+     "p": 1.0
+    },
+    {
+     "start": 168.6,
+     "end": 168.86,
+     "word": " esses",
+     "p": 0.995
+    },
+    {
+     "start": 168.86,
+     "end": 169.12,
+     "word": " dois",
+     "p": 0.98
+    },
+    {
+     "start": 169.12,
+     "end": 169.68,
+     "word": " emolientes",
+     "p": 0.99
+    },
+    {
+     "start": 169.68,
+     "end": 169.96,
+     "word": " e",
+     "p": 0.982
+    },
+    {
+     "start": 169.96,
+     "end": 170.66,
+     "word": " compare,",
+     "p": 0.995
+    },
+    {
+     "start": 170.88,
+     "end": 171.32,
+     "word": " veja",
+     "p": 0.719
+    },
+    {
+     "start": 171.32,
+     "end": 171.4,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 171.4,
+     "end": 171.74,
+     "word": " diferença",
+     "p": 1.0
+    },
+    {
+     "start": 171.74,
+     "end": 172.2,
+     "word": " entre",
+     "p": 1.0
+    },
+    {
+     "start": 172.2,
+     "end": 172.34,
+     "word": " as",
+     "p": 0.999
+    },
+    {
+     "start": 172.34,
+     "end": 172.52,
+     "word": " duas",
+     "p": 1.0
+    },
+    {
+     "start": 172.52,
+     "end": 173.04,
+     "word": " fórmulas.",
+     "p": 0.911
+    }
+   ]
+  },
+  {
+   "start": 173.3,
+   "end": 175.68,
+   "text": "Por fim, a gente tem o nosso pigmento.",
+   "words": [
+    {
+     "start": 173.3,
+     "end": 173.44,
+     "word": " Por",
+     "p": 1.0
+    },
+    {
+     "start": 173.44,
+     "end": 173.82,
+     "word": " fim,",
+     "p": 1.0
+    },
+    {
+     "start": 173.88,
+     "end": 174.08,
+     "word": " a",
+     "p": 0.995
+    },
+    {
+     "start": 174.08,
+     "end": 174.36,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 174.36,
+     "end": 174.58,
+     "word": " tem",
+     "p": 0.993
+    },
+    {
+     "start": 174.58,
+     "end": 174.66,
+     "word": " o",
+     "p": 0.916
+    },
+    {
+     "start": 174.66,
+     "end": 174.84,
+     "word": " nosso",
+     "p": 1.0
+    },
+    {
+     "start": 174.84,
+     "end": 175.68,
+     "word": " pigmento.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 175.68,
+   "end": 181.34,
+   "text": "Eu estou escolhendo aqui usar agora um mica ouro, que é um mica dourado.",
+   "words": [
+    {
+     "start": 175.68,
+     "end": 176.06,
+     "word": " Eu",
+     "p": 0.994
+    },
+    {
+     "start": 176.06,
+     "end": 176.3,
+     "word": " estou",
+     "p": 0.931
+    },
+    {
+     "start": 176.3,
+     "end": 176.98,
+     "word": " escolhendo",
+     "p": 1.0
+    },
+    {
+     "start": 176.98,
+     "end": 177.2,
+     "word": " aqui",
+     "p": 0.978
+    },
+    {
+     "start": 177.2,
+     "end": 177.64,
+     "word": " usar",
+     "p": 0.996
+    },
+    {
+     "start": 177.64,
+     "end": 178.2,
+     "word": " agora",
+     "p": 0.987
+    },
+    {
+     "start": 178.2,
+     "end": 178.58,
+     "word": " um",
+     "p": 0.997
+    },
+    {
+     "start": 178.58,
+     "end": 178.9,
+     "word": " mica",
+     "p": 0.976
+    },
+    {
+     "start": 178.9,
+     "end": 179.5,
+     "word": " ouro,",
+     "p": 0.987
+    },
+    {
+     "start": 179.56,
+     "end": 179.86,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 179.86,
+     "end": 180.06,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 180.06,
+     "end": 180.32,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 180.32,
+     "end": 180.62,
+     "word": " mica",
+     "p": 1.0
+    },
+    {
+     "start": 180.62,
+     "end": 181.34,
+     "word": " dourado.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 181.42,
+   "end": 187.12,
+   "text": "Nesse caso aqui, ele também é misturado com outras coisas, como o dióxido de titânio.",
+   "words": [
+    {
+     "start": 181.42,
+     "end": 181.76,
+     "word": " Nesse",
+     "p": 0.999
+    },
+    {
+     "start": 181.76,
+     "end": 182.02,
+     "word": " caso",
+     "p": 1.0
+    },
+    {
+     "start": 182.02,
+     "end": 182.28,
+     "word": " aqui,",
+     "p": 1.0
+    },
+    {
+     "start": 182.44,
+     "end": 182.72,
+     "word": " ele",
+     "p": 1.0
+    },
+    {
+     "start": 182.72,
+     "end": 182.98,
+     "word": " também",
+     "p": 1.0
+    },
+    {
+     "start": 182.98,
+     "end": 183.14,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 183.14,
+     "end": 183.7,
+     "word": " misturado",
+     "p": 1.0
+    },
+    {
+     "start": 183.7,
+     "end": 184.08,
+     "word": " com",
+     "p": 1.0
+    },
+    {
+     "start": 184.08,
+     "end": 184.98,
+     "word": " outras",
+     "p": 1.0
+    },
+    {
+     "start": 184.98,
+     "end": 185.42,
+     "word": " coisas,",
+     "p": 1.0
+    },
+    {
+     "start": 185.44,
+     "end": 185.7,
+     "word": " como",
+     "p": 1.0
+    },
+    {
+     "start": 185.7,
+     "end": 185.84,
+     "word": " o",
+     "p": 0.931
+    },
+    {
+     "start": 185.84,
+     "end": 186.22,
+     "word": " dióxido",
+     "p": 0.996
+    },
+    {
+     "start": 186.22,
+     "end": 186.42,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 186.42,
+     "end": 187.12,
+     "word": " titânio.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 187.12,
+   "end": 193.58,
+   "text": "Enfim, você pode escolher o pigmento que você quiser para fazer essa fórmula",
+   "words": [
+    {
+     "start": 187.12,
+     "end": 187.98,
+     "word": " Enfim,",
+     "p": 0.859
+    },
+    {
+     "start": 187.98,
+     "end": 188.74,
+     "word": " você",
+     "p": 0.987
+    },
+    {
+     "start": 188.74,
+     "end": 189.06,
+     "word": " pode",
+     "p": 0.999
+    },
+    {
+     "start": 189.06,
+     "end": 189.56,
+     "word": " escolher",
+     "p": 0.999
+    },
+    {
+     "start": 189.56,
+     "end": 189.92,
+     "word": " o",
+     "p": 0.986
+    },
+    {
+     "start": 189.92,
+     "end": 191.4,
+     "word": " pigmento",
+     "p": 0.999
+    },
+    {
+     "start": 191.4,
+     "end": 191.5,
+     "word": " que",
+     "p": 0.998
+    },
+    {
+     "start": 191.5,
+     "end": 191.72,
+     "word": " você",
+     "p": 0.966
+    },
+    {
+     "start": 191.72,
+     "end": 192.02,
+     "word": " quiser",
+     "p": 1.0
+    },
+    {
+     "start": 192.02,
+     "end": 192.28,
+     "word": " para",
+     "p": 0.742
+    },
+    {
+     "start": 192.28,
+     "end": 192.62,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 192.62,
+     "end": 193.12,
+     "word": " essa",
+     "p": 0.995
+    },
+    {
+     "start": 193.12,
+     "end": 193.58,
+     "word": " fórmula",
+     "p": 0.963
+    }
+   ]
+  },
+  {
+   "start": 193.58,
+   "end": 198.22,
+   "text": "Eu só recomendo que nesse caso seja de fato mica e não óxido",
+   "words": [
+    {
+     "start": 193.58,
+     "end": 193.92,
+     "word": " Eu",
+     "p": 0.054
+    },
+    {
+     "start": 193.92,
+     "end": 194.08,
+     "word": " só",
+     "p": 1.0
+    },
+    {
+     "start": 194.08,
+     "end": 194.62,
+     "word": " recomendo",
+     "p": 1.0
+    },
+    {
+     "start": 194.62,
+     "end": 194.8,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 194.8,
+     "end": 195.0,
+     "word": " nesse",
+     "p": 0.928
+    },
+    {
+     "start": 195.0,
+     "end": 195.4,
+     "word": " caso",
+     "p": 1.0
+    },
+    {
+     "start": 195.4,
+     "end": 195.84,
+     "word": " seja",
+     "p": 0.986
+    },
+    {
+     "start": 195.84,
+     "end": 196.02,
+     "word": " de",
+     "p": 0.97
+    },
+    {
+     "start": 196.02,
+     "end": 196.42,
+     "word": " fato",
+     "p": 1.0
+    },
+    {
+     "start": 196.42,
+     "end": 196.68,
+     "word": " mica",
+     "p": 0.921
+    },
+    {
+     "start": 196.68,
+     "end": 197.1,
+     "word": " e",
+     "p": 0.986
+    },
+    {
+     "start": 197.1,
+     "end": 197.44,
+     "word": " não",
+     "p": 1.0
+    },
+    {
+     "start": 197.44,
+     "end": 198.22,
+     "word": " óxido",
+     "p": 0.962
+    }
+   ]
+  },
+  {
+   "start": 198.22,
+   "end": 201.76,
+   "text": "Porque os óxidos, por exemplo, o óxido vermelho",
+   "words": [
+    {
+     "start": 198.22,
+     "end": 198.8,
+     "word": " Porque",
+     "p": 0.853
+    },
+    {
+     "start": 198.8,
+     "end": 199.46,
+     "word": " os",
+     "p": 0.998
+    },
+    {
+     "start": 199.46,
+     "end": 199.98,
+     "word": " óxidos,",
+     "p": 1.0
+    },
+    {
+     "start": 200.0,
+     "end": 200.14,
+     "word": " por",
+     "p": 1.0
+    },
+    {
+     "start": 200.14,
+     "end": 200.44,
+     "word": " exemplo,",
+     "p": 1.0
+    },
+    {
+     "start": 200.44,
+     "end": 200.68,
+     "word": " o",
+     "p": 0.99
+    },
+    {
+     "start": 200.68,
+     "end": 201.06,
+     "word": " óxido",
+     "p": 1.0
+    },
+    {
+     "start": 201.06,
+     "end": 201.76,
+     "word": " vermelho",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 201.76,
+   "end": 203.88,
+   "text": "Como a gente vai ver no gloss labial",
+   "words": [
+    {
+     "start": 201.76,
+     "end": 201.96,
+     "word": " Como",
+     "p": 0.488
+    },
+    {
+     "start": 201.96,
+     "end": 202.08,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 202.08,
+     "end": 202.2,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 202.2,
+     "end": 202.4,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 202.4,
+     "end": 202.72,
+     "word": " ver",
+     "p": 1.0
+    },
+    {
+     "start": 202.72,
+     "end": 203.04,
+     "word": " no",
+     "p": 1.0
+    },
+    {
+     "start": 203.04,
+     "end": 203.36,
+     "word": " gloss",
+     "p": 0.79
+    },
+    {
+     "start": 203.36,
+     "end": 203.88,
+     "word": " labial",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 203.88,
+   "end": 208.12,
+   "text": "Ele tem uma característica de ser mais pigmentado",
+   "words": [
+    {
+     "start": 203.88,
+     "end": 204.68,
+     "word": " Ele",
+     "p": 0.997
+    },
+    {
+     "start": 204.68,
+     "end": 204.92,
+     "word": " tem",
+     "p": 1.0
+    },
+    {
+     "start": 204.92,
+     "end": 205.08,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 205.08,
+     "end": 206.18,
+     "word": " característica",
+     "p": 1.0
+    },
+    {
+     "start": 206.18,
+     "end": 206.62,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 206.62,
+     "end": 206.88,
+     "word": " ser",
+     "p": 1.0
+    },
+    {
+     "start": 206.88,
+     "end": 207.22,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 207.22,
+     "end": 208.12,
+     "word": " pigmentado",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 208.12,
+   "end": 211.2,
+   "text": "As micas geralmente são mais peroladas",
+   "words": [
+    {
+     "start": 208.12,
+     "end": 208.66,
+     "word": " As",
+     "p": 0.999
+    },
+    {
+     "start": 208.66,
+     "end": 209.16,
+     "word": " micas",
+     "p": 0.984
+    },
+    {
+     "start": 209.16,
+     "end": 209.72,
+     "word": " geralmente",
+     "p": 0.986
+    },
+    {
+     "start": 209.72,
+     "end": 209.92,
+     "word": " são",
+     "p": 1.0
+    },
+    {
+     "start": 209.92,
+     "end": 210.18,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 210.18,
+     "end": 211.2,
+     "word": " peroladas",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 211.2,
+   "end": 213.7,
+   "text": "E nesse caso do iluminador corporal",
+   "words": [
+    {
+     "start": 211.2,
+     "end": 211.82,
+     "word": " E",
+     "p": 1.0
+    },
+    {
+     "start": 211.82,
+     "end": 212.02,
+     "word": " nesse",
+     "p": 1.0
+    },
+    {
+     "start": 212.02,
+     "end": 212.38,
+     "word": " caso",
+     "p": 1.0
+    },
+    {
+     "start": 212.38,
+     "end": 212.66,
+     "word": " do",
+     "p": 0.933
+    },
+    {
+     "start": 212.66,
+     "end": 213.18,
+     "word": " iluminador",
+     "p": 0.996
+    },
+    {
+     "start": 213.18,
+     "end": 213.7,
+     "word": " corporal",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 213.7,
+   "end": 216.46,
+   "text": "A gente está buscando esse efeito mais perolado",
+   "words": [
+    {
+     "start": 213.7,
+     "end": 213.8,
+     "word": " A",
+     "p": 0.516
+    },
+    {
+     "start": 213.8,
+     "end": 214.0,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 214.0,
+     "end": 214.38,
+     "word": " está",
+     "p": 0.937
+    },
+    {
+     "start": 214.38,
+     "end": 214.8,
+     "word": " buscando",
+     "p": 1.0
+    },
+    {
+     "start": 214.8,
+     "end": 215.06,
+     "word": " esse",
+     "p": 1.0
+    },
+    {
+     "start": 215.06,
+     "end": 215.48,
+     "word": " efeito",
+     "p": 1.0
+    },
+    {
+     "start": 215.48,
+     "end": 215.72,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 215.72,
+     "end": 216.46,
+     "word": " perolado",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 216.46,
+   "end": 229.08,
+   "text": "Se você usar um óxido, nesse caso aqui, não vai ficar muito legal, porque vai virar quase que uma tintura, ao invés de trazer essa sensação de brilho que a gente está buscando.",
+   "words": [
+    {
+     "start": 216.46,
+     "end": 216.64,
+     "word": " Se",
+     "p": 0.536
+    },
+    {
+     "start": 216.64,
+     "end": 216.8,
+     "word": " você",
+     "p": 0.978
+    },
+    {
+     "start": 216.8,
+     "end": 217.14,
+     "word": " usar",
+     "p": 0.977
+    },
+    {
+     "start": 217.14,
+     "end": 217.3,
+     "word": " um",
+     "p": 0.946
+    },
+    {
+     "start": 217.3,
+     "end": 217.82,
+     "word": " óxido,",
+     "p": 0.993
+    },
+    {
+     "start": 217.92,
+     "end": 218.3,
+     "word": " nesse",
+     "p": 0.873
+    },
+    {
+     "start": 218.3,
+     "end": 218.66,
+     "word": " caso",
+     "p": 0.999
+    },
+    {
+     "start": 218.66,
+     "end": 219.0,
+     "word": " aqui,",
+     "p": 0.964
+    },
+    {
+     "start": 219.04,
+     "end": 219.22,
+     "word": " não",
+     "p": 0.997
+    },
+    {
+     "start": 219.22,
+     "end": 219.46,
+     "word": " vai",
+     "p": 0.996
+    },
+    {
+     "start": 219.46,
+     "end": 219.68,
+     "word": " ficar",
+     "p": 0.999
+    },
+    {
+     "start": 219.68,
+     "end": 219.88,
+     "word": " muito",
+     "p": 0.996
+    },
+    {
+     "start": 219.88,
+     "end": 220.22,
+     "word": " legal,",
+     "p": 0.999
+    },
+    {
+     "start": 220.3,
+     "end": 220.62,
+     "word": " porque",
+     "p": 0.992
+    },
+    {
+     "start": 220.62,
+     "end": 220.84,
+     "word": " vai",
+     "p": 0.996
+    },
+    {
+     "start": 220.84,
+     "end": 221.74,
+     "word": " virar",
+     "p": 0.997
+    },
+    {
+     "start": 221.74,
+     "end": 222.46,
+     "word": " quase",
+     "p": 0.762
+    },
+    {
+     "start": 222.46,
+     "end": 223.26,
+     "word": " que",
+     "p": 0.947
+    },
+    {
+     "start": 223.26,
+     "end": 223.36,
+     "word": " uma",
+     "p": 0.999
+    },
+    {
+     "start": 223.36,
+     "end": 224.38,
+     "word": " tintura,",
+     "p": 0.997
+    },
+    {
+     "start": 224.38,
+     "end": 224.58,
+     "word": " ao",
+     "p": 0.989
+    },
+    {
+     "start": 224.58,
+     "end": 225.14,
+     "word": " invés",
+     "p": 1.0
+    },
+    {
+     "start": 225.14,
+     "end": 225.6,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 225.6,
+     "end": 226.16,
+     "word": " trazer",
+     "p": 0.999
+    },
+    {
+     "start": 226.16,
+     "end": 227.04,
+     "word": " essa",
+     "p": 0.997
+    },
+    {
+     "start": 227.04,
+     "end": 227.64,
+     "word": " sensação",
+     "p": 1.0
+    },
+    {
+     "start": 227.64,
+     "end": 227.88,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 227.88,
+     "end": 228.26,
+     "word": " brilho",
+     "p": 1.0
+    },
+    {
+     "start": 228.26,
+     "end": 228.38,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 228.38,
+     "end": 228.48,
+     "word": " a",
+     "p": 0.992
+    },
+    {
+     "start": 228.48,
+     "end": 228.56,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 228.56,
+     "end": 228.74,
+     "word": " está",
+     "p": 0.823
+    },
+    {
+     "start": 228.74,
+     "end": 229.08,
+     "word": " buscando.",
+     "p": 0.994
+    }
+   ]
+  },
+  {
+   "start": 229.48,
+   "end": 240.34,
+   "text": "Vamos então começar a nossa fórmula. Vocês vão ver que nesse caso aqui, esse é o processo mais simples que a gente vai fazer, é basicamente misturar os ingredientes, não tem muito mistério.",
+   "words": [
+    {
+     "start": 229.48,
+     "end": 229.72,
+     "word": " Vamos",
+     "p": 0.998
+    },
+    {
+     "start": 229.72,
+     "end": 230.06,
+     "word": " então",
+     "p": 0.606
+    },
+    {
+     "start": 230.06,
+     "end": 230.58,
+     "word": " começar",
+     "p": 0.988
+    },
+    {
+     "start": 230.58,
+     "end": 230.86,
+     "word": " a",
+     "p": 0.949
+    },
+    {
+     "start": 230.86,
+     "end": 231.02,
+     "word": " nossa",
+     "p": 1.0
+    },
+    {
+     "start": 231.02,
+     "end": 231.5,
+     "word": " fórmula.",
+     "p": 0.996
+    },
+    {
+     "start": 231.58,
+     "end": 231.8,
+     "word": " Vocês",
+     "p": 0.998
+    },
+    {
+     "start": 231.8,
+     "end": 232.04,
+     "word": " vão",
+     "p": 1.0
+    },
+    {
+     "start": 232.04,
+     "end": 232.32,
+     "word": " ver",
+     "p": 1.0
+    },
+    {
+     "start": 232.32,
+     "end": 232.68,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 232.68,
+     "end": 232.96,
+     "word": " nesse",
+     "p": 0.643
+    },
+    {
+     "start": 232.96,
+     "end": 233.3,
+     "word": " caso",
+     "p": 1.0
+    },
+    {
+     "start": 233.3,
+     "end": 233.68,
+     "word": " aqui,",
+     "p": 0.999
+    },
+    {
+     "start": 233.78,
+     "end": 234.04,
+     "word": " esse",
+     "p": 0.998
+    },
+    {
+     "start": 234.04,
+     "end": 234.18,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 234.18,
+     "end": 234.24,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 234.24,
+     "end": 234.64,
+     "word": " processo",
+     "p": 1.0
+    },
+    {
+     "start": 234.64,
+     "end": 235.42,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 235.42,
+     "end": 235.86,
+     "word": " simples",
+     "p": 1.0
+    },
+    {
+     "start": 235.86,
+     "end": 236.14,
+     "word": " que",
+     "p": 0.998
+    },
+    {
+     "start": 236.14,
+     "end": 236.22,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 236.22,
+     "end": 236.32,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 236.32,
+     "end": 236.48,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 236.48,
+     "end": 236.82,
+     "word": " fazer,",
+     "p": 1.0
+    },
+    {
+     "start": 236.96,
+     "end": 237.12,
+     "word": " é",
+     "p": 0.992
+    },
+    {
+     "start": 237.12,
+     "end": 237.72,
+     "word": " basicamente",
+     "p": 0.999
+    },
+    {
+     "start": 237.72,
+     "end": 238.36,
+     "word": " misturar",
+     "p": 1.0
+    },
+    {
+     "start": 238.36,
+     "end": 238.58,
+     "word": " os",
+     "p": 1.0
+    },
+    {
+     "start": 238.58,
+     "end": 239.32,
+     "word": " ingredientes,",
+     "p": 1.0
+    },
+    {
+     "start": 239.32,
+     "end": 239.5,
+     "word": " não",
+     "p": 1.0
+    },
+    {
+     "start": 239.5,
+     "end": 239.7,
+     "word": " tem",
+     "p": 1.0
+    },
+    {
+     "start": 239.7,
+     "end": 239.9,
+     "word": " muito",
+     "p": 1.0
+    },
+    {
+     "start": 239.9,
+     "end": 240.34,
+     "word": " mistério.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 240.34,
+   "end": 259.96,
+   "text": "Para falar aqui rapidamente sobre os utensílios que eu estou usando, a balancinha de sempre, um pote, dois potinhos para conseguir fazer as pesagens, colher para misturar e aqui eu vou usar também um funil que é para me auxiliar a colocar o óleo dentro do vidro, só isso.",
+   "words": [
+    {
+     "start": 240.34,
+     "end": 241.04,
+     "word": " Para",
+     "p": 0.552
+    },
+    {
+     "start": 241.04,
+     "end": 241.44,
+     "word": " falar",
+     "p": 0.999
+    },
+    {
+     "start": 241.44,
+     "end": 241.78,
+     "word": " aqui",
+     "p": 0.941
+    },
+    {
+     "start": 241.78,
+     "end": 242.58,
+     "word": " rapidamente",
+     "p": 0.988
+    },
+    {
+     "start": 242.58,
+     "end": 242.98,
+     "word": " sobre",
+     "p": 0.995
+    },
+    {
+     "start": 242.98,
+     "end": 243.18,
+     "word": " os",
+     "p": 0.999
+    },
+    {
+     "start": 243.18,
+     "end": 244.08,
+     "word": " utensílios",
+     "p": 1.0
+    },
+    {
+     "start": 244.08,
+     "end": 244.2,
+     "word": " que",
+     "p": 0.994
+    },
+    {
+     "start": 244.2,
+     "end": 244.3,
+     "word": " eu",
+     "p": 0.98
+    },
+    {
+     "start": 244.3,
+     "end": 244.44,
+     "word": " estou",
+     "p": 0.973
+    },
+    {
+     "start": 244.44,
+     "end": 244.88,
+     "word": " usando,",
+     "p": 0.999
+    },
+    {
+     "start": 245.1,
+     "end": 245.38,
+     "word": " a",
+     "p": 0.994
+    },
+    {
+     "start": 245.38,
+     "end": 246.04,
+     "word": " balancinha",
+     "p": 0.996
+    },
+    {
+     "start": 246.04,
+     "end": 246.18,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 246.18,
+     "end": 246.52,
+     "word": " sempre,",
+     "p": 0.999
+    },
+    {
+     "start": 247.08,
+     "end": 247.18,
+     "word": " um",
+     "p": 0.825
+    },
+    {
+     "start": 247.18,
+     "end": 247.86,
+     "word": " pote,",
+     "p": 1.0
+    },
+    {
+     "start": 247.92,
+     "end": 248.36,
+     "word": " dois",
+     "p": 0.997
+    },
+    {
+     "start": 248.36,
+     "end": 249.0,
+     "word": " potinhos",
+     "p": 0.999
+    },
+    {
+     "start": 249.0,
+     "end": 249.26,
+     "word": " para",
+     "p": 0.685
+    },
+    {
+     "start": 249.26,
+     "end": 249.82,
+     "word": " conseguir",
+     "p": 0.999
+    },
+    {
+     "start": 249.82,
+     "end": 250.86,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 250.86,
+     "end": 251.1,
+     "word": " as",
+     "p": 1.0
+    },
+    {
+     "start": 251.1,
+     "end": 251.72,
+     "word": " pesagens,",
+     "p": 0.999
+    },
+    {
+     "start": 251.98,
+     "end": 252.44,
+     "word": " colher",
+     "p": 1.0
+    },
+    {
+     "start": 252.44,
+     "end": 252.62,
+     "word": " para",
+     "p": 1.0
+    },
+    {
+     "start": 252.62,
+     "end": 253.04,
+     "word": " misturar",
+     "p": 1.0
+    },
+    {
+     "start": 253.04,
+     "end": 253.62,
+     "word": " e",
+     "p": 0.542
+    },
+    {
+     "start": 253.62,
+     "end": 253.96,
+     "word": " aqui",
+     "p": 1.0
+    },
+    {
+     "start": 253.96,
+     "end": 254.12,
+     "word": " eu",
+     "p": 0.999
+    },
+    {
+     "start": 254.12,
+     "end": 254.28,
+     "word": " vou",
+     "p": 1.0
+    },
+    {
+     "start": 254.28,
+     "end": 254.48,
+     "word": " usar",
+     "p": 1.0
+    },
+    {
+     "start": 254.48,
+     "end": 254.76,
+     "word": " também",
+     "p": 1.0
+    },
+    {
+     "start": 254.76,
+     "end": 254.96,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 254.96,
+     "end": 255.34,
+     "word": " funil",
+     "p": 0.999
+    },
+    {
+     "start": 255.34,
+     "end": 255.46,
+     "word": " que",
+     "p": 0.985
+    },
+    {
+     "start": 255.46,
+     "end": 255.54,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 255.54,
+     "end": 255.72,
+     "word": " para",
+     "p": 1.0
+    },
+    {
+     "start": 255.72,
+     "end": 255.96,
+     "word": " me",
+     "p": 1.0
+    },
+    {
+     "start": 255.96,
+     "end": 256.7,
+     "word": " auxiliar",
+     "p": 1.0
+    },
+    {
+     "start": 256.7,
+     "end": 257.28,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 257.28,
+     "end": 257.7,
+     "word": " colocar",
+     "p": 1.0
+    },
+    {
+     "start": 257.7,
+     "end": 258.24,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 258.24,
+     "end": 258.62,
+     "word": " óleo",
+     "p": 0.999
+    },
+    {
+     "start": 258.62,
+     "end": 258.8,
+     "word": " dentro",
+     "p": 1.0
+    },
+    {
+     "start": 258.8,
+     "end": 259.12,
+     "word": " do",
+     "p": 1.0
+    },
+    {
+     "start": 259.12,
+     "end": 259.52,
+     "word": " vidro,",
+     "p": 1.0
+    },
+    {
+     "start": 259.54,
+     "end": 259.72,
+     "word": " só",
+     "p": 1.0
+    },
+    {
+     "start": 259.72,
+     "end": 259.96,
+     "word": " isso.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 259.96,
+   "end": 271.08,
+   "text": "Eu vou usar esse vidro aqui como embalagem, que é um conta-gota, porque eu acho que ele facilita na aplicação do iluminador corporal.",
+   "words": [
+    {
+     "start": 259.96,
+     "end": 260.34,
+     "word": " Eu",
+     "p": 0.884
+    },
+    {
+     "start": 260.34,
+     "end": 260.54,
+     "word": " vou",
+     "p": 0.774
+    },
+    {
+     "start": 260.54,
+     "end": 261.62,
+     "word": " usar",
+     "p": 1.0
+    },
+    {
+     "start": 261.62,
+     "end": 261.86,
+     "word": " esse",
+     "p": 0.989
+    },
+    {
+     "start": 261.86,
+     "end": 262.22,
+     "word": " vidro",
+     "p": 1.0
+    },
+    {
+     "start": 262.22,
+     "end": 262.44,
+     "word": " aqui",
+     "p": 0.998
+    },
+    {
+     "start": 262.44,
+     "end": 262.92,
+     "word": " como",
+     "p": 0.983
+    },
+    {
+     "start": 262.92,
+     "end": 264.1,
+     "word": " embalagem,",
+     "p": 1.0
+    },
+    {
+     "start": 264.1,
+     "end": 264.32,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 264.32,
+     "end": 264.46,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 264.46,
+     "end": 264.58,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 264.58,
+     "end": 265.0,
+     "word": " conta",
+     "p": 0.953
+    },
+    {
+     "start": 265.0,
+     "end": 265.46,
+     "word": "-gota,",
+     "p": 0.797
+    },
+    {
+     "start": 265.58,
+     "end": 266.14,
+     "word": " porque",
+     "p": 0.995
+    },
+    {
+     "start": 266.14,
+     "end": 266.44,
+     "word": " eu",
+     "p": 0.995
+    },
+    {
+     "start": 266.44,
+     "end": 266.68,
+     "word": " acho",
+     "p": 1.0
+    },
+    {
+     "start": 266.68,
+     "end": 266.8,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 266.8,
+     "end": 267.02,
+     "word": " ele",
+     "p": 1.0
+    },
+    {
+     "start": 267.02,
+     "end": 268.32,
+     "word": " facilita",
+     "p": 1.0
+    },
+    {
+     "start": 268.32,
+     "end": 268.64,
+     "word": " na",
+     "p": 0.998
+    },
+    {
+     "start": 268.64,
+     "end": 269.5,
+     "word": " aplicação",
+     "p": 1.0
+    },
+    {
+     "start": 269.5,
+     "end": 269.86,
+     "word": " do",
+     "p": 1.0
+    },
+    {
+     "start": 269.86,
+     "end": 270.44,
+     "word": " iluminador",
+     "p": 0.999
+    },
+    {
+     "start": 270.44,
+     "end": 271.08,
+     "word": " corporal.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 272.28,
+   "end": 275.46,
+   "text": "Então, bora lá pesar os nossos ingredientes.",
+   "words": [
+    {
+     "start": 272.12,
+     "end": 272.5,
+     "word": " Então,",
+     "p": 0.999
+    },
+    {
+     "start": 272.58,
+     "end": 272.96,
+     "word": " bora",
+     "p": 0.999
+    },
+    {
+     "start": 272.96,
+     "end": 273.12,
+     "word": " lá",
+     "p": 1.0
+    },
+    {
+     "start": 273.12,
+     "end": 273.68,
+     "word": " pesar",
+     "p": 0.995
+    },
+    {
+     "start": 273.68,
+     "end": 274.14,
+     "word": " os",
+     "p": 1.0
+    },
+    {
+     "start": 274.14,
+     "end": 274.4,
+     "word": " nossos",
+     "p": 1.0
+    },
+    {
+     "start": 274.4,
+     "end": 275.46,
+     "word": " ingredientes.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 275.56,
+   "end": 280.58,
+   "text": "Vou começar com o TAC, óleo de coco fracionado, esse aqui.",
+   "words": [
+    {
+     "start": 275.56,
+     "end": 275.86,
+     "word": " Vou",
+     "p": 0.998
+    },
+    {
+     "start": 275.86,
+     "end": 276.24,
+     "word": " começar",
+     "p": 1.0
+    },
+    {
+     "start": 276.24,
+     "end": 276.72,
+     "word": " com",
+     "p": 1.0
+    },
+    {
+     "start": 276.72,
+     "end": 277.2,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 277.2,
+     "end": 277.92,
+     "word": " TAC,",
+     "p": 0.82
+    },
+    {
+     "start": 278.06,
+     "end": 278.58,
+     "word": " óleo",
+     "p": 0.996
+    },
+    {
+     "start": 278.58,
+     "end": 278.68,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 278.68,
+     "end": 278.9,
+     "word": " coco",
+     "p": 0.996
+    },
+    {
+     "start": 278.9,
+     "end": 279.82,
+     "word": " fracionado,",
+     "p": 0.998
+    },
+    {
+     "start": 279.84,
+     "end": 280.3,
+     "word": " esse",
+     "p": 0.981
+    },
+    {
+     "start": 280.3,
+     "end": 280.58,
+     "word": " aqui.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 287.8,
+   "end": 289.92,
+   "text": "Passou um pouquinho, mas não tem problema",
+   "words": [
+    {
+     "start": 287.8,
+     "end": 288.42,
+     "word": " Passou",
+     "p": 0.727
+    },
+    {
+     "start": 288.42,
+     "end": 288.48,
+     "word": " um",
+     "p": 0.997
+    },
+    {
+     "start": 288.48,
+     "end": 288.88,
+     "word": " pouquinho,",
+     "p": 0.997
+    },
+    {
+     "start": 289.1,
+     "end": 289.3,
+     "word": " mas",
+     "p": 0.999
+    },
+    {
+     "start": 289.3,
+     "end": 289.44,
+     "word": " não",
+     "p": 0.999
+    },
+    {
+     "start": 289.44,
+     "end": 289.62,
+     "word": " tem",
+     "p": 1.0
+    },
+    {
+     "start": 289.62,
+     "end": 289.92,
+     "word": " problema",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 289.92,
+   "end": 294.54,
+   "text": "Agora eu vou pesar o meu coco caprilato",
+   "words": [
+    {
+     "start": 289.92,
+     "end": 290.94,
+     "word": " Agora",
+     "p": 0.054
+    },
+    {
+     "start": 290.94,
+     "end": 291.2,
+     "word": " eu",
+     "p": 0.887
+    },
+    {
+     "start": 291.2,
+     "end": 291.42,
+     "word": " vou",
+     "p": 1.0
+    },
+    {
+     "start": 291.42,
+     "end": 292.1,
+     "word": " pesar",
+     "p": 0.915
+    },
+    {
+     "start": 292.1,
+     "end": 292.6,
+     "word": " o",
+     "p": 0.937
+    },
+    {
+     "start": 292.6,
+     "end": 292.84,
+     "word": " meu",
+     "p": 0.998
+    },
+    {
+     "start": 292.84,
+     "end": 293.3,
+     "word": " coco",
+     "p": 0.991
+    },
+    {
+     "start": 293.3,
+     "end": 294.54,
+     "word": " caprilato",
+     "p": 0.917
+    }
+   ]
+  },
+  {
+   "start": 301.08,
+   "end": 304.14,
+   "text": "Ele é visivelmente mais levinho",
+   "words": [
+    {
+     "start": 301.08,
+     "end": 301.7,
+     "word": " Ele",
+     "p": 0.933
+    },
+    {
+     "start": 301.7,
+     "end": 302.32,
+     "word": " é",
+     "p": 0.999
+    },
+    {
+     "start": 302.32,
+     "end": 303.04,
+     "word": " visivelmente",
+     "p": 0.999
+    },
+    {
+     "start": 303.04,
+     "end": 303.3,
+     "word": " mais",
+     "p": 0.996
+    },
+    {
+     "start": 303.3,
+     "end": 304.14,
+     "word": " levinho",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 304.14,
+   "end": 306.96,
+   "text": "Agora eu já posso até misturar aqui os dois",
+   "words": [
+    {
+     "start": 304.14,
+     "end": 304.6,
+     "word": " Agora",
+     "p": 0.971
+    },
+    {
+     "start": 304.6,
+     "end": 304.74,
+     "word": " eu",
+     "p": 0.998
+    },
+    {
+     "start": 304.74,
+     "end": 304.88,
+     "word": " já",
+     "p": 0.999
+    },
+    {
+     "start": 304.88,
+     "end": 305.2,
+     "word": " posso",
+     "p": 0.999
+    },
+    {
+     "start": 305.2,
+     "end": 305.74,
+     "word": " até",
+     "p": 0.833
+    },
+    {
+     "start": 305.74,
+     "end": 306.22,
+     "word": " misturar",
+     "p": 1.0
+    },
+    {
+     "start": 306.22,
+     "end": 306.52,
+     "word": " aqui",
+     "p": 0.991
+    },
+    {
+     "start": 306.52,
+     "end": 306.66,
+     "word": " os",
+     "p": 0.999
+    },
+    {
+     "start": 306.66,
+     "end": 306.96,
+     "word": " dois",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 306.96,
+   "end": 309.1,
+   "text": "só pesei separado",
+   "words": [
+    {
+     "start": 306.96,
+     "end": 307.72,
+     "word": " só",
+     "p": 0.056
+    },
+    {
+     "start": 307.72,
+     "end": 308.4,
+     "word": " pesei",
+     "p": 0.92
+    },
+    {
+     "start": 308.4,
+     "end": 309.1,
+     "word": " separado",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 309.1,
+   "end": 310.78,
+   "text": "pra caso tivesse algum erro",
+   "words": [
+    {
+     "start": 309.1,
+     "end": 309.44,
+     "word": " pra",
+     "p": 0.54
+    },
+    {
+     "start": 309.44,
+     "end": 309.74,
+     "word": " caso",
+     "p": 0.997
+    },
+    {
+     "start": 309.74,
+     "end": 310.08,
+     "word": " tivesse",
+     "p": 0.993
+    },
+    {
+     "start": 310.08,
+     "end": 310.32,
+     "word": " algum",
+     "p": 0.999
+    },
+    {
+     "start": 310.32,
+     "end": 310.78,
+     "word": " erro",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 310.78,
+   "end": 313.32,
+   "text": "eu já vou aproveitar esse potinho",
+   "words": [
+    {
+     "start": 310.78,
+     "end": 311.4,
+     "word": " eu",
+     "p": 0.253
+    },
+    {
+     "start": 311.4,
+     "end": 311.58,
+     "word": " já",
+     "p": 0.994
+    },
+    {
+     "start": 311.58,
+     "end": 311.82,
+     "word": " vou",
+     "p": 1.0
+    },
+    {
+     "start": 311.82,
+     "end": 312.52,
+     "word": " aproveitar",
+     "p": 1.0
+    },
+    {
+     "start": 312.52,
+     "end": 312.8,
+     "word": " esse",
+     "p": 0.98
+    },
+    {
+     "start": 312.8,
+     "end": 313.32,
+     "word": " potinho",
+     "p": 0.996
+    }
+   ]
+  },
+  {
+   "start": 313.32,
+   "end": 314.18,
+   "text": "mesmo pra",
+   "words": [
+    {
+     "start": 313.32,
+     "end": 313.72,
+     "word": " mesmo",
+     "p": 0.995
+    },
+    {
+     "start": 313.72,
+     "end": 314.18,
+     "word": " pra",
+     "p": 0.975
+    }
+   ]
+  },
+  {
+   "start": 314.18,
+   "end": 317.08,
+   "text": "pesar o pigmento",
+   "words": [
+    {
+     "start": 314.18,
+     "end": 315.24,
+     "word": " pesar",
+     "p": 0.86
+    },
+    {
+     "start": 315.24,
+     "end": 315.9,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 315.9,
+     "end": 317.08,
+     "word": " pigmento",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 323.14,
+   "end": 324.22,
+   "text": "mais uma vez",
+   "words": [
+    {
+     "start": 323.14,
+     "end": 323.74,
+     "word": " mais",
+     "p": 0.859
+    },
+    {
+     "start": 323.74,
+     "end": 323.98,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 323.98,
+     "end": 324.22,
+     "word": " vez",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 324.22,
+   "end": 326.44,
+   "text": "quando a gente tá trabalhando com pigmento",
+   "words": [
+    {
+     "start": 324.22,
+     "end": 324.56,
+     "word": " quando",
+     "p": 0.623
+    },
+    {
+     "start": 324.56,
+     "end": 324.72,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 324.72,
+     "end": 324.82,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 324.82,
+     "end": 324.98,
+     "word": " tá",
+     "p": 0.67
+    },
+    {
+     "start": 324.98,
+     "end": 325.44,
+     "word": " trabalhando",
+     "p": 1.0
+    },
+    {
+     "start": 325.44,
+     "end": 325.64,
+     "word": " com",
+     "p": 0.999
+    },
+    {
+     "start": 325.64,
+     "end": 326.44,
+     "word": " pigmento",
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "start": 326.44,
+   "end": 327.88,
+   "text": "vocês vão ver que",
+   "words": [
+    {
+     "start": 326.44,
+     "end": 326.82,
+     "word": " vocês",
+     "p": 0.603
+    },
+    {
+     "start": 326.82,
+     "end": 327.42,
+     "word": " vão",
+     "p": 1.0
+    },
+    {
+     "start": 327.42,
+     "end": 327.66,
+     "word": " ver",
+     "p": 1.0
+    },
+    {
+     "start": 327.66,
+     "end": 327.88,
+     "word": " que",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 327.88,
+   "end": 330.18,
+   "text": "tudo depende muito de qual",
+   "words": [
+    {
+     "start": 327.88,
+     "end": 328.46,
+     "word": " tudo",
+     "p": 0.999
+    },
+    {
+     "start": 328.46,
+     "end": 328.76,
+     "word": " depende",
+     "p": 1.0
+    },
+    {
+     "start": 328.76,
+     "end": 329.3,
+     "word": " muito",
+     "p": 0.997
+    },
+    {
+     "start": 329.3,
+     "end": 329.94,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 329.94,
+     "end": 330.18,
+     "word": " qual",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 330.18,
+   "end": 332.22,
+   "text": "é o pigmento que a gente tá usando",
+   "words": [
+    {
+     "start": 330.18,
+     "end": 330.36,
+     "word": " é",
+     "p": 0.999
+    },
+    {
+     "start": 330.36,
+     "end": 330.44,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 330.44,
+     "end": 331.24,
+     "word": " pigmento",
+     "p": 1.0
+    },
+    {
+     "start": 331.24,
+     "end": 331.4,
+     "word": " que",
+     "p": 0.87
+    },
+    {
+     "start": 331.4,
+     "end": 331.72,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 331.72,
+     "end": 331.82,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 331.82,
+     "end": 332.04,
+     "word": " tá",
+     "p": 0.994
+    },
+    {
+     "start": 332.04,
+     "end": 332.22,
+     "word": " usando",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 332.22,
+   "end": 334.26,
+   "text": "aqui ó, que eu sempre falo",
+   "words": [
+    {
+     "start": 332.22,
+     "end": 333.04,
+     "word": " aqui",
+     "p": 0.908
+    },
+    {
+     "start": 333.04,
+     "end": 333.28,
+     "word": " ó,",
+     "p": 0.883
+    },
+    {
+     "start": 333.3,
+     "end": 333.56,
+     "word": " que",
+     "p": 0.905
+    },
+    {
+     "start": 333.56,
+     "end": 333.64,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 333.64,
+     "end": 333.84,
+     "word": " sempre",
+     "p": 1.0
+    },
+    {
+     "start": 333.84,
+     "end": 334.26,
+     "word": " falo",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 334.26,
+   "end": 335.58,
+   "text": "sobre as pedrinhas, tá vendo?",
+   "words": [
+    {
+     "start": 334.26,
+     "end": 334.5,
+     "word": " sobre",
+     "p": 0.999
+    },
+    {
+     "start": 334.5,
+     "end": 334.64,
+     "word": " as",
+     "p": 1.0
+    },
+    {
+     "start": 334.64,
+     "end": 335.12,
+     "word": " pedrinhas,",
+     "p": 1.0
+    },
+    {
+     "start": 335.28,
+     "end": 335.38,
+     "word": " tá",
+     "p": 0.999
+    },
+    {
+     "start": 335.38,
+     "end": 335.58,
+     "word": " vendo?",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 335.58,
+   "end": 336.8,
+   "text": "Aqui dá pra ver bem.",
+   "words": [
+    {
+     "start": 335.58,
+     "end": 336.08,
+     "word": " Aqui",
+     "p": 0.558
+    },
+    {
+     "start": 336.08,
+     "end": 336.3,
+     "word": " dá",
+     "p": 0.984
+    },
+    {
+     "start": 336.3,
+     "end": 336.46,
+     "word": " pra",
+     "p": 0.634
+    },
+    {
+     "start": 336.46,
+     "end": 336.64,
+     "word": " ver",
+     "p": 1.0
+    },
+    {
+     "start": 336.64,
+     "end": 336.8,
+     "word": " bem.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 336.94,
+   "end": 341.96,
+   "text": "A gente vai esmagar bem essas pedrinhas pra não ficar dentro do nosso óleo.",
+   "words": [
+    {
+     "start": 336.94,
+     "end": 337.14,
+     "word": " A",
+     "p": 0.999
+    },
+    {
+     "start": 337.14,
+     "end": 337.26,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 337.26,
+     "end": 337.44,
+     "word": " vai",
+     "p": 1.0
+    },
+    {
+     "start": 337.44,
+     "end": 338.22,
+     "word": " esmagar",
+     "p": 0.996
+    },
+    {
+     "start": 338.22,
+     "end": 338.4,
+     "word": " bem",
+     "p": 1.0
+    },
+    {
+     "start": 338.4,
+     "end": 338.6,
+     "word": " essas",
+     "p": 0.994
+    },
+    {
+     "start": 338.6,
+     "end": 339.1,
+     "word": " pedrinhas",
+     "p": 0.999
+    },
+    {
+     "start": 339.1,
+     "end": 339.34,
+     "word": " pra",
+     "p": 0.833
+    },
+    {
+     "start": 339.34,
+     "end": 339.54,
+     "word": " não",
+     "p": 1.0
+    },
+    {
+     "start": 339.54,
+     "end": 340.2,
+     "word": " ficar",
+     "p": 0.999
+    },
+    {
+     "start": 340.2,
+     "end": 341.08,
+     "word": " dentro",
+     "p": 0.998
+    },
+    {
+     "start": 341.08,
+     "end": 341.38,
+     "word": " do",
+     "p": 1.0
+    },
+    {
+     "start": 341.38,
+     "end": 341.54,
+     "word": " nosso",
+     "p": 1.0
+    },
+    {
+     "start": 341.54,
+     "end": 341.96,
+     "word": " óleo.",
+     "p": 0.972
+    }
+   ]
+  },
+  {
+   "start": 342.04,
+   "end": 348.04,
+   "text": "Aqui eu tô usando uma quantidade alta de pigmento, porque eu quero um iluminador bem brilhante.",
+   "words": [
+    {
+     "start": 342.04,
+     "end": 342.16,
+     "word": " Aqui",
+     "p": 0.622
+    },
+    {
+     "start": 342.16,
+     "end": 342.24,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 342.24,
+     "end": 342.38,
+     "word": " tô",
+     "p": 0.908
+    },
+    {
+     "start": 342.38,
+     "end": 342.58,
+     "word": " usando",
+     "p": 1.0
+    },
+    {
+     "start": 342.58,
+     "end": 342.78,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 342.78,
+     "end": 343.12,
+     "word": " quantidade",
+     "p": 1.0
+    },
+    {
+     "start": 343.12,
+     "end": 343.8,
+     "word": " alta",
+     "p": 1.0
+    },
+    {
+     "start": 343.8,
+     "end": 344.1,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 344.1,
+     "end": 344.82,
+     "word": " pigmento,",
+     "p": 0.999
+    },
+    {
+     "start": 344.82,
+     "end": 345.14,
+     "word": " porque",
+     "p": 1.0
+    },
+    {
+     "start": 345.14,
+     "end": 345.3,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 345.3,
+     "end": 345.62,
+     "word": " quero",
+     "p": 1.0
+    },
+    {
+     "start": 345.62,
+     "end": 346.1,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 346.1,
+     "end": 346.82,
+     "word": " iluminador",
+     "p": 1.0
+    },
+    {
+     "start": 346.82,
+     "end": 347.38,
+     "word": " bem",
+     "p": 1.0
+    },
+    {
+     "start": 347.38,
+     "end": 348.04,
+     "word": " brilhante.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 348.26,
+   "end": 356.56,
+   "text": "Mas caso você queira fazer algo mais suave, sem problemas, é só diminuir a quantidade de pigmento que você tá adicionando, tá bom?",
+   "words": [
+    {
+     "start": 348.26,
+     "end": 348.48,
+     "word": " Mas",
+     "p": 0.999
+    },
+    {
+     "start": 348.48,
+     "end": 348.74,
+     "word": " caso",
+     "p": 0.96
+    },
+    {
+     "start": 348.74,
+     "end": 349.12,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 349.12,
+     "end": 349.58,
+     "word": " queira",
+     "p": 1.0
+    },
+    {
+     "start": 349.58,
+     "end": 350.08,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 350.08,
+     "end": 350.42,
+     "word": " algo",
+     "p": 1.0
+    },
+    {
+     "start": 350.42,
+     "end": 351.3,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 351.3,
+     "end": 352.0,
+     "word": " suave,",
+     "p": 1.0
+    },
+    {
+     "start": 352.1,
+     "end": 352.42,
+     "word": " sem",
+     "p": 0.997
+    },
+    {
+     "start": 352.42,
+     "end": 352.86,
+     "word": " problemas,",
+     "p": 0.997
+    },
+    {
+     "start": 352.96,
+     "end": 353.1,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 353.1,
+     "end": 353.26,
+     "word": " só",
+     "p": 1.0
+    },
+    {
+     "start": 353.26,
+     "end": 353.72,
+     "word": " diminuir",
+     "p": 1.0
+    },
+    {
+     "start": 353.72,
+     "end": 353.82,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 353.82,
+     "end": 354.06,
+     "word": " quantidade",
+     "p": 1.0
+    },
+    {
+     "start": 354.06,
+     "end": 354.78,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 354.78,
+     "end": 355.3,
+     "word": " pigmento",
+     "p": 1.0
+    },
+    {
+     "start": 355.3,
+     "end": 355.4,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 355.4,
+     "end": 355.52,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 355.52,
+     "end": 355.68,
+     "word": " tá",
+     "p": 0.99
+    },
+    {
+     "start": 355.68,
+     "end": 356.22,
+     "word": " adicionando,",
+     "p": 1.0
+    },
+    {
+     "start": 356.26,
+     "end": 356.38,
+     "word": " tá",
+     "p": 1.0
+    },
+    {
+     "start": 356.38,
+     "end": 356.56,
+     "word": " bom?",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 356.68,
+   "end": 360.18,
+   "text": "E aí eu vou, com a minha colher, apertar isso bem.",
+   "words": [
+    {
+     "start": 356.68,
+     "end": 356.84,
+     "word": " E",
+     "p": 0.998
+    },
+    {
+     "start": 356.84,
+     "end": 356.98,
+     "word": " aí",
+     "p": 1.0
+    },
+    {
+     "start": 356.98,
+     "end": 357.16,
+     "word": " eu",
+     "p": 0.994
+    },
+    {
+     "start": 357.16,
+     "end": 357.46,
+     "word": " vou,",
+     "p": 1.0
+    },
+    {
+     "start": 357.56,
+     "end": 358.02,
+     "word": " com",
+     "p": 0.999
+    },
+    {
+     "start": 358.02,
+     "end": 358.08,
+     "word": " a",
+     "p": 0.998
+    },
+    {
+     "start": 358.08,
+     "end": 358.22,
+     "word": " minha",
+     "p": 1.0
+    },
+    {
+     "start": 358.22,
+     "end": 358.82,
+     "word": " colher,",
+     "p": 1.0
+    },
+    {
+     "start": 359.02,
+     "end": 359.72,
+     "word": " apertar",
+     "p": 0.999
+    },
+    {
+     "start": 359.72,
+     "end": 359.88,
+     "word": " isso",
+     "p": 1.0
+    },
+    {
+     "start": 359.88,
+     "end": 360.18,
+     "word": " bem.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 360.18,
+   "end": 365.8,
+   "text": "Como eu reaproveitei o pote, esse pote já tem um pouquinho de emoliente no fundo,",
+   "words": [
+    {
+     "start": 360.18,
+     "end": 360.54,
+     "word": " Como",
+     "p": 0.557
+    },
+    {
+     "start": 360.54,
+     "end": 360.82,
+     "word": " eu",
+     "p": 0.997
+    },
+    {
+     "start": 360.82,
+     "end": 361.58,
+     "word": " reaproveitei",
+     "p": 0.999
+    },
+    {
+     "start": 361.58,
+     "end": 361.66,
+     "word": " o",
+     "p": 0.997
+    },
+    {
+     "start": 361.66,
+     "end": 362.18,
+     "word": " pote,",
+     "p": 0.999
+    },
+    {
+     "start": 362.22,
+     "end": 362.58,
+     "word": " esse",
+     "p": 0.897
+    },
+    {
+     "start": 362.58,
+     "end": 362.88,
+     "word": " pote",
+     "p": 0.999
+    },
+    {
+     "start": 362.88,
+     "end": 363.02,
+     "word": " já",
+     "p": 0.998
+    },
+    {
+     "start": 363.02,
+     "end": 363.22,
+     "word": " tem",
+     "p": 1.0
+    },
+    {
+     "start": 363.22,
+     "end": 363.36,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 363.36,
+     "end": 363.6,
+     "word": " pouquinho",
+     "p": 0.984
+    },
+    {
+     "start": 363.6,
+     "end": 363.96,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 363.96,
+     "end": 364.98,
+     "word": " emoliente",
+     "p": 0.99
+    },
+    {
+     "start": 364.98,
+     "end": 365.32,
+     "word": " no",
+     "p": 1.0
+    },
+    {
+     "start": 365.32,
+     "end": 365.8,
+     "word": " fundo,",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 366.02,
+   "end": 369.9,
+   "text": "aí não tem problema, a gente aperta bem e mistura aqui.",
+   "words": [
+    {
+     "start": 366.02,
+     "end": 366.34,
+     "word": " aí",
+     "p": 0.564
+    },
+    {
+     "start": 366.34,
+     "end": 366.52,
+     "word": " não",
+     "p": 0.997
+    },
+    {
+     "start": 366.52,
+     "end": 366.7,
+     "word": " tem",
+     "p": 1.0
+    },
+    {
+     "start": 366.7,
+     "end": 367.02,
+     "word": " problema,",
+     "p": 1.0
+    },
+    {
+     "start": 367.18,
+     "end": 367.42,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 367.42,
+     "end": 367.52,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 367.52,
+     "end": 368.1,
+     "word": " aperta",
+     "p": 1.0
+    },
+    {
+     "start": 368.1,
+     "end": 368.32,
+     "word": " bem",
+     "p": 1.0
+    },
+    {
+     "start": 368.32,
+     "end": 368.58,
+     "word": " e",
+     "p": 0.677
+    },
+    {
+     "start": 368.58,
+     "end": 369.72,
+     "word": " mistura",
+     "p": 1.0
+    },
+    {
+     "start": 369.72,
+     "end": 369.9,
+     "word": " aqui.",
+     "p": 0.997
+    }
+   ]
+  },
+  {
+   "start": 371.9,
+   "end": 374.6,
+   "text": "Talvez fosse mais fácil fazer o contrário, tá?",
+   "words": [
+    {
+     "start": 371.9,
+     "end": 372.5,
+     "word": " Talvez",
+     "p": 1.0
+    },
+    {
+     "start": 372.5,
+     "end": 372.84,
+     "word": " fosse",
+     "p": 1.0
+    },
+    {
+     "start": 372.84,
+     "end": 373.14,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 373.14,
+     "end": 373.52,
+     "word": " fácil",
+     "p": 1.0
+    },
+    {
+     "start": 373.52,
+     "end": 373.7,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 373.7,
+     "end": 373.84,
+     "word": " o",
+     "p": 0.994
+    },
+    {
+     "start": 373.84,
+     "end": 374.44,
+     "word": " contrário,",
+     "p": 1.0
+    },
+    {
+     "start": 374.48,
+     "end": 374.6,
+     "word": " tá?",
+     "p": 0.983
+    }
+   ]
+  },
+  {
+   "start": 375.4,
+   "end": 377.88,
+   "text": "Colocar o óleo aqui dentro ao invés de...",
+   "words": [
+    {
+     "start": 375.4,
+     "end": 376.0,
+     "word": " Colocar",
+     "p": 0.914
+    },
+    {
+     "start": 376.0,
+     "end": 376.14,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 376.14,
+     "end": 376.46,
+     "word": " óleo",
+     "p": 1.0
+    },
+    {
+     "start": 376.46,
+     "end": 376.6,
+     "word": " aqui",
+     "p": 1.0
+    },
+    {
+     "start": 376.6,
+     "end": 376.92,
+     "word": " dentro",
+     "p": 1.0
+    },
+    {
+     "start": 376.92,
+     "end": 377.14,
+     "word": " ao",
+     "p": 0.818
+    },
+    {
+     "start": 377.14,
+     "end": 377.5,
+     "word": " invés",
+     "p": 1.0
+    },
+    {
+     "start": 377.5,
+     "end": 377.88,
+     "word": " de...",
+     "p": 0.976
+    }
+   ]
+  },
+  {
+   "start": 378.9,
+   "end": 383.98,
+   "text": "Assim eu consigo aproveitar ainda mais qualquer gotinha de pigmento.",
+   "words": [
+    {
+     "start": 378.9,
+     "end": 379.5,
+     "word": " Assim",
+     "p": 0.875
+    },
+    {
+     "start": 379.5,
+     "end": 379.66,
+     "word": " eu",
+     "p": 0.996
+    },
+    {
+     "start": 379.66,
+     "end": 379.86,
+     "word": " consigo",
+     "p": 0.997
+    },
+    {
+     "start": 379.86,
+     "end": 380.64,
+     "word": " aproveitar",
+     "p": 1.0
+    },
+    {
+     "start": 380.64,
+     "end": 380.92,
+     "word": " ainda",
+     "p": 1.0
+    },
+    {
+     "start": 380.92,
+     "end": 381.44,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 381.44,
+     "end": 382.36,
+     "word": " qualquer",
+     "p": 1.0
+    },
+    {
+     "start": 382.36,
+     "end": 383.12,
+     "word": " gotinha",
+     "p": 1.0
+    },
+    {
+     "start": 383.12,
+     "end": 383.26,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 383.26,
+     "end": 383.98,
+     "word": " pigmento.",
+     "p": 0.997
+    }
+   ]
+  },
+  {
+   "start": 384.04,
+   "end": 386.58,
+   "text": "Essa mica dourada eu acho ela super bonita.",
+   "words": [
+    {
+     "start": 384.04,
+     "end": 384.42,
+     "word": " Essa",
+     "p": 0.999
+    },
+    {
+     "start": 384.42,
+     "end": 384.72,
+     "word": " mica",
+     "p": 0.569
+    },
+    {
+     "start": 384.72,
+     "end": 385.18,
+     "word": " dourada",
+     "p": 1.0
+    },
+    {
+     "start": 385.18,
+     "end": 385.28,
+     "word": " eu",
+     "p": 0.379
+    },
+    {
+     "start": 385.28,
+     "end": 385.4,
+     "word": " acho",
+     "p": 0.939
+    },
+    {
+     "start": 385.4,
+     "end": 385.54,
+     "word": " ela",
+     "p": 0.711
+    },
+    {
+     "start": 385.54,
+     "end": 385.96,
+     "word": " super",
+     "p": 0.999
+    },
+    {
+     "start": 385.96,
+     "end": 386.58,
+     "word": " bonita.",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 387.48,
+   "end": 389.0,
+   "text": "E agora é misturar, tá?",
+   "words": [
+    {
+     "start": 387.2,
+     "end": 387.5,
+     "word": " E",
+     "p": 1.0
+    },
+    {
+     "start": 387.5,
+     "end": 387.82,
+     "word": " agora",
+     "p": 1.0
+    },
+    {
+     "start": 387.82,
+     "end": 388.18,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 388.18,
+     "end": 388.68,
+     "word": " misturar,",
+     "p": 1.0
+    },
+    {
+     "start": 388.8,
+     "end": 389.0,
+     "word": " tá?",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 389.0,
+   "end": 392.26,
+   "text": "Quebrar qualquer bolinha que tenha.",
+   "words": [
+    {
+     "start": 389.0,
+     "end": 389.66,
+     "word": " Quebrar",
+     "p": 0.913
+    },
+    {
+     "start": 389.66,
+     "end": 390.16,
+     "word": " qualquer",
+     "p": 0.99
+    },
+    {
+     "start": 390.16,
+     "end": 391.66,
+     "word": " bolinha",
+     "p": 0.948
+    },
+    {
+     "start": 391.66,
+     "end": 391.92,
+     "word": " que",
+     "p": 0.979
+    },
+    {
+     "start": 391.92,
+     "end": 392.26,
+     "word": " tenha.",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 392.64,
+   "end": 394.44,
+   "text": "Olha que efeito lindo que já está.",
+   "words": [
+    {
+     "start": 392.64,
+     "end": 392.96,
+     "word": " Olha",
+     "p": 0.996
+    },
+    {
+     "start": 392.96,
+     "end": 393.14,
+     "word": " que",
+     "p": 0.998
+    },
+    {
+     "start": 393.14,
+     "end": 393.48,
+     "word": " efeito",
+     "p": 0.999
+    },
+    {
+     "start": 393.48,
+     "end": 393.76,
+     "word": " lindo",
+     "p": 0.999
+    },
+    {
+     "start": 393.76,
+     "end": 394.04,
+     "word": " que",
+     "p": 0.887
+    },
+    {
+     "start": 394.04,
+     "end": 394.18,
+     "word": " já",
+     "p": 0.999
+    },
+    {
+     "start": 394.18,
+     "end": 394.44,
+     "word": " está.",
+     "p": 0.756
+    }
+   ]
+  },
+  {
+   "start": 394.6,
+   "end": 401.12,
+   "text": "O que a gente está fazendo aqui é uma dispersão desses pigmentos no emoliente.",
+   "words": [
+    {
+     "start": 394.6,
+     "end": 394.78,
+     "word": " O",
+     "p": 0.999
+    },
+    {
+     "start": 394.78,
+     "end": 394.82,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 394.82,
+     "end": 394.94,
+     "word": " a",
+     "p": 0.994
+    },
+    {
+     "start": 394.94,
+     "end": 395.08,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 395.08,
+     "end": 395.22,
+     "word": " está",
+     "p": 0.998
+    },
+    {
+     "start": 395.22,
+     "end": 395.52,
+     "word": " fazendo",
+     "p": 1.0
+    },
+    {
+     "start": 395.52,
+     "end": 395.82,
+     "word": " aqui",
+     "p": 0.999
+    },
+    {
+     "start": 395.82,
+     "end": 396.38,
+     "word": " é",
+     "p": 0.397
+    },
+    {
+     "start": 396.38,
+     "end": 396.74,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 396.74,
+     "end": 397.78,
+     "word": " dispersão",
+     "p": 1.0
+    },
+    {
+     "start": 397.78,
+     "end": 398.44,
+     "word": " desses",
+     "p": 0.982
+    },
+    {
+     "start": 398.44,
+     "end": 399.7,
+     "word": " pigmentos",
+     "p": 1.0
+    },
+    {
+     "start": 399.7,
+     "end": 400.06,
+     "word": " no",
+     "p": 0.994
+    },
+    {
+     "start": 400.06,
+     "end": 401.12,
+     "word": " emoliente.",
+     "p": 0.986
+    }
+   ]
+  },
+  {
+   "start": 401.56,
+   "end": 404.46,
+   "text": "Então quanto melhor a gente dispersar, melhor.",
+   "words": [
+    {
+     "start": 401.56,
+     "end": 402.2,
+     "word": " Então",
+     "p": 0.993
+    },
+    {
+     "start": 402.2,
+     "end": 402.52,
+     "word": " quanto",
+     "p": 0.671
+    },
+    {
+     "start": 402.52,
+     "end": 402.88,
+     "word": " melhor",
+     "p": 1.0
+    },
+    {
+     "start": 402.88,
+     "end": 403.06,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 403.06,
+     "end": 403.26,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 403.26,
+     "end": 404.22,
+     "word": " dispersar,",
+     "p": 1.0
+    },
+    {
+     "start": 404.22,
+     "end": 404.46,
+     "word": " melhor.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 404.8,
+   "end": 411.62,
+   "text": "Mas vocês vão ver também, vou mostrar, que com o tempo vai separar um pouquinho.",
+   "words": [
+    {
+     "start": 404.8,
+     "end": 405.18,
+     "word": " Mas",
+     "p": 0.998
+    },
+    {
+     "start": 405.18,
+     "end": 405.6,
+     "word": " vocês",
+     "p": 1.0
+    },
+    {
+     "start": 405.6,
+     "end": 405.82,
+     "word": " vão",
+     "p": 1.0
+    },
+    {
+     "start": 405.82,
+     "end": 406.04,
+     "word": " ver",
+     "p": 1.0
+    },
+    {
+     "start": 406.04,
+     "end": 406.36,
+     "word": " também,",
+     "p": 1.0
+    },
+    {
+     "start": 406.6,
+     "end": 407.02,
+     "word": " vou",
+     "p": 0.943
+    },
+    {
+     "start": 407.02,
+     "end": 407.42,
+     "word": " mostrar,",
+     "p": 1.0
+    },
+    {
+     "start": 407.64,
+     "end": 408.52,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 408.52,
+     "end": 408.86,
+     "word": " com",
+     "p": 0.999
+    },
+    {
+     "start": 408.86,
+     "end": 408.98,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 408.98,
+     "end": 409.42,
+     "word": " tempo",
+     "p": 1.0
+    },
+    {
+     "start": 409.42,
+     "end": 410.4,
+     "word": " vai",
+     "p": 0.993
+    },
+    {
+     "start": 410.4,
+     "end": 411.12,
+     "word": " separar",
+     "p": 1.0
+    },
+    {
+     "start": 411.12,
+     "end": 411.22,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 411.22,
+     "end": 411.62,
+     "word": " pouquinho.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 411.88,
+   "end": 415.54,
+   "text": "É uma característica dessa forma, eu quis manter ela bem simples.",
+   "words": [
+    {
+     "start": 411.88,
+     "end": 412.26,
+     "word": " É",
+     "p": 1.0
+    },
+    {
+     "start": 412.26,
+     "end": 412.46,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 412.46,
+     "end": 413.4,
+     "word": " característica",
+     "p": 1.0
+    },
+    {
+     "start": 413.4,
+     "end": 413.6,
+     "word": " dessa",
+     "p": 0.999
+    },
+    {
+     "start": 413.6,
+     "end": 414.12,
+     "word": " forma,",
+     "p": 0.895
+    },
+    {
+     "start": 414.22,
+     "end": 414.34,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 414.34,
+     "end": 414.5,
+     "word": " quis",
+     "p": 0.999
+    },
+    {
+     "start": 414.5,
+     "end": 414.76,
+     "word": " manter",
+     "p": 0.667
+    },
+    {
+     "start": 414.76,
+     "end": 415.0,
+     "word": " ela",
+     "p": 0.995
+    },
+    {
+     "start": 415.0,
+     "end": 415.22,
+     "word": " bem",
+     "p": 1.0
+    },
+    {
+     "start": 415.22,
+     "end": 415.54,
+     "word": " simples.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 415.54,
+   "end": 424.38,
+   "text": "Então vai separar um pouquinho, mas é só a gente agitar esse óleo antes de usar e pronto, tá feito.",
+   "words": [
+    {
+     "start": 415.54,
+     "end": 415.96,
+     "word": " Então",
+     "p": 0.531
+    },
+    {
+     "start": 415.96,
+     "end": 416.46,
+     "word": " vai",
+     "p": 0.899
+    },
+    {
+     "start": 416.46,
+     "end": 417.0,
+     "word": " separar",
+     "p": 0.997
+    },
+    {
+     "start": 417.0,
+     "end": 417.04,
+     "word": " um",
+     "p": 0.998
+    },
+    {
+     "start": 417.04,
+     "end": 417.36,
+     "word": " pouquinho,",
+     "p": 0.993
+    },
+    {
+     "start": 417.64,
+     "end": 418.52,
+     "word": " mas",
+     "p": 0.987
+    },
+    {
+     "start": 418.52,
+     "end": 419.4,
+     "word": " é",
+     "p": 0.973
+    },
+    {
+     "start": 419.4,
+     "end": 419.62,
+     "word": " só",
+     "p": 0.999
+    },
+    {
+     "start": 419.62,
+     "end": 419.74,
+     "word": " a",
+     "p": 0.853
+    },
+    {
+     "start": 419.74,
+     "end": 420.04,
+     "word": " gente",
+     "p": 0.996
+    },
+    {
+     "start": 420.04,
+     "end": 420.96,
+     "word": " agitar",
+     "p": 0.999
+    },
+    {
+     "start": 420.96,
+     "end": 421.3,
+     "word": " esse",
+     "p": 0.991
+    },
+    {
+     "start": 421.3,
+     "end": 421.7,
+     "word": " óleo",
+     "p": 0.999
+    },
+    {
+     "start": 421.7,
+     "end": 421.94,
+     "word": " antes",
+     "p": 0.999
+    },
+    {
+     "start": 421.94,
+     "end": 422.22,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 422.22,
+     "end": 422.52,
+     "word": " usar",
+     "p": 0.999
+    },
+    {
+     "start": 422.52,
+     "end": 422.92,
+     "word": " e",
+     "p": 0.803
+    },
+    {
+     "start": 422.92,
+     "end": 423.7,
+     "word": " pronto,",
+     "p": 0.984
+    },
+    {
+     "start": 423.94,
+     "end": 424.04,
+     "word": " tá",
+     "p": 0.855
+    },
+    {
+     "start": 424.04,
+     "end": 424.38,
+     "word": " feito.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 424.66,
+   "end": 426.72,
+   "text": "Só isso, muito fácil, né?",
+   "words": [
+    {
+     "start": 424.66,
+     "end": 425.14,
+     "word": " Só",
+     "p": 0.999
+    },
+    {
+     "start": 425.14,
+     "end": 425.4,
+     "word": " isso,",
+     "p": 0.999
+    },
+    {
+     "start": 425.7,
+     "end": 426.04,
+     "word": " muito",
+     "p": 0.999
+    },
+    {
+     "start": 426.04,
+     "end": 426.5,
+     "word": " fácil,",
+     "p": 1.0
+    },
+    {
+     "start": 426.56,
+     "end": 426.72,
+     "word": " né?",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 426.8,
+   "end": 431.36,
+   "text": "E aí eu vou usar o meu punhozinho, senão seria impossível de fazer isso.",
+   "words": [
+    {
+     "start": 426.8,
+     "end": 427.04,
+     "word": " E",
+     "p": 0.998
+    },
+    {
+     "start": 427.04,
+     "end": 427.22,
+     "word": " aí",
+     "p": 0.997
+    },
+    {
+     "start": 427.22,
+     "end": 427.32,
+     "word": " eu",
+     "p": 0.999
+    },
+    {
+     "start": 427.32,
+     "end": 427.5,
+     "word": " vou",
+     "p": 1.0
+    },
+    {
+     "start": 427.5,
+     "end": 427.8,
+     "word": " usar",
+     "p": 1.0
+    },
+    {
+     "start": 427.8,
+     "end": 427.98,
+     "word": " o",
+     "p": 0.999
+    },
+    {
+     "start": 427.98,
+     "end": 428.22,
+     "word": " meu",
+     "p": 0.999
+    },
+    {
+     "start": 428.22,
+     "end": 429.38,
+     "word": " punhozinho,",
+     "p": 0.879
+    },
+    {
+     "start": 429.48,
+     "end": 429.74,
+     "word": " senão",
+     "p": 0.958
+    },
+    {
+     "start": 429.74,
+     "end": 430.0,
+     "word": " seria",
+     "p": 1.0
+    },
+    {
+     "start": 430.0,
+     "end": 430.66,
+     "word": " impossível",
+     "p": 1.0
+    },
+    {
+     "start": 430.66,
+     "end": 430.82,
+     "word": " de",
+     "p": 0.996
+    },
+    {
+     "start": 430.82,
+     "end": 431.02,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 431.02,
+     "end": 431.36,
+     "word": " isso.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 435.42,
+   "end": 435.98,
+   "text": "Pra...",
+   "words": [
+    {
+     "start": 435.42,
+     "end": 435.98,
+     "word": " Pra...",
+     "p": 0.838
+    }
+   ]
+  },
+  {
+   "start": 444.4,
+   "end": 445.32,
+   "text": "Raspa bem",
+   "words": [
+    {
+     "start": 444.4,
+     "end": 445.08,
+     "word": " Raspa",
+     "p": 0.951
+    },
+    {
+     "start": 445.08,
+     "end": 445.32,
+     "word": " bem",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 445.32,
+   "end": 448.64,
+   "text": "Que a gente quer aproveitar o máximo",
+   "words": [
+    {
+     "start": 445.32,
+     "end": 446.58,
+     "word": " Que",
+     "p": 0.005
+    },
+    {
+     "start": 446.58,
+     "end": 447.12,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 447.12,
+     "end": 447.24,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 447.24,
+     "end": 447.52,
+     "word": " quer",
+     "p": 0.997
+    },
+    {
+     "start": 447.52,
+     "end": 448.14,
+     "word": " aproveitar",
+     "p": 0.967
+    },
+    {
+     "start": 448.14,
+     "end": 448.32,
+     "word": " o",
+     "p": 0.693
+    },
+    {
+     "start": 448.32,
+     "end": 448.64,
+     "word": " máximo",
+     "p": 0.988
+    }
+   ]
+  },
+  {
+   "start": 448.64,
+   "end": 449.74,
+   "text": "Tudo aqui",
+   "words": [
+    {
+     "start": 448.64,
+     "end": 449.26,
+     "word": " Tudo",
+     "p": 0.271
+    },
+    {
+     "start": 449.26,
+     "end": 449.74,
+     "word": " aqui",
+     "p": 0.997
+    }
+   ]
+  },
+  {
+   "start": 452.7,
+   "end": 454.32,
+   "text": "Uma pequena cagadinha",
+   "words": [
+    {
+     "start": 452.7,
+     "end": 453.38,
+     "word": " Uma",
+     "p": 0.831
+    },
+    {
+     "start": 453.38,
+     "end": 453.8,
+     "word": " pequena",
+     "p": 0.999
+    },
+    {
+     "start": 453.8,
+     "end": 454.32,
+     "word": " cagadinha",
+     "p": 0.995
+    }
+   ]
+  },
+  {
+   "start": 454.32,
+   "end": 455.08,
+   "text": "Sempre normal",
+   "words": [
+    {
+     "start": 454.32,
+     "end": 454.58,
+     "word": " Sempre",
+     "p": 0.163
+    },
+    {
+     "start": 454.58,
+     "end": 455.08,
+     "word": " normal",
+     "p": 0.992
+    }
+   ]
+  },
+  {
+   "start": 455.86,
+   "end": 457.4,
+   "text": "Certinho nesse vidro",
+   "words": [
+    {
+     "start": 455.86,
+     "end": 456.54,
+     "word": " Certinho",
+     "p": 0.904
+    },
+    {
+     "start": 456.54,
+     "end": 456.82,
+     "word": " nesse",
+     "p": 0.958
+    },
+    {
+     "start": 456.82,
+     "end": 457.4,
+     "word": " vidro",
+     "p": 0.993
+    }
+   ]
+  },
+  {
+   "start": 457.4,
+   "end": 458.28,
+   "text": "Maravilhoso",
+   "words": [
+    {
+     "start": 457.4,
+     "end": 458.28,
+     "word": " Maravilhoso",
+     "p": 0.923
+    }
+   ]
+  },
+  {
+   "start": 458.28,
+   "end": 462.54,
+   "text": "Então aqui a gente tem o nosso óleo corporal iluminador",
+   "words": [
+    {
+     "start": 458.28,
+     "end": 459.4,
+     "word": " Então",
+     "p": 0.996
+    },
+    {
+     "start": 459.4,
+     "end": 459.76,
+     "word": " aqui",
+     "p": 0.996
+    },
+    {
+     "start": 459.76,
+     "end": 459.92,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 459.92,
+     "end": 460.1,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 460.1,
+     "end": 460.48,
+     "word": " tem",
+     "p": 1.0
+    },
+    {
+     "start": 460.48,
+     "end": 460.82,
+     "word": " o",
+     "p": 0.642
+    },
+    {
+     "start": 460.82,
+     "end": 461.06,
+     "word": " nosso",
+     "p": 1.0
+    },
+    {
+     "start": 461.06,
+     "end": 461.46,
+     "word": " óleo",
+     "p": 0.968
+    },
+    {
+     "start": 461.46,
+     "end": 462.0,
+     "word": " corporal",
+     "p": 0.974
+    },
+    {
+     "start": 462.0,
+     "end": 462.54,
+     "word": " iluminador",
+     "p": 0.776
+    }
+   ]
+  },
+  {
+   "start": 462.54,
+   "end": 463.34,
+   "text": "Ficou incrível",
+   "words": [
+    {
+     "start": 462.54,
+     "end": 462.88,
+     "word": " Ficou",
+     "p": 0.997
+    },
+    {
+     "start": 462.88,
+     "end": 463.34,
+     "word": " incrível",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 463.34,
+   "end": 465.72,
+   "text": "Depois eu vou mostrar pra vocês o efeito na pele",
+   "words": [
+    {
+     "start": 463.34,
+     "end": 463.6,
+     "word": " Depois",
+     "p": 0.937
+    },
+    {
+     "start": 463.6,
+     "end": 463.8,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 463.8,
+     "end": 463.9,
+     "word": " vou",
+     "p": 1.0
+    },
+    {
+     "start": 463.9,
+     "end": 464.24,
+     "word": " mostrar",
+     "p": 1.0
+    },
+    {
+     "start": 464.24,
+     "end": 464.44,
+     "word": " pra",
+     "p": 0.813
+    },
+    {
+     "start": 464.44,
+     "end": 464.72,
+     "word": " vocês",
+     "p": 1.0
+    },
+    {
+     "start": 464.72,
+     "end": 464.92,
+     "word": " o",
+     "p": 0.956
+    },
+    {
+     "start": 464.92,
+     "end": 465.22,
+     "word": " efeito",
+     "p": 0.999
+    },
+    {
+     "start": 465.22,
+     "end": 465.42,
+     "word": " na",
+     "p": 0.998
+    },
+    {
+     "start": 465.42,
+     "end": 465.72,
+     "word": " pele",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 465.72,
+   "end": 472.02,
+   "text": "E algo opcional que você pode fazer é acrescentar óleos essenciais nessa fórmula",
+   "words": [
+    {
+     "start": 465.72,
+     "end": 466.06,
+     "word": " E",
+     "p": 0.76
+    },
+    {
+     "start": 466.06,
+     "end": 466.74,
+     "word": " algo",
+     "p": 0.974
+    },
+    {
+     "start": 466.74,
+     "end": 467.52,
+     "word": " opcional",
+     "p": 1.0
+    },
+    {
+     "start": 467.52,
+     "end": 467.78,
+     "word": " que",
+     "p": 0.996
+    },
+    {
+     "start": 467.78,
+     "end": 467.98,
+     "word": " você",
+     "p": 0.999
+    },
+    {
+     "start": 467.98,
+     "end": 468.24,
+     "word": " pode",
+     "p": 1.0
+    },
+    {
+     "start": 468.24,
+     "end": 468.62,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 468.62,
+     "end": 469.14,
+     "word": " é",
+     "p": 0.955
+    },
+    {
+     "start": 469.14,
+     "end": 469.96,
+     "word": " acrescentar",
+     "p": 1.0
+    },
+    {
+     "start": 469.96,
+     "end": 470.44,
+     "word": " óleos",
+     "p": 0.991
+    },
+    {
+     "start": 470.44,
+     "end": 471.18,
+     "word": " essenciais",
+     "p": 1.0
+    },
+    {
+     "start": 471.18,
+     "end": 471.38,
+     "word": " nessa",
+     "p": 0.994
+    },
+    {
+     "start": 471.38,
+     "end": 472.02,
+     "word": " fórmula",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 472.02,
+   "end": 479.5,
+   "text": "pra trazer um aroma, um cheirinho, um efeito terapêutico pra o seu óleo iluminador.",
+   "words": [
+    {
+     "start": 472.02,
+     "end": 472.5,
+     "word": " pra",
+     "p": 0.259
+    },
+    {
+     "start": 472.5,
+     "end": 472.92,
+     "word": " trazer",
+     "p": 0.999
+    },
+    {
+     "start": 472.92,
+     "end": 473.14,
+     "word": " um",
+     "p": 0.999
+    },
+    {
+     "start": 473.14,
+     "end": 473.44,
+     "word": " aroma,",
+     "p": 0.999
+    },
+    {
+     "start": 473.68,
+     "end": 473.78,
+     "word": " um",
+     "p": 0.999
+    },
+    {
+     "start": 473.78,
+     "end": 474.48,
+     "word": " cheirinho,",
+     "p": 1.0
+    },
+    {
+     "start": 474.56,
+     "end": 474.92,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 474.92,
+     "end": 475.6,
+     "word": " efeito",
+     "p": 1.0
+    },
+    {
+     "start": 475.6,
+     "end": 477.56,
+     "word": " terapêutico",
+     "p": 0.995
+    },
+    {
+     "start": 477.56,
+     "end": 477.96,
+     "word": " pra",
+     "p": 0.915
+    },
+    {
+     "start": 477.96,
+     "end": 478.38,
+     "word": " o",
+     "p": 0.948
+    },
+    {
+     "start": 478.38,
+     "end": 478.6,
+     "word": " seu",
+     "p": 1.0
+    },
+    {
+     "start": 478.6,
+     "end": 478.9,
+     "word": " óleo",
+     "p": 0.996
+    },
+    {
+     "start": 478.9,
+     "end": 479.5,
+     "word": " iluminador.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 479.64,
+   "end": 484.94,
+   "text": "Então pra essa fórmula eu recomendo que você use no máximo 1% de óleos essenciais.",
+   "words": [
+    {
+     "start": 479.64,
+     "end": 479.98,
+     "word": " Então",
+     "p": 0.999
+    },
+    {
+     "start": 479.98,
+     "end": 480.4,
+     "word": " pra",
+     "p": 0.499
+    },
+    {
+     "start": 480.4,
+     "end": 480.9,
+     "word": " essa",
+     "p": 0.999
+    },
+    {
+     "start": 480.9,
+     "end": 481.3,
+     "word": " fórmula",
+     "p": 0.995
+    },
+    {
+     "start": 481.3,
+     "end": 481.4,
+     "word": " eu",
+     "p": 0.92
+    },
+    {
+     "start": 481.4,
+     "end": 481.8,
+     "word": " recomendo",
+     "p": 1.0
+    },
+    {
+     "start": 481.8,
+     "end": 481.94,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 481.94,
+     "end": 482.16,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 482.16,
+     "end": 482.44,
+     "word": " use",
+     "p": 1.0
+    },
+    {
+     "start": 482.44,
+     "end": 482.56,
+     "word": " no",
+     "p": 0.994
+    },
+    {
+     "start": 482.56,
+     "end": 482.9,
+     "word": " máximo",
+     "p": 1.0
+    },
+    {
+     "start": 482.9,
+     "end": 483.28,
+     "word": " 1",
+     "p": 0.996
+    },
+    {
+     "start": 483.28,
+     "end": 483.62,
+     "word": "%",
+     "p": 1.0
+    },
+    {
+     "start": 483.62,
+     "end": 484.08,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 484.08,
+     "end": 484.3,
+     "word": " óleos",
+     "p": 1.0
+    },
+    {
+     "start": 484.3,
+     "end": 484.94,
+     "word": " essenciais.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 485.06,
+   "end": 489.2,
+   "text": "E toma cuidado com óleos essenciais que queimam no sol,",
+   "words": [
+    {
+     "start": 485.06,
+     "end": 485.2,
+     "word": " E",
+     "p": 1.0
+    },
+    {
+     "start": 485.2,
+     "end": 485.4,
+     "word": " toma",
+     "p": 0.998
+    },
+    {
+     "start": 485.4,
+     "end": 485.92,
+     "word": " cuidado",
+     "p": 1.0
+    },
+    {
+     "start": 485.92,
+     "end": 486.5,
+     "word": " com",
+     "p": 1.0
+    },
+    {
+     "start": 486.5,
+     "end": 486.8,
+     "word": " óleos",
+     "p": 1.0
+    },
+    {
+     "start": 486.8,
+     "end": 487.54,
+     "word": " essenciais",
+     "p": 1.0
+    },
+    {
+     "start": 487.54,
+     "end": 487.98,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 487.98,
+     "end": 488.78,
+     "word": " queimam",
+     "p": 1.0
+    },
+    {
+     "start": 488.78,
+     "end": 488.94,
+     "word": " no",
+     "p": 1.0
+    },
+    {
+     "start": 488.94,
+     "end": 489.2,
+     "word": " sol,",
+     "p": 0.995
+    }
+   ]
+  },
+  {
+   "start": 489.2,
+   "end": 496.38,
+   "text": "porque provavelmente se você vai usar no carnaval, você vai sair com esse óleo na pele, no sol,",
+   "words": [
+    {
+     "start": 489.2,
+     "end": 489.46,
+     "word": " porque",
+     "p": 0.498
+    },
+    {
+     "start": 489.46,
+     "end": 490.28,
+     "word": " provavelmente",
+     "p": 0.949
+    },
+    {
+     "start": 490.28,
+     "end": 490.48,
+     "word": " se",
+     "p": 0.683
+    },
+    {
+     "start": 490.48,
+     "end": 490.62,
+     "word": " você",
+     "p": 0.999
+    },
+    {
+     "start": 490.62,
+     "end": 490.78,
+     "word": " vai",
+     "p": 0.995
+    },
+    {
+     "start": 490.78,
+     "end": 491.0,
+     "word": " usar",
+     "p": 1.0
+    },
+    {
+     "start": 491.0,
+     "end": 491.16,
+     "word": " no",
+     "p": 0.999
+    },
+    {
+     "start": 491.16,
+     "end": 491.82,
+     "word": " carnaval,",
+     "p": 0.985
+    },
+    {
+     "start": 491.82,
+     "end": 492.36,
+     "word": " você",
+     "p": 0.998
+    },
+    {
+     "start": 492.36,
+     "end": 493.48,
+     "word": " vai",
+     "p": 0.998
+    },
+    {
+     "start": 493.48,
+     "end": 494.04,
+     "word": " sair",
+     "p": 1.0
+    },
+    {
+     "start": 494.04,
+     "end": 494.4,
+     "word": " com",
+     "p": 1.0
+    },
+    {
+     "start": 494.4,
+     "end": 494.76,
+     "word": " esse",
+     "p": 0.999
+    },
+    {
+     "start": 494.76,
+     "end": 495.22,
+     "word": " óleo",
+     "p": 0.999
+    },
+    {
+     "start": 495.22,
+     "end": 495.46,
+     "word": " na",
+     "p": 0.999
+    },
+    {
+     "start": 495.46,
+     "end": 495.92,
+     "word": " pele,",
+     "p": 1.0
+    },
+    {
+     "start": 495.92,
+     "end": 496.04,
+     "word": " no",
+     "p": 1.0
+    },
+    {
+     "start": 496.04,
+     "end": 496.38,
+     "word": " sol,",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 496.52,
+   "end": 503.58,
+   "text": "então evita usar qualquer tipo de óleo cítrico, como por exemplo a laranja, a tangerina, o limão.",
+   "words": [
+    {
+     "start": 496.52,
+     "end": 496.8,
+     "word": " então",
+     "p": 0.999
+    },
+    {
+     "start": 496.8,
+     "end": 497.8,
+     "word": " evita",
+     "p": 0.988
+    },
+    {
+     "start": 497.8,
+     "end": 497.94,
+     "word": " usar",
+     "p": 1.0
+    },
+    {
+     "start": 497.94,
+     "end": 498.44,
+     "word": " qualquer",
+     "p": 1.0
+    },
+    {
+     "start": 498.44,
+     "end": 499.0,
+     "word": " tipo",
+     "p": 1.0
+    },
+    {
+     "start": 499.0,
+     "end": 499.24,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 499.24,
+     "end": 499.48,
+     "word": " óleo",
+     "p": 1.0
+    },
+    {
+     "start": 499.48,
+     "end": 500.18,
+     "word": " cítrico,",
+     "p": 1.0
+    },
+    {
+     "start": 500.34,
+     "end": 500.64,
+     "word": " como",
+     "p": 1.0
+    },
+    {
+     "start": 500.64,
+     "end": 500.82,
+     "word": " por",
+     "p": 0.832
+    },
+    {
+     "start": 500.82,
+     "end": 501.2,
+     "word": " exemplo",
+     "p": 1.0
+    },
+    {
+     "start": 501.2,
+     "end": 501.48,
+     "word": " a",
+     "p": 0.85
+    },
+    {
+     "start": 501.48,
+     "end": 502.12,
+     "word": " laranja,",
+     "p": 1.0
+    },
+    {
+     "start": 502.12,
+     "end": 502.36,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 502.36,
+     "end": 503.04,
+     "word": " tangerina,",
+     "p": 0.995
+    },
+    {
+     "start": 503.04,
+     "end": 503.16,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 503.16,
+     "end": 503.58,
+     "word": " limão.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 503.68,
+   "end": 508.9,
+   "text": "Se você ainda não tem experiência usando óleos essenciais, dá uma boa pesquisada antes,",
+   "words": [
+    {
+     "start": 503.68,
+     "end": 503.92,
+     "word": " Se",
+     "p": 1.0
+    },
+    {
+     "start": 503.92,
+     "end": 504.12,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 504.12,
+     "end": 504.36,
+     "word": " ainda",
+     "p": 1.0
+    },
+    {
+     "start": 504.36,
+     "end": 504.56,
+     "word": " não",
+     "p": 1.0
+    },
+    {
+     "start": 504.56,
+     "end": 504.74,
+     "word": " tem",
+     "p": 0.369
+    },
+    {
+     "start": 504.74,
+     "end": 505.26,
+     "word": " experiência",
+     "p": 1.0
+    },
+    {
+     "start": 505.26,
+     "end": 505.82,
+     "word": " usando",
+     "p": 1.0
+    },
+    {
+     "start": 505.82,
+     "end": 506.34,
+     "word": " óleos",
+     "p": 0.996
+    },
+    {
+     "start": 506.34,
+     "end": 507.2,
+     "word": " essenciais,",
+     "p": 1.0
+    },
+    {
+     "start": 507.34,
+     "end": 507.5,
+     "word": " dá",
+     "p": 1.0
+    },
+    {
+     "start": 507.5,
+     "end": 507.68,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 507.68,
+     "end": 507.94,
+     "word": " boa",
+     "p": 1.0
+    },
+    {
+     "start": 507.94,
+     "end": 508.54,
+     "word": " pesquisada",
+     "p": 1.0
+    },
+    {
+     "start": 508.54,
+     "end": 508.9,
+     "word": " antes,",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 509.08,
+   "end": 512.82,
+   "text": "e se quiser, se tiver qualquer dúvida, me pergunta aqui nos comentários, beleza?",
+   "words": [
+    {
+     "start": 509.08,
+     "end": 509.26,
+     "word": " e",
+     "p": 1.0
+    },
+    {
+     "start": 509.26,
+     "end": 509.34,
+     "word": " se",
+     "p": 1.0
+    },
+    {
+     "start": 509.34,
+     "end": 509.78,
+     "word": " quiser,",
+     "p": 0.999
+    },
+    {
+     "start": 509.82,
+     "end": 509.98,
+     "word": " se",
+     "p": 1.0
+    },
+    {
+     "start": 509.98,
+     "end": 510.22,
+     "word": " tiver",
+     "p": 1.0
+    },
+    {
+     "start": 510.22,
+     "end": 510.5,
+     "word": " qualquer",
+     "p": 1.0
+    },
+    {
+     "start": 510.5,
+     "end": 511.06,
+     "word": " dúvida,",
+     "p": 1.0
+    },
+    {
+     "start": 511.06,
+     "end": 511.18,
+     "word": " me",
+     "p": 1.0
+    },
+    {
+     "start": 511.18,
+     "end": 511.56,
+     "word": " pergunta",
+     "p": 0.986
+    },
+    {
+     "start": 511.56,
+     "end": 511.78,
+     "word": " aqui",
+     "p": 1.0
+    },
+    {
+     "start": 511.78,
+     "end": 511.92,
+     "word": " nos",
+     "p": 1.0
+    },
+    {
+     "start": 511.92,
+     "end": 512.36,
+     "word": " comentários,",
+     "p": 1.0
+    },
+    {
+     "start": 512.6,
+     "end": 512.82,
+     "word": " beleza?",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 513.14,
+   "end": 516.34,
+   "text": "Então é isso, nosso óleo corporal tá finalizado,",
+   "words": [
+    {
+     "start": 513.14,
+     "end": 513.48,
+     "word": " Então",
+     "p": 1.0
+    },
+    {
+     "start": 513.48,
+     "end": 513.58,
+     "word": " é",
+     "p": 0.999
+    },
+    {
+     "start": 513.58,
+     "end": 513.9,
+     "word": " isso,",
+     "p": 1.0
+    },
+    {
+     "start": 514.02,
+     "end": 514.18,
+     "word": " nosso",
+     "p": 0.949
+    },
+    {
+     "start": 514.18,
+     "end": 514.84,
+     "word": " óleo",
+     "p": 0.999
+    },
+    {
+     "start": 514.84,
+     "end": 515.32,
+     "word": " corporal",
+     "p": 1.0
+    },
+    {
+     "start": 515.32,
+     "end": 515.5,
+     "word": " tá",
+     "p": 0.473
+    },
+    {
+     "start": 515.5,
+     "end": 516.34,
+     "word": " finalizado,",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 516.34,
+   "end": 522.46,
+   "text": "e lembra que você vai precisar, antes de usar, dar uma agitadinha no frasco, então também escolhe um",
+   "words": [
+    {
+     "start": 516.34,
+     "end": 516.46,
+     "word": " e",
+     "p": 0.226
+    },
+    {
+     "start": 516.46,
+     "end": 517.06,
+     "word": " lembra",
+     "p": 0.854
+    },
+    {
+     "start": 517.06,
+     "end": 517.14,
+     "word": " que",
+     "p": 0.992
+    },
+    {
+     "start": 517.14,
+     "end": 517.36,
+     "word": " você",
+     "p": 0.965
+    },
+    {
+     "start": 517.36,
+     "end": 517.52,
+     "word": " vai",
+     "p": 0.994
+    },
+    {
+     "start": 517.52,
+     "end": 518.18,
+     "word": " precisar,",
+     "p": 0.997
+    },
+    {
+     "start": 518.2,
+     "end": 518.56,
+     "word": " antes",
+     "p": 0.998
+    },
+    {
+     "start": 518.56,
+     "end": 518.7,
+     "word": " de",
+     "p": 0.995
+    },
+    {
+     "start": 518.7,
+     "end": 518.96,
+     "word": " usar,",
+     "p": 0.994
+    },
+    {
+     "start": 519.06,
+     "end": 519.22,
+     "word": " dar",
+     "p": 0.914
+    },
+    {
+     "start": 519.22,
+     "end": 519.4,
+     "word": " uma",
+     "p": 0.995
+    },
+    {
+     "start": 519.4,
+     "end": 520.16,
+     "word": " agitadinha",
+     "p": 0.989
+    },
+    {
+     "start": 520.16,
+     "end": 520.32,
+     "word": " no",
+     "p": 0.998
+    },
+    {
+     "start": 520.32,
+     "end": 520.88,
+     "word": " frasco,",
+     "p": 0.997
+    },
+    {
+     "start": 520.94,
+     "end": 521.44,
+     "word": " então",
+     "p": 0.986
+    },
+    {
+     "start": 521.44,
+     "end": 521.72,
+     "word": " também",
+     "p": 0.887
+    },
+    {
+     "start": 521.72,
+     "end": 522.36,
+     "word": " escolhe",
+     "p": 0.979
+    },
+    {
+     "start": 522.36,
+     "end": 522.46,
+     "word": " um",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 522.46,
+   "end": 531.64,
+   "text": "vidro que facilite isso, que seja fácil de sacudir. Aqui está. Voltando aqui no dia seguinte para",
+   "words": [
+    {
+     "start": 522.46,
+     "end": 522.96,
+     "word": " vidro",
+     "p": 0.999
+    },
+    {
+     "start": 522.96,
+     "end": 523.18,
+     "word": " que",
+     "p": 0.997
+    },
+    {
+     "start": 523.18,
+     "end": 524.62,
+     "word": " facilite",
+     "p": 0.979
+    },
+    {
+     "start": 524.62,
+     "end": 525.0,
+     "word": " isso,",
+     "p": 0.994
+    },
+    {
+     "start": 525.1,
+     "end": 525.34,
+     "word": " que",
+     "p": 0.518
+    },
+    {
+     "start": 525.34,
+     "end": 525.56,
+     "word": " seja",
+     "p": 0.994
+    },
+    {
+     "start": 525.56,
+     "end": 525.9,
+     "word": " fácil",
+     "p": 0.996
+    },
+    {
+     "start": 525.9,
+     "end": 526.3,
+     "word": " de",
+     "p": 0.998
+    },
+    {
+     "start": 526.3,
+     "end": 527.12,
+     "word": " sacudir.",
+     "p": 0.991
+    },
+    {
+     "start": 527.6,
+     "end": 528.08,
+     "word": " Aqui",
+     "p": 0.98
+    },
+    {
+     "start": 528.08,
+     "end": 528.4,
+     "word": " está.",
+     "p": 0.998
+    },
+    {
+     "start": 529.56,
+     "end": 530.04,
+     "word": " Voltando",
+     "p": 0.997
+    },
+    {
+     "start": 530.04,
+     "end": 530.24,
+     "word": " aqui",
+     "p": 0.995
+    },
+    {
+     "start": 530.24,
+     "end": 530.44,
+     "word": " no",
+     "p": 0.989
+    },
+    {
+     "start": 530.44,
+     "end": 530.62,
+     "word": " dia",
+     "p": 0.999
+    },
+    {
+     "start": 530.62,
+     "end": 531.02,
+     "word": " seguinte",
+     "p": 0.999
+    },
+    {
+     "start": 531.02,
+     "end": 531.64,
+     "word": " para",
+     "p": 0.215
+    }
+   ]
+  },
+  {
+   "start": 531.64,
+   "end": 538.36,
+   "text": "mostrar para vocês como que ficou o nosso iluminador corporal. Vocês estão vendo que ele",
+   "words": [
+    {
+     "start": 531.64,
+     "end": 532.12,
+     "word": " mostrar",
+     "p": 0.999
+    },
+    {
+     "start": 532.12,
+     "end": 532.3,
+     "word": " para",
+     "p": 0.955
+    },
+    {
+     "start": 532.3,
+     "end": 532.62,
+     "word": " vocês",
+     "p": 0.995
+    },
+    {
+     "start": 532.62,
+     "end": 533.34,
+     "word": " como",
+     "p": 0.994
+    },
+    {
+     "start": 533.34,
+     "end": 533.54,
+     "word": " que",
+     "p": 0.772
+    },
+    {
+     "start": 533.54,
+     "end": 533.94,
+     "word": " ficou",
+     "p": 0.999
+    },
+    {
+     "start": 533.94,
+     "end": 534.56,
+     "word": " o",
+     "p": 0.996
+    },
+    {
+     "start": 534.56,
+     "end": 534.84,
+     "word": " nosso",
+     "p": 0.999
+    },
+    {
+     "start": 534.84,
+     "end": 536.56,
+     "word": " iluminador",
+     "p": 0.994
+    },
+    {
+     "start": 536.56,
+     "end": 537.26,
+     "word": " corporal.",
+     "p": 0.999
+    },
+    {
+     "start": 537.44,
+     "end": 537.66,
+     "word": " Vocês",
+     "p": 0.964
+    },
+    {
+     "start": 537.66,
+     "end": 537.86,
+     "word": " estão",
+     "p": 0.994
+    },
+    {
+     "start": 537.86,
+     "end": 538.02,
+     "word": " vendo",
+     "p": 0.999
+    },
+    {
+     "start": 538.02,
+     "end": 538.22,
+     "word": " que",
+     "p": 0.995
+    },
+    {
+     "start": 538.22,
+     "end": 538.36,
+     "word": " ele",
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "start": 538.36,
+   "end": 542.26,
+   "text": "de fato separa um pouco, mas é muito tranquilo",
+   "words": [
+    {
+     "start": 538.36,
+     "end": 538.44,
+     "word": " de",
+     "p": 0.461
+    },
+    {
+     "start": 538.44,
+     "end": 538.84,
+     "word": " fato",
+     "p": 0.999
+    },
+    {
+     "start": 538.84,
+     "end": 539.62,
+     "word": " separa",
+     "p": 0.974
+    },
+    {
+     "start": 539.62,
+     "end": 539.64,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 539.64,
+     "end": 539.94,
+     "word": " pouco,",
+     "p": 1.0
+    },
+    {
+     "start": 540.22,
+     "end": 540.72,
+     "word": " mas",
+     "p": 0.999
+    },
+    {
+     "start": 540.72,
+     "end": 541.22,
+     "word": " é",
+     "p": 0.994
+    },
+    {
+     "start": 541.22,
+     "end": 541.5,
+     "word": " muito",
+     "p": 1.0
+    },
+    {
+     "start": 541.5,
+     "end": 542.26,
+     "word": " tranquilo",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 542.26,
+   "end": 546.24,
+   "text": "de, inclusive lindo, de chacoalhar",
+   "words": [
+    {
+     "start": 542.26,
+     "end": 542.48,
+     "word": " de,",
+     "p": 0.552
+    },
+    {
+     "start": 542.54,
+     "end": 542.94,
+     "word": " inclusive",
+     "p": 0.999
+    },
+    {
+     "start": 542.94,
+     "end": 543.36,
+     "word": " lindo,",
+     "p": 0.706
+    },
+    {
+     "start": 543.66,
+     "end": 544.64,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 544.64,
+     "end": 546.24,
+     "word": " chacoalhar",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 546.24,
+   "end": 548.78,
+   "text": "e rapidamente ele já volta.",
+   "words": [
+    {
+     "start": 546.24,
+     "end": 546.58,
+     "word": " e",
+     "p": 0.925
+    },
+    {
+     "start": 546.58,
+     "end": 547.48,
+     "word": " rapidamente",
+     "p": 0.997
+    },
+    {
+     "start": 547.48,
+     "end": 547.7,
+     "word": " ele",
+     "p": 0.999
+    },
+    {
+     "start": 547.7,
+     "end": 548.0,
+     "word": " já",
+     "p": 1.0
+    },
+    {
+     "start": 548.0,
+     "end": 548.78,
+     "word": " volta.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 554.5,
+   "end": 558.28,
+   "text": "Lindo o divo, perfeito, lindíssimo. Vou mostrar",
+   "words": [
+    {
+     "start": 554.5,
+     "end": 555.1,
+     "word": " Lindo",
+     "p": 0.991
+    },
+    {
+     "start": 555.1,
+     "end": 555.16,
+     "word": " o",
+     "p": 0.489
+    },
+    {
+     "start": 555.16,
+     "end": 555.56,
+     "word": " divo,",
+     "p": 0.851
+    },
+    {
+     "start": 555.6,
+     "end": 556.4,
+     "word": " perfeito,",
+     "p": 1.0
+    },
+    {
+     "start": 556.48,
+     "end": 557.4,
+     "word": " lindíssimo.",
+     "p": 1.0
+    },
+    {
+     "start": 557.58,
+     "end": 557.96,
+     "word": " Vou",
+     "p": 1.0
+    },
+    {
+     "start": 557.96,
+     "end": 558.28,
+     "word": " mostrar",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 558.28,
+   "end": 562.38,
+   "text": "também o outro que é o prateado que eu fiz. Vou mostrar o efeito",
+   "words": [
+    {
+     "start": 558.28,
+     "end": 558.7,
+     "word": " também",
+     "p": 0.999
+    },
+    {
+     "start": 558.7,
+     "end": 559.1,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 559.1,
+     "end": 559.44,
+     "word": " outro",
+     "p": 1.0
+    },
+    {
+     "start": 559.44,
+     "end": 559.6,
+     "word": " que",
+     "p": 0.699
+    },
+    {
+     "start": 559.6,
+     "end": 559.72,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 559.72,
+     "end": 559.84,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 559.84,
+     "end": 560.5,
+     "word": " prateado",
+     "p": 0.998
+    },
+    {
+     "start": 560.5,
+     "end": 560.74,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 560.74,
+     "end": 560.88,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 560.88,
+     "end": 561.12,
+     "word": " fiz.",
+     "p": 1.0
+    },
+    {
+     "start": 561.26,
+     "end": 561.44,
+     "word": " Vou",
+     "p": 1.0
+    },
+    {
+     "start": 561.44,
+     "end": 561.78,
+     "word": " mostrar",
+     "p": 1.0
+    },
+    {
+     "start": 561.78,
+     "end": 561.96,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 561.96,
+     "end": 562.38,
+     "word": " efeito",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 562.38,
+   "end": 566.36,
+   "text": "um pouquinho dos dois na pele. Vamos ver aqui se eu consigo mostrar",
+   "words": [
+    {
+     "start": 562.38,
+     "end": 562.58,
+     "word": " um",
+     "p": 0.994
+    },
+    {
+     "start": 562.58,
+     "end": 562.84,
+     "word": " pouquinho",
+     "p": 0.999
+    },
+    {
+     "start": 562.84,
+     "end": 563.12,
+     "word": " dos",
+     "p": 1.0
+    },
+    {
+     "start": 563.12,
+     "end": 563.36,
+     "word": " dois",
+     "p": 1.0
+    },
+    {
+     "start": 563.36,
+     "end": 563.58,
+     "word": " na",
+     "p": 1.0
+    },
+    {
+     "start": 563.58,
+     "end": 563.9,
+     "word": " pele.",
+     "p": 1.0
+    },
+    {
+     "start": 564.4,
+     "end": 565.0,
+     "word": " Vamos",
+     "p": 0.999
+    },
+    {
+     "start": 565.0,
+     "end": 565.26,
+     "word": " ver",
+     "p": 1.0
+    },
+    {
+     "start": 565.26,
+     "end": 565.42,
+     "word": " aqui",
+     "p": 0.998
+    },
+    {
+     "start": 565.42,
+     "end": 565.56,
+     "word": " se",
+     "p": 0.999
+    },
+    {
+     "start": 565.56,
+     "end": 565.62,
+     "word": " eu",
+     "p": 0.999
+    },
+    {
+     "start": 565.62,
+     "end": 565.88,
+     "word": " consigo",
+     "p": 1.0
+    },
+    {
+     "start": 565.88,
+     "end": 566.36,
+     "word": " mostrar",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 566.36,
+   "end": 570.56,
+   "text": "Vou mostrar pra vocês na câmera o efeito que fica na pele, é super bonito.",
+   "words": [
+    {
+     "start": 566.36,
+     "end": 566.5,
+     "word": " Vou",
+     "p": 0.236
+    },
+    {
+     "start": 566.5,
+     "end": 566.5,
+     "word": " mostrar",
+     "p": 0.988
+    },
+    {
+     "start": 566.5,
+     "end": 566.62,
+     "word": " pra",
+     "p": 0.455
+    },
+    {
+     "start": 566.62,
+     "end": 566.92,
+     "word": " vocês",
+     "p": 0.979
+    },
+    {
+     "start": 566.92,
+     "end": 567.18,
+     "word": " na",
+     "p": 0.963
+    },
+    {
+     "start": 567.18,
+     "end": 567.66,
+     "word": " câmera",
+     "p": 0.984
+    },
+    {
+     "start": 567.66,
+     "end": 568.1,
+     "word": " o",
+     "p": 0.845
+    },
+    {
+     "start": 568.1,
+     "end": 568.52,
+     "word": " efeito",
+     "p": 0.994
+    },
+    {
+     "start": 568.52,
+     "end": 568.68,
+     "word": " que",
+     "p": 0.982
+    },
+    {
+     "start": 568.68,
+     "end": 568.96,
+     "word": " fica",
+     "p": 0.989
+    },
+    {
+     "start": 568.96,
+     "end": 569.18,
+     "word": " na",
+     "p": 0.994
+    },
+    {
+     "start": 569.18,
+     "end": 569.44,
+     "word": " pele,",
+     "p": 0.998
+    },
+    {
+     "start": 569.66,
+     "end": 569.76,
+     "word": " é",
+     "p": 0.938
+    },
+    {
+     "start": 569.76,
+     "end": 570.08,
+     "word": " super",
+     "p": 0.988
+    },
+    {
+     "start": 570.08,
+     "end": 570.56,
+     "word": " bonito.",
+     "p": 0.972
+    }
+   ]
+  },
+  {
+   "start": 586.74,
+   "end": 591.54,
+   "text": "Se eu quiser eu posso ir construindo esse brilho em camadas.",
+   "words": [
+    {
+     "start": 586.74,
+     "end": 587.3,
+     "word": " Se",
+     "p": 0.905
+    },
+    {
+     "start": 587.3,
+     "end": 587.48,
+     "word": " eu",
+     "p": 0.974
+    },
+    {
+     "start": 587.48,
+     "end": 587.74,
+     "word": " quiser",
+     "p": 0.998
+    },
+    {
+     "start": 587.74,
+     "end": 587.92,
+     "word": " eu",
+     "p": 0.686
+    },
+    {
+     "start": 587.92,
+     "end": 588.16,
+     "word": " posso",
+     "p": 0.996
+    },
+    {
+     "start": 588.16,
+     "end": 588.56,
+     "word": " ir",
+     "p": 0.993
+    },
+    {
+     "start": 588.56,
+     "end": 589.88,
+     "word": " construindo",
+     "p": 0.978
+    },
+    {
+     "start": 589.88,
+     "end": 590.16,
+     "word": " esse",
+     "p": 0.983
+    },
+    {
+     "start": 590.16,
+     "end": 590.72,
+     "word": " brilho",
+     "p": 0.999
+    },
+    {
+     "start": 590.72,
+     "end": 590.82,
+     "word": " em",
+     "p": 0.994
+    },
+    {
+     "start": 590.82,
+     "end": 591.54,
+     "word": " camadas.",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 591.54,
+   "end": 592.8,
+   "text": "o dourado",
+   "words": [
+    {
+     "start": 591.54,
+     "end": 592.0,
+     "word": " o",
+     "p": 0.308
+    },
+    {
+     "start": 592.0,
+     "end": 592.8,
+     "word": " dourado",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 592.8,
+   "end": 595.26,
+   "text": "ele dá um efeito bem dourado",
+   "words": [
+    {
+     "start": 592.8,
+     "end": 593.4,
+     "word": " ele",
+     "p": 0.091
+    },
+    {
+     "start": 593.4,
+     "end": 593.66,
+     "word": " dá",
+     "p": 0.989
+    },
+    {
+     "start": 593.66,
+     "end": 593.8,
+     "word": " um",
+     "p": 0.999
+    },
+    {
+     "start": 593.8,
+     "end": 594.1,
+     "word": " efeito",
+     "p": 0.903
+    },
+    {
+     "start": 594.1,
+     "end": 594.56,
+     "word": " bem",
+     "p": 0.976
+    },
+    {
+     "start": 594.56,
+     "end": 595.26,
+     "word": " dourado",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 595.26,
+   "end": 597.34,
+   "text": "na pele, além de tudo",
+   "words": [
+    {
+     "start": 595.26,
+     "end": 595.62,
+     "word": " na",
+     "p": 0.787
+    },
+    {
+     "start": 595.62,
+     "end": 596.12,
+     "word": " pele,",
+     "p": 0.999
+    },
+    {
+     "start": 596.38,
+     "end": 596.8,
+     "word": " além",
+     "p": 0.998
+    },
+    {
+     "start": 596.8,
+     "end": 597.08,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 597.08,
+     "end": 597.34,
+     "word": " tudo",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 597.34,
+   "end": 599.26,
+   "text": "parece até um pouquinho",
+   "words": [
+    {
+     "start": 597.34,
+     "end": 597.9,
+     "word": " parece",
+     "p": 0.981
+    },
+    {
+     "start": 597.9,
+     "end": 598.8,
+     "word": " até",
+     "p": 0.986
+    },
+    {
+     "start": 598.8,
+     "end": 599.0,
+     "word": " um",
+     "p": 0.999
+    },
+    {
+     "start": 599.0,
+     "end": 599.26,
+     "word": " pouquinho",
+     "p": 0.973
+    }
+   ]
+  },
+  {
+   "start": 599.26,
+   "end": 601.12,
+   "text": "bronzeado, acho que talvez",
+   "words": [
+    {
+     "start": 599.26,
+     "end": 600.16,
+     "word": " bronzeado,",
+     "p": 0.888
+    },
+    {
+     "start": 600.34,
+     "end": 600.54,
+     "word": " acho",
+     "p": 0.835
+    },
+    {
+     "start": 600.54,
+     "end": 600.68,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 600.68,
+     "end": 601.12,
+     "word": " talvez",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 601.12,
+   "end": 603.02,
+   "text": "dá pra ver aqui na minha mão",
+   "words": [
+    {
+     "start": 601.12,
+     "end": 601.32,
+     "word": " dá",
+     "p": 0.802
+    },
+    {
+     "start": 601.32,
+     "end": 601.52,
+     "word": " pra",
+     "p": 0.823
+    },
+    {
+     "start": 601.52,
+     "end": 601.78,
+     "word": " ver",
+     "p": 1.0
+    },
+    {
+     "start": 601.78,
+     "end": 602.4,
+     "word": " aqui",
+     "p": 0.997
+    },
+    {
+     "start": 602.4,
+     "end": 602.58,
+     "word": " na",
+     "p": 1.0
+    },
+    {
+     "start": 602.58,
+     "end": 602.76,
+     "word": " minha",
+     "p": 1.0
+    },
+    {
+     "start": 602.76,
+     "end": 603.02,
+     "word": " mão",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 603.02,
+   "end": 606.76,
+   "text": "na mão tá dando pra ver melhor",
+   "words": [
+    {
+     "start": 603.02,
+     "end": 603.84,
+     "word": " na",
+     "p": 0.768
+    },
+    {
+     "start": 603.84,
+     "end": 605.72,
+     "word": " mão",
+     "p": 0.999
+    },
+    {
+     "start": 605.72,
+     "end": 605.9,
+     "word": " tá",
+     "p": 0.886
+    },
+    {
+     "start": 605.9,
+     "end": 606.06,
+     "word": " dando",
+     "p": 1.0
+    },
+    {
+     "start": 606.06,
+     "end": 606.26,
+     "word": " pra",
+     "p": 1.0
+    },
+    {
+     "start": 606.26,
+     "end": 606.4,
+     "word": " ver",
+     "p": 1.0
+    },
+    {
+     "start": 606.4,
+     "end": 606.76,
+     "word": " melhor",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 606.76,
+   "end": 608.66,
+   "text": "e você pode ir construindo",
+   "words": [
+    {
+     "start": 606.76,
+     "end": 607.26,
+     "word": " e",
+     "p": 0.627
+    },
+    {
+     "start": 607.26,
+     "end": 607.46,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 607.46,
+     "end": 607.78,
+     "word": " pode",
+     "p": 1.0
+    },
+    {
+     "start": 607.78,
+     "end": 608.02,
+     "word": " ir",
+     "p": 1.0
+    },
+    {
+     "start": 608.02,
+     "end": 608.66,
+     "word": " construindo",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 608.66,
+   "end": 610.86,
+   "text": "esse brilho em camadas",
+   "words": [
+    {
+     "start": 608.66,
+     "end": 609.38,
+     "word": " esse",
+     "p": 0.999
+    },
+    {
+     "start": 609.38,
+     "end": 610.14,
+     "word": " brilho",
+     "p": 1.0
+    },
+    {
+     "start": 610.14,
+     "end": 610.28,
+     "word": " em",
+     "p": 1.0
+    },
+    {
+     "start": 610.28,
+     "end": 610.86,
+     "word": " camadas",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 610.86,
+   "end": 612.78,
+   "text": "então se você quer uma coisa",
+   "words": [
+    {
+     "start": 610.86,
+     "end": 611.38,
+     "word": " então",
+     "p": 0.978
+    },
+    {
+     "start": 611.38,
+     "end": 611.72,
+     "word": " se",
+     "p": 0.996
+    },
+    {
+     "start": 611.72,
+     "end": 611.94,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 611.94,
+     "end": 612.24,
+     "word": " quer",
+     "p": 1.0
+    },
+    {
+     "start": 612.24,
+     "end": 612.5,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 612.5,
+     "end": 612.78,
+     "word": " coisa",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 612.78,
+   "end": 614.1,
+   "text": "mais brilhante",
+   "words": [
+    {
+     "start": 612.78,
+     "end": 613.44,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 613.44,
+     "end": 614.1,
+     "word": " brilhante",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 614.1,
+   "end": 617.16,
+   "text": "com mais glitter, você pode",
+   "words": [
+    {
+     "start": 614.1,
+     "end": 614.92,
+     "word": " com",
+     "p": 0.964
+    },
+    {
+     "start": 614.92,
+     "end": 615.76,
+     "word": " mais",
+     "p": 1.0
+    },
+    {
+     "start": 615.76,
+     "end": 616.18,
+     "word": " glitter,",
+     "p": 0.994
+    },
+    {
+     "start": 616.5,
+     "end": 616.74,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 616.74,
+     "end": 617.16,
+     "word": " pode",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 617.16,
+   "end": 619.0,
+   "text": "ir adicionando camadas",
+   "words": [
+    {
+     "start": 617.16,
+     "end": 617.4,
+     "word": " ir",
+     "p": 0.983
+    },
+    {
+     "start": 617.4,
+     "end": 618.36,
+     "word": " adicionando",
+     "p": 1.0
+    },
+    {
+     "start": 618.36,
+     "end": 619.0,
+     "word": " camadas",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 619.0,
+   "end": 620.98,
+   "text": "a pele não fica oleosa",
+   "words": [
+    {
+     "start": 619.0,
+     "end": 619.16,
+     "word": " a",
+     "p": 0.877
+    },
+    {
+     "start": 619.16,
+     "end": 619.48,
+     "word": " pele",
+     "p": 1.0
+    },
+    {
+     "start": 619.48,
+     "end": 620.24,
+     "word": " não",
+     "p": 0.999
+    },
+    {
+     "start": 620.24,
+     "end": 620.54,
+     "word": " fica",
+     "p": 0.994
+    },
+    {
+     "start": 620.54,
+     "end": 620.98,
+     "word": " oleosa",
+     "p": 0.984
+    }
+   ]
+  },
+  {
+   "start": 620.98,
+   "end": 629.76,
+   "text": "fica bem gostosinha. Vou mostrar aqui o prateado também, que acho que ele consegue ser mais perolado do que a mica dourada.",
+   "words": [
+    {
+     "start": 620.98,
+     "end": 621.26,
+     "word": " fica",
+     "p": 0.232
+    },
+    {
+     "start": 621.26,
+     "end": 621.64,
+     "word": " bem",
+     "p": 0.981
+    },
+    {
+     "start": 621.64,
+     "end": 622.56,
+     "word": " gostosinha.",
+     "p": 0.93
+    },
+    {
+     "start": 622.74,
+     "end": 622.92,
+     "word": " Vou",
+     "p": 0.848
+    },
+    {
+     "start": 622.92,
+     "end": 623.26,
+     "word": " mostrar",
+     "p": 0.993
+    },
+    {
+     "start": 623.26,
+     "end": 623.46,
+     "word": " aqui",
+     "p": 0.932
+    },
+    {
+     "start": 623.46,
+     "end": 623.6,
+     "word": " o",
+     "p": 0.995
+    },
+    {
+     "start": 623.6,
+     "end": 624.18,
+     "word": " prateado",
+     "p": 0.948
+    },
+    {
+     "start": 624.18,
+     "end": 624.6,
+     "word": " também,",
+     "p": 0.934
+    },
+    {
+     "start": 624.88,
+     "end": 625.16,
+     "word": " que",
+     "p": 0.963
+    },
+    {
+     "start": 625.16,
+     "end": 625.36,
+     "word": " acho",
+     "p": 0.87
+    },
+    {
+     "start": 625.36,
+     "end": 625.5,
+     "word": " que",
+     "p": 0.998
+    },
+    {
+     "start": 625.5,
+     "end": 625.64,
+     "word": " ele",
+     "p": 0.983
+    },
+    {
+     "start": 625.64,
+     "end": 625.96,
+     "word": " consegue",
+     "p": 0.998
+    },
+    {
+     "start": 625.96,
+     "end": 626.36,
+     "word": " ser",
+     "p": 0.996
+    },
+    {
+     "start": 626.36,
+     "end": 626.94,
+     "word": " mais",
+     "p": 0.991
+    },
+    {
+     "start": 626.94,
+     "end": 627.76,
+     "word": " perolado",
+     "p": 0.971
+    },
+    {
+     "start": 627.76,
+     "end": 627.98,
+     "word": " do",
+     "p": 0.962
+    },
+    {
+     "start": 627.98,
+     "end": 628.16,
+     "word": " que",
+     "p": 0.998
+    },
+    {
+     "start": 628.16,
+     "end": 628.34,
+     "word": " a",
+     "p": 0.874
+    },
+    {
+     "start": 628.34,
+     "end": 629.12,
+     "word": " mica",
+     "p": 0.548
+    },
+    {
+     "start": 629.12,
+     "end": 629.76,
+     "word": " dourada.",
+     "p": 0.997
+    }
+   ]
+  },
+  {
+   "start": 630.06,
+   "end": 631.08,
+   "text": "Deixa eu colher bem.",
+   "words": [
+    {
+     "start": 630.06,
+     "end": 630.48,
+     "word": " Deixa",
+     "p": 0.514
+    },
+    {
+     "start": 630.48,
+     "end": 630.58,
+     "word": " eu",
+     "p": 0.797
+    },
+    {
+     "start": 630.58,
+     "end": 630.88,
+     "word": " colher",
+     "p": 0.621
+    },
+    {
+     "start": 630.88,
+     "end": 631.08,
+     "word": " bem.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 638.08,
+   "end": 642.28,
+   "text": "Olha esse efeito, que bonito. Na luz agora eu tô dando pra ver bem.",
+   "words": [
+    {
+     "start": 638.08,
+     "end": 638.64,
+     "word": " Olha",
+     "p": 0.982
+    },
+    {
+     "start": 638.64,
+     "end": 638.96,
+     "word": " esse",
+     "p": 0.961
+    },
+    {
+     "start": 638.96,
+     "end": 639.54,
+     "word": " efeito,",
+     "p": 1.0
+    },
+    {
+     "start": 639.54,
+     "end": 639.76,
+     "word": " que",
+     "p": 0.998
+    },
+    {
+     "start": 639.76,
+     "end": 640.1,
+     "word": " bonito.",
+     "p": 0.998
+    },
+    {
+     "start": 640.36,
+     "end": 640.54,
+     "word": " Na",
+     "p": 0.968
+    },
+    {
+     "start": 640.54,
+     "end": 640.86,
+     "word": " luz",
+     "p": 0.999
+    },
+    {
+     "start": 640.86,
+     "end": 641.06,
+     "word": " agora",
+     "p": 0.904
+    },
+    {
+     "start": 641.06,
+     "end": 641.28,
+     "word": " eu",
+     "p": 0.784
+    },
+    {
+     "start": 641.28,
+     "end": 641.38,
+     "word": " tô",
+     "p": 0.814
+    },
+    {
+     "start": 641.38,
+     "end": 641.58,
+     "word": " dando",
+     "p": 0.994
+    },
+    {
+     "start": 641.58,
+     "end": 641.78,
+     "word": " pra",
+     "p": 0.968
+    },
+    {
+     "start": 641.78,
+     "end": 642.02,
+     "word": " ver",
+     "p": 1.0
+    },
+    {
+     "start": 642.02,
+     "end": 642.28,
+     "word": " bem.",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 642.6,
+   "end": 649.8,
+   "text": "O prateado ele realmente ganha muito no quesito de pérolazinha, assim, brilhinho.",
+   "words": [
+    {
+     "start": 642.6,
+     "end": 643.16,
+     "word": " O",
+     "p": 0.999
+    },
+    {
+     "start": 643.16,
+     "end": 643.94,
+     "word": " prateado",
+     "p": 1.0
+    },
+    {
+     "start": 643.94,
+     "end": 644.1,
+     "word": " ele",
+     "p": 0.341
+    },
+    {
+     "start": 644.1,
+     "end": 644.42,
+     "word": " realmente",
+     "p": 0.999
+    },
+    {
+     "start": 644.42,
+     "end": 645.8,
+     "word": " ganha",
+     "p": 0.999
+    },
+    {
+     "start": 645.8,
+     "end": 646.06,
+     "word": " muito",
+     "p": 0.999
+    },
+    {
+     "start": 646.06,
+     "end": 646.34,
+     "word": " no",
+     "p": 0.999
+    },
+    {
+     "start": 646.34,
+     "end": 646.84,
+     "word": " quesito",
+     "p": 0.999
+    },
+    {
+     "start": 646.84,
+     "end": 647.3,
+     "word": " de",
+     "p": 0.826
+    },
+    {
+     "start": 647.3,
+     "end": 648.44,
+     "word": " pérolazinha,",
+     "p": 0.936
+    },
+    {
+     "start": 648.52,
+     "end": 648.76,
+     "word": " assim,",
+     "p": 0.951
+    },
+    {
+     "start": 648.82,
+     "end": 649.8,
+     "word": " brilhinho.",
+     "p": 0.996
+    }
+   ]
+  },
+  {
+   "start": 649.8,
+   "end": 651.96,
+   "text": "o dourado com essa mica",
+   "words": [
+    {
+     "start": 649.8,
+     "end": 650.2,
+     "word": " o",
+     "p": 0.29
+    },
+    {
+     "start": 650.2,
+     "end": 651.4,
+     "word": " dourado",
+     "p": 0.991
+    },
+    {
+     "start": 651.4,
+     "end": 651.54,
+     "word": " com",
+     "p": 0.929
+    },
+    {
+     "start": 651.54,
+     "end": 651.68,
+     "word": " essa",
+     "p": 0.997
+    },
+    {
+     "start": 651.68,
+     "end": 651.96,
+     "word": " mica",
+     "p": 0.916
+    }
+   ]
+  },
+  {
+   "start": 651.96,
+   "end": 653.74,
+   "text": "específica que eu usei, eu achei",
+   "words": [
+    {
+     "start": 651.96,
+     "end": 652.94,
+     "word": " específica",
+     "p": 0.97
+    },
+    {
+     "start": 652.94,
+     "end": 653.04,
+     "word": " que",
+     "p": 0.998
+    },
+    {
+     "start": 653.04,
+     "end": 653.12,
+     "word": " eu",
+     "p": 0.996
+    },
+    {
+     "start": 653.12,
+     "end": 653.42,
+     "word": " usei,",
+     "p": 0.999
+    },
+    {
+     "start": 653.44,
+     "end": 653.5,
+     "word": " eu",
+     "p": 0.996
+    },
+    {
+     "start": 653.5,
+     "end": 653.74,
+     "word": " achei",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 653.74,
+   "end": 655.56,
+   "text": "ele menos",
+   "words": [
+    {
+     "start": 653.74,
+     "end": 654.4,
+     "word": " ele",
+     "p": 0.989
+    },
+    {
+     "start": 654.4,
+     "end": 655.56,
+     "word": " menos",
+     "p": 0.997
+    }
+   ]
+  },
+  {
+   "start": 655.56,
+   "end": 658.12,
+   "text": "brilhantinho, é isso",
+   "words": [
+    {
+     "start": 655.56,
+     "end": 656.66,
+     "word": " brilhantinho,",
+     "p": 0.996
+    },
+    {
+     "start": 656.74,
+     "end": 657.78,
+     "word": " é",
+     "p": 0.995
+    },
+    {
+     "start": 657.78,
+     "end": 658.12,
+     "word": " isso",
+     "p": 0.999
+    }
+   ]
+  }
+ ]
+}

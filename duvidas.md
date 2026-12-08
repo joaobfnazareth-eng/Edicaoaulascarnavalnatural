@@ -125,3 +125,21 @@ Montagem: abertura na mesa (4643) → processo em close (4646 derretendo, 4648 p
 5. **Ação em silêncio mantida (encurtada):** derramar no pote (~8 s, final ~6:58), aplicar a sombra no olho (~6 s) e esfumar (~5 s), aplicar a perolada na bochecha (~5 s) e passar por cima do azul (~5 s). O resto das esperas foi cortado.
 6. Ela sai do quadro duas vezes na abertura (bruto 1:54 e 6:09, para buscar coisas). Cortei esses momentos.
 7. Rotação: na mesa, 0,7° (outro dia de gravação, medido de novo). Nos closes e na selfie, sem rotação.
+
+## M2-09 Gloss (brutos IMG_4655, 4656, 4657, 4658, 4659, 4660, 4662, 4663, 4664, 4669 + início da 4667 → final ~15:18)
+
+Montagem: apresentação dos ingredientes na mesa (4655) → utensílios e embalagem (4656, 4657) → pesagem (4658) → banho-maria e pigmento (4659, 4660, 4662) → seringa e envase (4663) → textura de perto (4664, 4669) → complemento sobre óleos essenciais (4667, 1:09–2:26). Legenda pequena só no processo, sem rosto (final 4:35–12:48).
+
+1. **Complemento do 4667** (óleos essenciais opcionais, até 1%, cuidado com cítricos no sol) foi colocado **no fim da aula** (final ~14:18). → Prefere em outro lugar (ex.: logo depois do envase)?
+2. **IMG_4661 não entrou:** é a mesma fala de IMG_4662 ("Aqui já começou a esquentar e derreter…"). Usei a 4662, mais completa, sem o comentário "Cara, tira esse pote daí".
+3. **IMG_4663** estava na pasta da Sombra, mas é do Gloss (seringa, envase, "está feito o nosso gloss").
+4. **IMG_4669:** depois de 1:03 é só a câmera desligando/virando. Cortei.
+5. **Esperas cortadas:** tirando a cera da balança e esperando (4658), mexendo e trocando a câmera de lugar (4663), terminando de encher e limpando sem fala. O envase com a seringa ficou.
+6. **Emendas para escutar:**
+   - abertura, "…complementa muito bem a nossa coleção / de carnaval de produtos brilhosos" (final ~0:05–0:11; bruto 4655 0:36);
+   - "Se você já fez a sombra…" foi dito 3 vezes; ficou a última (~0:42).
+7. **Legenda:** confira duas palavras que não deu para entender bem:
+   - "vai bem devagar na hora de [colocar]" (final ~7:50);
+   - "às vezes entra um pouco de ar e faz essas [bolhinhas]" (final ~12:24).
+   Na fala da pesagem, "TCM" está escrito como sigla.
+8. Rotação: mesa 1,6°; closes de processo sem rotação; complemento (4667) 0,9°.

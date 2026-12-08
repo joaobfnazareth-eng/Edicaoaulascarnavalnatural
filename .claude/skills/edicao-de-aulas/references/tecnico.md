@@ -22,3 +22,15 @@ Config opcional: `raiz`, `hdr` (força true/false), `largura`/`altura` (padrão 
 
 Verificação de sincronia (se mexer no render): exporte quadros do final por número e compare com os do bruto nos
 mesmos índices mapeados pela EDL; o deslocamento esperado é 0.
+
+## Partes, processos e lote
+- `partes`: chaves herdadas do topo = `HERDA` em `editar.py` (cabeca, cauda, rotacao, hdr, dissolve, largura,
+  altura, sem_comprimir, remocoes). `manter_trechos` vira fala `[a, b, "frase", 0.0, "silencio"]` + `sem_comprimir`
+  (o refino de borda pula essas). Concat das partes: demuxer `concat` com cópia + áudio por numpy, depois loudnorm.
+- Tempos começando em 0 são limitados a ≥ 0 (refinar/montar_trechos).
+- **ffmpeg dentro de `while read`** consome o stdin do laço (o lote para no 1º arquivo): use `-nostdin` e
+  `< /dev/null`.
+- CPU de 4 núcleos: ~0,3× tempo real por render (15 min de aula ≈ 50 min); rode 2 renders juntos no máximo.
+- Download do Drive por curl: `https://drive.usercontent.google.com/download?id=<ID>&export=download&confirm=t`.
+- `legenda_processos.py`: `maxrate = limite_MB·8/duração − 0,25` Mbit/s, bufsize 2×, crf 18; o `.ass` fica ao lado
+  da saída.

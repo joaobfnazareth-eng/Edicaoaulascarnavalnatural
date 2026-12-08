@@ -122,7 +122,42 @@ O render (detalhes em `references/tecnico.md`):
 `finais/<Aula>.mp4`, `cortes/<Aula>.edl.csv/.json`, `duvidas.md`. Faça um piloto e espere aprovação antes do
 lote; depois aplique a mesma régua às demais aulas, uma de cada vez, avisando ao fim de cada uma.
 
-## Legendas (opcional)
+## Aula gravada em vários brutos ("partes")
+Muitas aulas vêm em vários arquivos (apresentação, utensílios, pesagem, mistura, fechamento, demonstração no dia
+seguinte). Na config, use `"partes": [{...}, {...}]`: cada parte tem `fonte`, `falas` e opcionalmente `rotacao`,
+`cabeca`, `cauda`, `hdr`, `sem_comprimir`, `remocoes`, `manter_trechos`; o que faltar herda do topo. O render faz
+cada parte em `tmp/<aula>/parteNN`, concatena, e normaliza o áudio uma vez só. A EDL ganha a coluna `fonte`.
+**Meça a rotação por enquadramento** (mesa, selfie, bancada mudam entre brutos).
+
+**Processos (mãos trabalhando, ela fora de quadro):** "corte os processos junto com as falas" — fala sobre o
+processo fica, e a ação em silêncio que o aluno precisa ver (pesar, derreter, mexer, envasar) entra como
+`manter_trechos: [[ini, fim]]` (vira trecho mantido sem compressão de silêncio). Use `scripts/acao.py <bruto>
+ini-fim --janela 3` para achar onde há movimento de verdade e encurtar esperas paradas (fogo, esfriando) para a
+janela mais ativa de ~3–6 s. Andar até a câmera/desligar → corta.
+
+### Integridade (downloads lentos podem faltar pedaços)
+- Ordene os brutos por data de criação e liste **lacunas na numeração** (IMG_4644, 4645…): podem ser a pesagem ou o
+  fechamento que não subiu. Confira se a aula tem começo (apresentação) e fim (frase de fechamento).
+- Mesmo bruto em duas pastas (hash/duração iguais) → baixe uma vez; confira pelo conteúdo a qual aula pertence.
+- Refeita **entre arquivos** (a mesma fala gravada inteira em 2 brutos seguidos) → fica o último.
+- Um bruto pode servir duas aulas (complemento de uma + início de outra): use partes com recorte por tempo.
+- Bruto que começa no meio de frase → anote, pode estar faltando o início.
+Tudo isso vai para `duvidas.md`.
+
+## Legendas
 Plataformas como a Hotmart geram legenda automática; só faça se pedirem. `scripts/legendar.py` gera SRT/VTT a partir
 da transcrição do final + um texto revisado (uma frase por linha), com 2 linhas × 42 caracteres e quebras em
 fronteiras naturais.
+
+**Legenda só nos processos (pedido aprovado):** quando ela não aparece e está mostrando o processo.
+1. `scripts/sem_rosto.py <final.mp4> <sem_rosto.json>` (YuNet, `modelos/yunet.onnx`; OpenCV 5 não tem Haar) dá os
+   intervalos sem rosto.
+2. Transcreva o final, escreva o texto revisado só dessas falas, `legendar.py` → SRT.
+3. `scripts/legenda_processos.py <final_sem_legenda.mp4> <srt> <sem_rosto.json> <saida.mp4> 11 380` queima
+   (libass, DejaVu Sans 11 em PlayResY 288 = pequena) só as legendas que caem ≥50% em trecho sem rosto, e limita o
+   bitrate para o arquivo caber em 380 MB (limite de envio no chat ~400 MiB). Guarde a versão sem legenda.
+
+## Entrega por Drive / chat
+- O conector do Google Drive não sobe vídeo (recusa até ~50 MB): mande pelo chat (≤ 400 MiB) e peça para a
+  pessoa subir; texto (`duvidas.md`) sobe pelo conector.
+- Aula nova vai primeiro para aprovação; só depois para a pasta "aulas editadas".

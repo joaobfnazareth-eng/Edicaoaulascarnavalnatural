@@ -1,0 +1,235 @@
+{
+ "fonte": "brutos2/IMG_4668.MOV",
+ "saida": "M3-11_Proximos-passos.mp4",
+ "cabeca": 0.15,
+ "cauda": 0.6,
+ "rotacao": 1.2,
+ "falas": [
+  [
+   18.28,
+   24.26,
+   "frase"
+  ],
+  [
+   30.22,
+   35.1,
+   "frase"
+  ],
+  [
+   42.04,
+   47.5,
+   "frase"
+  ],
+  [
+   53.38,
+   56.12,
+   "frase"
+  ],
+  [
+   63.26,
+   66.32,
+   "frase"
+  ],
+  [
+   72.02,
+   76.3,
+   "frase"
+  ],
+  [
+   76.66,
+   78.12,
+   "junta"
+  ],
+  [
+   78.5,
+   81.2,
+   "frase"
+  ],
+  [
+   88.76,
+   91.24,
+   "frase"
+  ],
+  [
+   108.88,
+   110.84,
+   "frase"
+  ],
+  [
+   114.46,
+   117.28,
+   "frase"
+  ],
+  [
+   123.22,
+   137.74,
+   "frase"
+  ],
+  [
+   147.5,
+   154.98,
+   "frase"
+  ],
+  [
+   158.44,
+   162.02,
+   "frase"
+  ],
+  [
+   169.4,
+   178.06,
+   "frase"
+  ],
+  [
+   178.4,
+   183.24,
+   "frase"
+  ],
+  [
+   186.24,
+   202.68,
+   "frase"
+  ],
+  [
+   203.02,
+   206.66,
+   "junta"
+  ],
+  [
+   209.62,
+   214.62,
+   "frase"
+  ],
+  [
+   217.32,
+   219.04,
+   "frase"
+  ],
+  [
+   227.4,
+   229.64,
+   "frase"
+  ],
+  [
+   232.88,
+   236.48,
+   "frase"
+  ],
+  [
+   244.02,
+   247.26,
+   "frase"
+  ],
+  [
+   256.12,
+   260.54,
+   "frase"
+  ],
+  [
+   260.86,
+   265.64,
+   "frase"
+  ],
+  [
+   271.3,
+   273.86,
+   "frase"
+  ],
+  [
+   274.22,
+   278.96,
+   "frase"
+  ],
+  [
+   283.52,
+   289.04,
+   "frase"
+  ],
+  [
+   294.42,
+   300.08,
+   "frase"
+  ],
+  [
+   307.32,
+   318.78,
+   "frase"
+  ],
+  [
+   325.94,
+   331.5,
+   "frase"
+  ],
+  [
+   341.7,
+   345.62,
+   "frase"
+  ],
+  [
+   349.88,
+   353.84,
+   "frase"
+  ],
+  [
+   374.04,
+   378.68,
+   "junta"
+  ],
+  [
+   383.62,
+   387.8,
+   "frase"
+  ],
+  [
+   400.04,
+   402.9,
+   "frase"
+  ],
+  [
+   407.0,
+   408.94,
+   "frase"
+  ],
+  [
+   409.24,
+   410.86,
+   "fim"
+  ]
+ ],
+ "remocoes": [
+  {
+   "inicio": 0.0,
+   "fim": 18.2,
+   "tipo": "ruido",
+   "justificativa": "início sem fala útil"
+  },
+  {
+   "inicio": 98.86,
+   "fim": 108.7,
+   "tipo": "refeita",
+   "justificativa": "1ª versão de 'Experimentem outras cores'; mantida a última",
+   "texto": "Experimentem outras cores, outros acabamentos."
+  },
+  {
+   "inicio": 183.56,
+   "fim": 184.78,
+   "tipo": "falso início",
+   "justificativa": "'Então...' recomeçado logo depois",
+   "texto": "Então..."
+  },
+  {
+   "inicio": 362.38,
+   "fim": 368.06,
+   "tipo": "refeita",
+   "justificativa": "versão anterior; mantida a última",
+   "texto": "Seja para fazer seus próprios cosméticos na sua casa. Ou então também como uma..."
+  },
+  {
+   "inicio": 394.92,
+   "fim": 399.16,
+   "tipo": "refeita",
+   "justificativa": "versão anterior; mantida a última",
+   "texto": "Então se você quer continuar nessa jornada comigo, eu vou deixar o link do..."
+  }
+ ]
+}

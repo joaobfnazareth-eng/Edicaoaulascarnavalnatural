@@ -17,6 +17,9 @@ Cada item é uma reclamação real e o ajuste que resolveu. Use como régua.
 | "Ficou muito tempo no 'vai ficar manchada…', pausa grande" (M1-03) | Segurei 1,5 s mostrando a esponja | Mostrar objeto não justifica pausa; só preservar silêncio com ação didática; seguras de no máximo ~0,5 s |
 | "Cortando a palavra 'estrutura'" (M2-04) | Corte na queda de energia do "t" interno, validado por transcrição (que completa a palavra) | Fronteira por formantes/oclusivas (`fronteira.py`); transcrição não valida ponto exato |
 | (legendas) "A Hotmart tem legenda automática" | — | Legenda só se pedirem |
+| "Quando não estou aparecendo e sim mostrando processos, quero legenda, pequena" | — | Legenda queimada só nos trechos sem rosto, fonte 11 (`legenda_processos.py`) |
+| "Corte os processos junto com as falas" | — | Ação didática em silêncio entra (`manter_trechos`), espera parada é encurtada para a janela mais ativa |
+| "Fique atento se estiver faltando alguma parte" | Downloads lentos | Checar lacunas de numeração, abertura e fechamento; anotar em `duvidas.md` |
 
 ## Decisões editoriais padrão (aprovadas)
 - Fala final sussurrada fora do conteúdo ("Vamos lá." indo desligar) sai.
