@@ -1,0 +1,2544 @@
+{
+ "duration": 153.28,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.86,
+   "text": "E agora que a gente já está aqui com todas as nossas alquimias prontinhas,",
+   "words": [
+    {
+     "start": 0.0,
+     "end": 0.68,
+     "word": " E",
+     "p": 0.959
+    },
+    {
+     "start": 0.68,
+     "end": 1.0,
+     "word": " agora",
+     "p": 0.999
+    },
+    {
+     "start": 1.0,
+     "end": 1.32,
+     "word": " que",
+     "p": 0.991
+    },
+    {
+     "start": 1.32,
+     "end": 1.4,
+     "word": " a",
+     "p": 0.994
+    },
+    {
+     "start": 1.4,
+     "end": 1.52,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 1.52,
+     "end": 1.7,
+     "word": " já",
+     "p": 0.995
+    },
+    {
+     "start": 1.7,
+     "end": 1.8,
+     "word": " está",
+     "p": 0.68
+    },
+    {
+     "start": 1.8,
+     "end": 2.0,
+     "word": " aqui",
+     "p": 0.991
+    },
+    {
+     "start": 2.0,
+     "end": 2.2,
+     "word": " com",
+     "p": 0.99
+    },
+    {
+     "start": 2.2,
+     "end": 2.7,
+     "word": " todas",
+     "p": 0.999
+    },
+    {
+     "start": 2.7,
+     "end": 2.88,
+     "word": " as",
+     "p": 0.999
+    },
+    {
+     "start": 2.88,
+     "end": 3.16,
+     "word": " nossas",
+     "p": 0.999
+    },
+    {
+     "start": 3.16,
+     "end": 3.82,
+     "word": " alquimias",
+     "p": 0.997
+    },
+    {
+     "start": 3.82,
+     "end": 4.86,
+     "word": " prontinhas,",
+     "p": 0.999
+    }
+   ]
+  },
+  {
+   "start": 4.92,
+   "end": 10.98,
+   "text": "queria falar um pouquinho com vocês sobre cuidados de armazenamento, validade, esse tipo de coisa.",
+   "words": [
+    {
+     "start": 4.92,
+     "end": 5.66,
+     "word": " queria",
+     "p": 0.918
+    },
+    {
+     "start": 5.66,
+     "end": 6.04,
+     "word": " falar",
+     "p": 1.0
+    },
+    {
+     "start": 6.04,
+     "end": 6.4,
+     "word": " um",
+     "p": 0.999
+    },
+    {
+     "start": 6.4,
+     "end": 6.68,
+     "word": " pouquinho",
+     "p": 0.998
+    },
+    {
+     "start": 6.68,
+     "end": 6.88,
+     "word": " com",
+     "p": 1.0
+    },
+    {
+     "start": 6.88,
+     "end": 7.2,
+     "word": " vocês",
+     "p": 0.999
+    },
+    {
+     "start": 7.2,
+     "end": 7.58,
+     "word": " sobre",
+     "p": 0.998
+    },
+    {
+     "start": 7.58,
+     "end": 8.16,
+     "word": " cuidados",
+     "p": 0.994
+    },
+    {
+     "start": 8.16,
+     "end": 8.3,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 8.3,
+     "end": 9.12,
+     "word": " armazenamento,",
+     "p": 1.0
+    },
+    {
+     "start": 9.12,
+     "end": 9.94,
+     "word": " validade,",
+     "p": 0.999
+    },
+    {
+     "start": 9.94,
+     "end": 10.28,
+     "word": " esse",
+     "p": 0.999
+    },
+    {
+     "start": 10.28,
+     "end": 10.48,
+     "word": " tipo",
+     "p": 1.0
+    },
+    {
+     "start": 10.48,
+     "end": 10.66,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 10.66,
+     "end": 10.98,
+     "word": " coisa.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 11.12,
+   "end": 17.38,
+   "text": "De uma forma geral, sempre mantenham os produtos fechados em local arejado, longe do sol.",
+   "words": [
+    {
+     "start": 11.12,
+     "end": 11.32,
+     "word": " De",
+     "p": 1.0
+    },
+    {
+     "start": 11.32,
+     "end": 11.44,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 11.44,
+     "end": 11.66,
+     "word": " forma",
+     "p": 1.0
+    },
+    {
+     "start": 11.66,
+     "end": 12.1,
+     "word": " geral,",
+     "p": 1.0
+    },
+    {
+     "start": 12.2,
+     "end": 12.42,
+     "word": " sempre",
+     "p": 0.995
+    },
+    {
+     "start": 12.42,
+     "end": 13.04,
+     "word": " mantenham",
+     "p": 0.992
+    },
+    {
+     "start": 13.04,
+     "end": 13.14,
+     "word": " os",
+     "p": 1.0
+    },
+    {
+     "start": 13.14,
+     "end": 13.72,
+     "word": " produtos",
+     "p": 1.0
+    },
+    {
+     "start": 13.72,
+     "end": 14.6,
+     "word": " fechados",
+     "p": 1.0
+    },
+    {
+     "start": 14.6,
+     "end": 14.76,
+     "word": " em",
+     "p": 0.707
+    },
+    {
+     "start": 14.76,
+     "end": 14.98,
+     "word": " local",
+     "p": 0.928
+    },
+    {
+     "start": 14.98,
+     "end": 15.8,
+     "word": " arejado,",
+     "p": 0.999
+    },
+    {
+     "start": 15.92,
+     "end": 16.58,
+     "word": " longe",
+     "p": 1.0
+    },
+    {
+     "start": 16.58,
+     "end": 17.0,
+     "word": " do",
+     "p": 1.0
+    },
+    {
+     "start": 17.0,
+     "end": 17.38,
+     "word": " sol.",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 17.68,
+   "end": 24.36,
+   "text": "Geralmente a gente pode considerar para produtos sem água uma validade de um ano,",
+   "words": [
+    {
+     "start": 17.68,
+     "end": 18.32,
+     "word": " Geralmente",
+     "p": 0.999
+    },
+    {
+     "start": 18.32,
+     "end": 18.46,
+     "word": " a",
+     "p": 0.865
+    },
+    {
+     "start": 18.46,
+     "end": 18.62,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 18.62,
+     "end": 18.92,
+     "word": " pode",
+     "p": 1.0
+    },
+    {
+     "start": 18.92,
+     "end": 19.74,
+     "word": " considerar",
+     "p": 1.0
+    },
+    {
+     "start": 19.74,
+     "end": 20.22,
+     "word": " para",
+     "p": 0.882
+    },
+    {
+     "start": 20.22,
+     "end": 20.94,
+     "word": " produtos",
+     "p": 1.0
+    },
+    {
+     "start": 20.94,
+     "end": 21.78,
+     "word": " sem",
+     "p": 0.996
+    },
+    {
+     "start": 21.78,
+     "end": 22.16,
+     "word": " água",
+     "p": 0.999
+    },
+    {
+     "start": 22.16,
+     "end": 22.92,
+     "word": " uma",
+     "p": 0.825
+    },
+    {
+     "start": 22.92,
+     "end": 23.54,
+     "word": " validade",
+     "p": 1.0
+    },
+    {
+     "start": 23.54,
+     "end": 23.94,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 23.94,
+     "end": 24.06,
+     "word": " um",
+     "p": 0.96
+    },
+    {
+     "start": 24.06,
+     "end": 24.36,
+     "word": " ano,",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 24.36,
+   "end": 31.06,
+   "text": "mas sempre observando se tiver qualquer mudança de cheiro, de cor principalmente.",
+   "words": [
+    {
+     "start": 24.36,
+     "end": 24.9,
+     "word": " mas",
+     "p": 0.281
+    },
+    {
+     "start": 24.9,
+     "end": 25.4,
+     "word": " sempre",
+     "p": 0.996
+    },
+    {
+     "start": 25.4,
+     "end": 26.52,
+     "word": " observando",
+     "p": 0.994
+    },
+    {
+     "start": 26.52,
+     "end": 26.96,
+     "word": " se",
+     "p": 0.983
+    },
+    {
+     "start": 26.96,
+     "end": 27.26,
+     "word": " tiver",
+     "p": 0.997
+    },
+    {
+     "start": 27.26,
+     "end": 27.58,
+     "word": " qualquer",
+     "p": 1.0
+    },
+    {
+     "start": 27.58,
+     "end": 28.32,
+     "word": " mudança",
+     "p": 1.0
+    },
+    {
+     "start": 28.32,
+     "end": 28.64,
+     "word": " de",
+     "p": 0.998
+    },
+    {
+     "start": 28.64,
+     "end": 29.42,
+     "word": " cheiro,",
+     "p": 1.0
+    },
+    {
+     "start": 29.42,
+     "end": 29.98,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 29.98,
+     "end": 30.38,
+     "word": " cor",
+     "p": 1.0
+    },
+    {
+     "start": 30.38,
+     "end": 31.06,
+     "word": " principalmente.",
+     "p": 0.822
+    }
+   ]
+  },
+  {
+   "start": 31.72,
+   "end": 38.6,
+   "text": "Evitar também que caia água dentro dos produtos, porque isso sempre pode trazer contaminação.",
+   "words": [
+    {
+     "start": 31.72,
+     "end": 32.4,
+     "word": " Evitar",
+     "p": 0.998
+    },
+    {
+     "start": 32.4,
+     "end": 32.8,
+     "word": " também",
+     "p": 0.996
+    },
+    {
+     "start": 32.8,
+     "end": 33.64,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 33.64,
+     "end": 34.08,
+     "word": " caia",
+     "p": 0.998
+    },
+    {
+     "start": 34.08,
+     "end": 34.36,
+     "word": " água",
+     "p": 0.991
+    },
+    {
+     "start": 34.36,
+     "end": 34.82,
+     "word": " dentro",
+     "p": 1.0
+    },
+    {
+     "start": 34.82,
+     "end": 35.06,
+     "word": " dos",
+     "p": 1.0
+    },
+    {
+     "start": 35.06,
+     "end": 35.62,
+     "word": " produtos,",
+     "p": 1.0
+    },
+    {
+     "start": 35.64,
+     "end": 35.88,
+     "word": " porque",
+     "p": 0.999
+    },
+    {
+     "start": 35.88,
+     "end": 36.12,
+     "word": " isso",
+     "p": 1.0
+    },
+    {
+     "start": 36.12,
+     "end": 36.38,
+     "word": " sempre",
+     "p": 1.0
+    },
+    {
+     "start": 36.38,
+     "end": 36.72,
+     "word": " pode",
+     "p": 1.0
+    },
+    {
+     "start": 36.72,
+     "end": 37.24,
+     "word": " trazer",
+     "p": 1.0
+    },
+    {
+     "start": 37.24,
+     "end": 38.6,
+     "word": " contaminação.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 38.98,
+   "end": 45.52,
+   "text": "E sobre essa validade de um ano, se a gente está fazendo, por exemplo, um cosmético em novembro de 2026,",
+   "words": [
+    {
+     "start": 38.98,
+     "end": 39.14,
+     "word": " E",
+     "p": 0.999
+    },
+    {
+     "start": 39.14,
+     "end": 39.36,
+     "word": " sobre",
+     "p": 0.999
+    },
+    {
+     "start": 39.36,
+     "end": 39.54,
+     "word": " essa",
+     "p": 0.999
+    },
+    {
+     "start": 39.54,
+     "end": 40.02,
+     "word": " validade",
+     "p": 0.998
+    },
+    {
+     "start": 40.02,
+     "end": 40.24,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 40.24,
+     "end": 40.3,
+     "word": " um",
+     "p": 0.876
+    },
+    {
+     "start": 40.3,
+     "end": 40.62,
+     "word": " ano,",
+     "p": 1.0
+    },
+    {
+     "start": 40.76,
+     "end": 41.2,
+     "word": " se",
+     "p": 1.0
+    },
+    {
+     "start": 41.2,
+     "end": 41.3,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 41.3,
+     "end": 41.76,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 41.76,
+     "end": 42.48,
+     "word": " está",
+     "p": 0.769
+    },
+    {
+     "start": 42.48,
+     "end": 42.86,
+     "word": " fazendo,",
+     "p": 1.0
+    },
+    {
+     "start": 42.9,
+     "end": 43.02,
+     "word": " por",
+     "p": 1.0
+    },
+    {
+     "start": 43.02,
+     "end": 43.36,
+     "word": " exemplo,",
+     "p": 1.0
+    },
+    {
+     "start": 43.38,
+     "end": 43.64,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 43.64,
+     "end": 44.18,
+     "word": " cosmético",
+     "p": 0.999
+    },
+    {
+     "start": 44.18,
+     "end": 44.36,
+     "word": " em",
+     "p": 1.0
+    },
+    {
+     "start": 44.36,
+     "end": 44.76,
+     "word": " novembro",
+     "p": 1.0
+    },
+    {
+     "start": 44.76,
+     "end": 44.88,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 44.88,
+     "end": 45.52,
+     "word": " 2026,",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 45.78,
+   "end": 49.28,
+   "text": "teoricamente ele tem uma validade até dezembro de 2027.",
+   "words": [
+    {
+     "start": 45.78,
+     "end": 46.6,
+     "word": " teoricamente",
+     "p": 0.999
+    },
+    {
+     "start": 46.6,
+     "end": 46.88,
+     "word": " ele",
+     "p": 0.988
+    },
+    {
+     "start": 46.88,
+     "end": 47.08,
+     "word": " tem",
+     "p": 1.0
+    },
+    {
+     "start": 47.08,
+     "end": 47.26,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 47.26,
+     "end": 47.68,
+     "word": " validade",
+     "p": 1.0
+    },
+    {
+     "start": 47.68,
+     "end": 47.94,
+     "word": " até",
+     "p": 1.0
+    },
+    {
+     "start": 47.94,
+     "end": 48.52,
+     "word": " dezembro",
+     "p": 1.0
+    },
+    {
+     "start": 48.52,
+     "end": 48.64,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 48.64,
+     "end": 49.28,
+     "word": " 2027.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 49.28,
+   "end": 59.4,
+   "text": "Mas vamos supor que o óleo de rícino que eu usei aqui, ele tem uma validade menor, então ele só vale até julho de 2027.",
+   "words": [
+    {
+     "start": 49.28,
+     "end": 49.84,
+     "word": " Mas",
+     "p": 0.96
+    },
+    {
+     "start": 49.84,
+     "end": 50.14,
+     "word": " vamos",
+     "p": 0.925
+    },
+    {
+     "start": 50.14,
+     "end": 50.62,
+     "word": " supor",
+     "p": 1.0
+    },
+    {
+     "start": 50.62,
+     "end": 50.94,
+     "word": " que",
+     "p": 0.996
+    },
+    {
+     "start": 50.94,
+     "end": 51.28,
+     "word": " o",
+     "p": 0.996
+    },
+    {
+     "start": 51.28,
+     "end": 51.6,
+     "word": " óleo",
+     "p": 0.998
+    },
+    {
+     "start": 51.6,
+     "end": 51.74,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 51.74,
+     "end": 52.2,
+     "word": " rícino",
+     "p": 0.907
+    },
+    {
+     "start": 52.2,
+     "end": 52.44,
+     "word": " que",
+     "p": 0.986
+    },
+    {
+     "start": 52.44,
+     "end": 52.6,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 52.6,
+     "end": 53.02,
+     "word": " usei",
+     "p": 1.0
+    },
+    {
+     "start": 53.02,
+     "end": 53.26,
+     "word": " aqui,",
+     "p": 0.999
+    },
+    {
+     "start": 53.46,
+     "end": 54.0,
+     "word": " ele",
+     "p": 0.996
+    },
+    {
+     "start": 54.0,
+     "end": 55.16,
+     "word": " tem",
+     "p": 0.999
+    },
+    {
+     "start": 55.16,
+     "end": 55.38,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 55.38,
+     "end": 55.88,
+     "word": " validade",
+     "p": 0.999
+    },
+    {
+     "start": 55.88,
+     "end": 56.28,
+     "word": " menor,",
+     "p": 0.998
+    },
+    {
+     "start": 56.4,
+     "end": 56.68,
+     "word": " então",
+     "p": 0.999
+    },
+    {
+     "start": 56.68,
+     "end": 56.9,
+     "word": " ele",
+     "p": 0.995
+    },
+    {
+     "start": 56.9,
+     "end": 57.08,
+     "word": " só",
+     "p": 1.0
+    },
+    {
+     "start": 57.08,
+     "end": 57.44,
+     "word": " vale",
+     "p": 1.0
+    },
+    {
+     "start": 57.44,
+     "end": 57.86,
+     "word": " até",
+     "p": 1.0
+    },
+    {
+     "start": 57.86,
+     "end": 58.52,
+     "word": " julho",
+     "p": 0.999
+    },
+    {
+     "start": 58.52,
+     "end": 58.66,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 58.66,
+     "end": 59.4,
+     "word": " 2027.",
+     "p": 0.996
+    }
+   ]
+  },
+  {
+   "start": 59.72,
+   "end": 68.48,
+   "text": "Então a minha fórmula passa a valer até julho de 2027, porque eu estou usando aqui uma matéria-prima que tem um vencimento antes desse um ano.",
+   "words": [
+    {
+     "start": 59.72,
+     "end": 60.14,
+     "word": " Então",
+     "p": 1.0
+    },
+    {
+     "start": 60.14,
+     "end": 60.36,
+     "word": " a",
+     "p": 0.937
+    },
+    {
+     "start": 60.36,
+     "end": 60.5,
+     "word": " minha",
+     "p": 1.0
+    },
+    {
+     "start": 60.5,
+     "end": 60.98,
+     "word": " fórmula",
+     "p": 0.999
+    },
+    {
+     "start": 60.98,
+     "end": 61.32,
+     "word": " passa",
+     "p": 1.0
+    },
+    {
+     "start": 61.32,
+     "end": 61.58,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 61.58,
+     "end": 62.02,
+     "word": " valer",
+     "p": 1.0
+    },
+    {
+     "start": 62.02,
+     "end": 62.52,
+     "word": " até",
+     "p": 1.0
+    },
+    {
+     "start": 62.52,
+     "end": 62.9,
+     "word": " julho",
+     "p": 1.0
+    },
+    {
+     "start": 62.9,
+     "end": 63.0,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 63.0,
+     "end": 63.68,
+     "word": " 2027,",
+     "p": 1.0
+    },
+    {
+     "start": 63.76,
+     "end": 64.16,
+     "word": " porque",
+     "p": 1.0
+    },
+    {
+     "start": 64.16,
+     "end": 64.34,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 64.34,
+     "end": 64.46,
+     "word": " estou",
+     "p": 0.749
+    },
+    {
+     "start": 64.46,
+     "end": 64.76,
+     "word": " usando",
+     "p": 1.0
+    },
+    {
+     "start": 64.76,
+     "end": 65.02,
+     "word": " aqui",
+     "p": 0.999
+    },
+    {
+     "start": 65.02,
+     "end": 65.3,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 65.3,
+     "end": 65.68,
+     "word": " matéria",
+     "p": 1.0
+    },
+    {
+     "start": 65.68,
+     "end": 65.98,
+     "word": "-prima",
+     "p": 0.996
+    },
+    {
+     "start": 65.98,
+     "end": 66.16,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 66.16,
+     "end": 66.34,
+     "word": " tem",
+     "p": 1.0
+    },
+    {
+     "start": 66.34,
+     "end": 66.48,
+     "word": " um",
+     "p": 1.0
+    },
+    {
+     "start": 66.48,
+     "end": 66.98,
+     "word": " vencimento",
+     "p": 1.0
+    },
+    {
+     "start": 66.98,
+     "end": 67.4,
+     "word": " antes",
+     "p": 1.0
+    },
+    {
+     "start": 67.4,
+     "end": 67.82,
+     "word": " desse",
+     "p": 0.999
+    },
+    {
+     "start": 67.82,
+     "end": 68.2,
+     "word": " um",
+     "p": 0.665
+    },
+    {
+     "start": 68.2,
+     "end": 68.48,
+     "word": " ano.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 68.7,
+   "end": 73.64,
+   "text": "Sempre que você estiver trabalhando com óleos vegetais, com manteigas vegetais, como é o nosso caso aqui,",
+   "words": [
+    {
+     "start": 68.7,
+     "end": 69.1,
+     "word": " Sempre",
+     "p": 0.998
+    },
+    {
+     "start": 69.1,
+     "end": 69.3,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 69.3,
+     "end": 69.48,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 69.48,
+     "end": 69.8,
+     "word": " estiver",
+     "p": 0.999
+    },
+    {
+     "start": 69.8,
+     "end": 70.24,
+     "word": " trabalhando",
+     "p": 1.0
+    },
+    {
+     "start": 70.24,
+     "end": 70.5,
+     "word": " com",
+     "p": 1.0
+    },
+    {
+     "start": 70.5,
+     "end": 70.74,
+     "word": " óleos",
+     "p": 0.999
+    },
+    {
+     "start": 70.74,
+     "end": 71.36,
+     "word": " vegetais,",
+     "p": 1.0
+    },
+    {
+     "start": 71.4,
+     "end": 71.52,
+     "word": " com",
+     "p": 0.999
+    },
+    {
+     "start": 71.52,
+     "end": 71.96,
+     "word": " manteigas",
+     "p": 0.998
+    },
+    {
+     "start": 71.96,
+     "end": 72.5,
+     "word": " vegetais,",
+     "p": 1.0
+    },
+    {
+     "start": 72.5,
+     "end": 72.7,
+     "word": " como",
+     "p": 1.0
+    },
+    {
+     "start": 72.7,
+     "end": 72.84,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 72.84,
+     "end": 72.88,
+     "word": " o",
+     "p": 0.999
+    },
+    {
+     "start": 72.88,
+     "end": 73.1,
+     "word": " nosso",
+     "p": 1.0
+    },
+    {
+     "start": 73.1,
+     "end": 73.36,
+     "word": " caso",
+     "p": 1.0
+    },
+    {
+     "start": 73.36,
+     "end": 73.64,
+     "word": " aqui,",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 73.64,
+   "end": 78.68,
+   "text": "a gente pode usar tanto a vitamina E quanto a óleo resina de alecrim",
+   "words": [
+    {
+     "start": 73.64,
+     "end": 73.8,
+     "word": " a",
+     "p": 0.5
+    },
+    {
+     "start": 73.8,
+     "end": 74.36,
+     "word": " gente",
+     "p": 0.998
+    },
+    {
+     "start": 74.36,
+     "end": 74.68,
+     "word": " pode",
+     "p": 0.999
+    },
+    {
+     "start": 74.68,
+     "end": 75.02,
+     "word": " usar",
+     "p": 0.999
+    },
+    {
+     "start": 75.02,
+     "end": 75.32,
+     "word": " tanto",
+     "p": 0.962
+    },
+    {
+     "start": 75.32,
+     "end": 75.48,
+     "word": " a",
+     "p": 0.99
+    },
+    {
+     "start": 75.48,
+     "end": 76.0,
+     "word": " vitamina",
+     "p": 0.952
+    },
+    {
+     "start": 76.0,
+     "end": 76.24,
+     "word": " E",
+     "p": 0.986
+    },
+    {
+     "start": 76.24,
+     "end": 76.68,
+     "word": " quanto",
+     "p": 0.782
+    },
+    {
+     "start": 76.68,
+     "end": 76.92,
+     "word": " a",
+     "p": 0.943
+    },
+    {
+     "start": 76.92,
+     "end": 77.2,
+     "word": " óleo",
+     "p": 0.983
+    },
+    {
+     "start": 77.2,
+     "end": 77.8,
+     "word": " resina",
+     "p": 0.992
+    },
+    {
+     "start": 77.8,
+     "end": 78.14,
+     "word": " de",
+     "p": 0.993
+    },
+    {
+     "start": 78.14,
+     "end": 78.68,
+     "word": " alecrim",
+     "p": 0.983
+    }
+   ]
+  },
+  {
+   "start": 78.68,
+   "end": 82.52,
+   "text": "para ajudar a aumentar a durabilidade da nossa fórmula.",
+   "words": [
+    {
+     "start": 78.68,
+     "end": 79.0,
+     "word": " para",
+     "p": 0.721
+    },
+    {
+     "start": 79.0,
+     "end": 79.62,
+     "word": " ajudar",
+     "p": 0.999
+    },
+    {
+     "start": 79.62,
+     "end": 80.06,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 80.06,
+     "end": 80.44,
+     "word": " aumentar",
+     "p": 1.0
+    },
+    {
+     "start": 80.44,
+     "end": 80.9,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 80.9,
+     "end": 81.62,
+     "word": " durabilidade",
+     "p": 1.0
+    },
+    {
+     "start": 81.62,
+     "end": 81.8,
+     "word": " da",
+     "p": 0.999
+    },
+    {
+     "start": 81.8,
+     "end": 82.0,
+     "word": " nossa",
+     "p": 1.0
+    },
+    {
+     "start": 82.0,
+     "end": 82.52,
+     "word": " fórmula.",
+     "p": 0.993
+    }
+   ]
+  },
+  {
+   "start": 82.64,
+   "end": 88.9,
+   "text": "Eles são poderosos antioxidantes e uma das questões com fórmulas oleosas",
+   "words": [
+    {
+     "start": 82.64,
+     "end": 82.94,
+     "word": " Eles",
+     "p": 0.998
+    },
+    {
+     "start": 82.94,
+     "end": 83.28,
+     "word": " são",
+     "p": 1.0
+    },
+    {
+     "start": 83.28,
+     "end": 84.2,
+     "word": " poderosos",
+     "p": 1.0
+    },
+    {
+     "start": 84.2,
+     "end": 85.48,
+     "word": " antioxidantes",
+     "p": 0.999
+    },
+    {
+     "start": 85.48,
+     "end": 85.84,
+     "word": " e",
+     "p": 0.86
+    },
+    {
+     "start": 85.84,
+     "end": 86.14,
+     "word": " uma",
+     "p": 0.999
+    },
+    {
+     "start": 86.14,
+     "end": 86.4,
+     "word": " das",
+     "p": 1.0
+    },
+    {
+     "start": 86.4,
+     "end": 87.0,
+     "word": " questões",
+     "p": 1.0
+    },
+    {
+     "start": 87.0,
+     "end": 87.4,
+     "word": " com",
+     "p": 0.999
+    },
+    {
+     "start": 87.4,
+     "end": 88.24,
+     "word": " fórmulas",
+     "p": 0.999
+    },
+    {
+     "start": 88.24,
+     "end": 88.9,
+     "word": " oleosas",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 88.9,
+   "end": 91.38,
+   "text": "é justamente esse óleo rancificar.",
+   "words": [
+    {
+     "start": 88.9,
+     "end": 89.4,
+     "word": " é",
+     "p": 0.998
+    },
+    {
+     "start": 89.4,
+     "end": 89.76,
+     "word": " justamente",
+     "p": 0.999
+    },
+    {
+     "start": 89.76,
+     "end": 90.32,
+     "word": " esse",
+     "p": 0.997
+    },
+    {
+     "start": 90.32,
+     "end": 90.74,
+     "word": " óleo",
+     "p": 1.0
+    },
+    {
+     "start": 90.74,
+     "end": 91.38,
+     "word": " rancificar.",
+     "p": 0.951
+    }
+   ]
+  },
+  {
+   "start": 91.86,
+   "end": 97.82,
+   "text": "Então você pode acrescentar, vou deixar os percentuais aqui embaixo para vocês certinho,",
+   "words": [
+    {
+     "start": 91.86,
+     "end": 92.26,
+     "word": " Então",
+     "p": 0.998
+    },
+    {
+     "start": 92.26,
+     "end": 92.56,
+     "word": " você",
+     "p": 0.813
+    },
+    {
+     "start": 92.56,
+     "end": 92.86,
+     "word": " pode",
+     "p": 1.0
+    },
+    {
+     "start": 92.86,
+     "end": 94.04,
+     "word": " acrescentar,",
+     "p": 1.0
+    },
+    {
+     "start": 94.04,
+     "end": 94.24,
+     "word": " vou",
+     "p": 0.998
+    },
+    {
+     "start": 94.24,
+     "end": 94.56,
+     "word": " deixar",
+     "p": 1.0
+    },
+    {
+     "start": 94.56,
+     "end": 94.74,
+     "word": " os",
+     "p": 0.999
+    },
+    {
+     "start": 94.74,
+     "end": 95.34,
+     "word": " percentuais",
+     "p": 0.999
+    },
+    {
+     "start": 95.34,
+     "end": 95.6,
+     "word": " aqui",
+     "p": 1.0
+    },
+    {
+     "start": 95.6,
+     "end": 95.9,
+     "word": " embaixo",
+     "p": 1.0
+    },
+    {
+     "start": 95.9,
+     "end": 96.78,
+     "word": " para",
+     "p": 0.939
+    },
+    {
+     "start": 96.78,
+     "end": 97.12,
+     "word": " vocês",
+     "p": 0.835
+    },
+    {
+     "start": 97.12,
+     "end": 97.82,
+     "word": " certinho,",
+     "p": 0.775
+    }
+   ]
+  },
+  {
+   "start": 97.84,
+   "end": 102.1,
+   "text": "mas você pode acrescentar tanto a vitamina E quanto a óleo resina de alecrim",
+   "words": [
+    {
+     "start": 97.84,
+     "end": 98.0,
+     "word": " mas",
+     "p": 0.999
+    },
+    {
+     "start": 98.0,
+     "end": 98.16,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 98.16,
+     "end": 98.4,
+     "word": " pode",
+     "p": 1.0
+    },
+    {
+     "start": 98.4,
+     "end": 99.48,
+     "word": " acrescentar",
+     "p": 1.0
+    },
+    {
+     "start": 99.48,
+     "end": 99.92,
+     "word": " tanto",
+     "p": 0.978
+    },
+    {
+     "start": 99.92,
+     "end": 100.06,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 100.06,
+     "end": 100.42,
+     "word": " vitamina",
+     "p": 1.0
+    },
+    {
+     "start": 100.42,
+     "end": 100.64,
+     "word": " E",
+     "p": 1.0
+    },
+    {
+     "start": 100.64,
+     "end": 100.88,
+     "word": " quanto",
+     "p": 0.998
+    },
+    {
+     "start": 100.88,
+     "end": 101.06,
+     "word": " a",
+     "p": 0.973
+    },
+    {
+     "start": 101.06,
+     "end": 101.22,
+     "word": " óleo",
+     "p": 0.998
+    },
+    {
+     "start": 101.22,
+     "end": 101.56,
+     "word": " resina",
+     "p": 1.0
+    },
+    {
+     "start": 101.56,
+     "end": 101.78,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 101.78,
+     "end": 102.1,
+     "word": " alecrim",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 102.1,
+   "end": 106.76,
+   "text": "para aumentar a durabilidade de todas as fórmulas que levam óleos ou manteigas.",
+   "words": [
+    {
+     "start": 102.1,
+     "end": 102.28,
+     "word": " para",
+     "p": 0.482
+    },
+    {
+     "start": 102.28,
+     "end": 102.72,
+     "word": " aumentar",
+     "p": 1.0
+    },
+    {
+     "start": 102.72,
+     "end": 102.94,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 102.94,
+     "end": 103.6,
+     "word": " durabilidade",
+     "p": 1.0
+    },
+    {
+     "start": 103.6,
+     "end": 104.06,
+     "word": " de",
+     "p": 0.99
+    },
+    {
+     "start": 104.06,
+     "end": 104.26,
+     "word": " todas",
+     "p": 0.999
+    },
+    {
+     "start": 104.26,
+     "end": 104.46,
+     "word": " as",
+     "p": 1.0
+    },
+    {
+     "start": 104.46,
+     "end": 104.78,
+     "word": " fórmulas",
+     "p": 0.996
+    },
+    {
+     "start": 104.78,
+     "end": 104.98,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 104.98,
+     "end": 105.44,
+     "word": " levam",
+     "p": 1.0
+    },
+    {
+     "start": 105.44,
+     "end": 106.04,
+     "word": " óleos",
+     "p": 0.997
+    },
+    {
+     "start": 106.04,
+     "end": 106.14,
+     "word": " ou",
+     "p": 1.0
+    },
+    {
+     "start": 106.14,
+     "end": 106.76,
+     "word": " manteigas.",
+     "p": 0.997
+    }
+   ]
+  },
+  {
+   "start": 106.9,
+   "end": 109.78,
+   "text": "Uma coisa que eu gosto de fazer, uma dica aí para você,",
+   "words": [
+    {
+     "start": 106.9,
+     "end": 107.18,
+     "word": " Uma",
+     "p": 1.0
+    },
+    {
+     "start": 107.18,
+     "end": 107.56,
+     "word": " coisa",
+     "p": 1.0
+    },
+    {
+     "start": 107.56,
+     "end": 107.78,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 107.78,
+     "end": 107.82,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 107.82,
+     "end": 108.0,
+     "word": " gosto",
+     "p": 1.0
+    },
+    {
+     "start": 108.0,
+     "end": 108.18,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 108.18,
+     "end": 108.46,
+     "word": " fazer,",
+     "p": 1.0
+    },
+    {
+     "start": 108.54,
+     "end": 108.72,
+     "word": " uma",
+     "p": 1.0
+    },
+    {
+     "start": 108.72,
+     "end": 109.24,
+     "word": " dica",
+     "p": 1.0
+    },
+    {
+     "start": 109.24,
+     "end": 109.32,
+     "word": " aí",
+     "p": 0.708
+    },
+    {
+     "start": 109.32,
+     "end": 109.46,
+     "word": " para",
+     "p": 0.971
+    },
+    {
+     "start": 109.46,
+     "end": 109.78,
+     "word": " você,",
+     "p": 0.904
+    }
+   ]
+  },
+  {
+   "start": 109.86,
+   "end": 113.12,
+   "text": "se eu compro garrafa muito grande de óleo,",
+   "words": [
+    {
+     "start": 109.86,
+     "end": 110.06,
+     "word": " se",
+     "p": 0.954
+    },
+    {
+     "start": 110.06,
+     "end": 110.18,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 110.18,
+     "end": 110.66,
+     "word": " compro",
+     "p": 1.0
+    },
+    {
+     "start": 110.66,
+     "end": 111.62,
+     "word": " garrafa",
+     "p": 0.999
+    },
+    {
+     "start": 111.62,
+     "end": 111.84,
+     "word": " muito",
+     "p": 1.0
+    },
+    {
+     "start": 111.84,
+     "end": 112.3,
+     "word": " grande",
+     "p": 1.0
+    },
+    {
+     "start": 112.3,
+     "end": 112.66,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 112.66,
+     "end": 113.12,
+     "word": " óleo,",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 113.18,
+   "end": 119.74,
+   "text": "eu já coloco direto a óleo resina de alecrim no percentual adequado na garrafa inteira,",
+   "words": [
+    {
+     "start": 113.18,
+     "end": 113.64,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 113.64,
+     "end": 113.82,
+     "word": " já",
+     "p": 1.0
+    },
+    {
+     "start": 113.82,
+     "end": 114.4,
+     "word": " coloco",
+     "p": 1.0
+    },
+    {
+     "start": 114.4,
+     "end": 115.16,
+     "word": " direto",
+     "p": 1.0
+    },
+    {
+     "start": 115.16,
+     "end": 115.48,
+     "word": " a",
+     "p": 0.989
+    },
+    {
+     "start": 115.48,
+     "end": 115.8,
+     "word": " óleo",
+     "p": 0.998
+    },
+    {
+     "start": 115.8,
+     "end": 116.2,
+     "word": " resina",
+     "p": 0.995
+    },
+    {
+     "start": 116.2,
+     "end": 116.34,
+     "word": " de",
+     "p": 0.999
+    },
+    {
+     "start": 116.34,
+     "end": 116.72,
+     "word": " alecrim",
+     "p": 0.996
+    },
+    {
+     "start": 116.72,
+     "end": 117.02,
+     "word": " no",
+     "p": 0.977
+    },
+    {
+     "start": 117.02,
+     "end": 117.58,
+     "word": " percentual",
+     "p": 1.0
+    },
+    {
+     "start": 117.58,
+     "end": 118.36,
+     "word": " adequado",
+     "p": 1.0
+    },
+    {
+     "start": 118.36,
+     "end": 118.84,
+     "word": " na",
+     "p": 0.986
+    },
+    {
+     "start": 118.84,
+     "end": 119.32,
+     "word": " garrafa",
+     "p": 1.0
+    },
+    {
+     "start": 119.32,
+     "end": 119.74,
+     "word": " inteira,",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 119.78,
+   "end": 125.24,
+   "text": "porque assim eu já estou preservando também o meu óleo que está na prateleira,",
+   "words": [
+    {
+     "start": 119.78,
+     "end": 120.22,
+     "word": " porque",
+     "p": 1.0
+    },
+    {
+     "start": 120.22,
+     "end": 120.56,
+     "word": " assim",
+     "p": 0.998
+    },
+    {
+     "start": 120.56,
+     "end": 121.04,
+     "word": " eu",
+     "p": 0.997
+    },
+    {
+     "start": 121.04,
+     "end": 121.14,
+     "word": " já",
+     "p": 1.0
+    },
+    {
+     "start": 121.14,
+     "end": 121.36,
+     "word": " estou",
+     "p": 0.995
+    },
+    {
+     "start": 121.36,
+     "end": 122.02,
+     "word": " preservando",
+     "p": 1.0
+    },
+    {
+     "start": 122.02,
+     "end": 122.34,
+     "word": " também",
+     "p": 1.0
+    },
+    {
+     "start": 122.34,
+     "end": 123.0,
+     "word": " o",
+     "p": 1.0
+    },
+    {
+     "start": 123.0,
+     "end": 123.52,
+     "word": " meu",
+     "p": 0.999
+    },
+    {
+     "start": 123.52,
+     "end": 123.92,
+     "word": " óleo",
+     "p": 1.0
+    },
+    {
+     "start": 123.92,
+     "end": 124.04,
+     "word": " que",
+     "p": 0.999
+    },
+    {
+     "start": 124.04,
+     "end": 124.24,
+     "word": " está",
+     "p": 0.998
+    },
+    {
+     "start": 124.24,
+     "end": 124.52,
+     "word": " na",
+     "p": 1.0
+    },
+    {
+     "start": 124.52,
+     "end": 125.24,
+     "word": " prateleira,",
+     "p": 0.997
+    }
+   ]
+  },
+  {
+   "start": 125.24,
+   "end": 127.72,
+   "text": "que eu ainda não estou usando para fazer os produtos.",
+   "words": [
+    {
+     "start": 125.24,
+     "end": 125.38,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 125.38,
+     "end": 125.46,
+     "word": " eu",
+     "p": 1.0
+    },
+    {
+     "start": 125.46,
+     "end": 125.62,
+     "word": " ainda",
+     "p": 1.0
+    },
+    {
+     "start": 125.62,
+     "end": 125.86,
+     "word": " não",
+     "p": 1.0
+    },
+    {
+     "start": 125.86,
+     "end": 126.2,
+     "word": " estou",
+     "p": 1.0
+    },
+    {
+     "start": 126.2,
+     "end": 126.44,
+     "word": " usando",
+     "p": 1.0
+    },
+    {
+     "start": 126.44,
+     "end": 126.7,
+     "word": " para",
+     "p": 1.0
+    },
+    {
+     "start": 126.7,
+     "end": 127.06,
+     "word": " fazer",
+     "p": 1.0
+    },
+    {
+     "start": 127.06,
+     "end": 127.28,
+     "word": " os",
+     "p": 1.0
+    },
+    {
+     "start": 127.28,
+     "end": 127.72,
+     "word": " produtos.",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 127.98,
+   "end": 132.0,
+   "text": "Aqui a gente não precisa utilizar nenhum tipo de conservante,",
+   "words": [
+    {
+     "start": 127.98,
+     "end": 128.26,
+     "word": " Aqui",
+     "p": 1.0
+    },
+    {
+     "start": 128.26,
+     "end": 128.42,
+     "word": " a",
+     "p": 0.996
+    },
+    {
+     "start": 128.42,
+     "end": 128.7,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 128.7,
+     "end": 128.96,
+     "word": " não",
+     "p": 1.0
+    },
+    {
+     "start": 128.96,
+     "end": 129.66,
+     "word": " precisa",
+     "p": 1.0
+    },
+    {
+     "start": 129.66,
+     "end": 130.34,
+     "word": " utilizar",
+     "p": 1.0
+    },
+    {
+     "start": 130.34,
+     "end": 130.68,
+     "word": " nenhum",
+     "p": 1.0
+    },
+    {
+     "start": 130.68,
+     "end": 130.9,
+     "word": " tipo",
+     "p": 1.0
+    },
+    {
+     "start": 130.9,
+     "end": 131.1,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 131.1,
+     "end": 132.0,
+     "word": " conservante,",
+     "p": 0.998
+    }
+   ]
+  },
+  {
+   "start": 132.1,
+   "end": 135.88,
+   "text": "Porque a gente está fazendo produtos que não têm água",
+   "words": [
+    {
+     "start": 132.1,
+     "end": 132.88,
+     "word": " Porque",
+     "p": 0.27
+    },
+    {
+     "start": 132.88,
+     "end": 133.1,
+     "word": " a",
+     "p": 1.0
+    },
+    {
+     "start": 133.1,
+     "end": 133.42,
+     "word": " gente",
+     "p": 1.0
+    },
+    {
+     "start": 133.42,
+     "end": 133.8,
+     "word": " está",
+     "p": 0.8
+    },
+    {
+     "start": 133.8,
+     "end": 134.12,
+     "word": " fazendo",
+     "p": 0.992
+    },
+    {
+     "start": 134.12,
+     "end": 134.74,
+     "word": " produtos",
+     "p": 0.973
+    },
+    {
+     "start": 134.74,
+     "end": 134.9,
+     "word": " que",
+     "p": 0.856
+    },
+    {
+     "start": 134.9,
+     "end": 135.12,
+     "word": " não",
+     "p": 0.999
+    },
+    {
+     "start": 135.12,
+     "end": 135.56,
+     "word": " têm",
+     "p": 0.502
+    },
+    {
+     "start": 135.56,
+     "end": 135.88,
+     "word": " água",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 135.88,
+   "end": 138.8,
+   "text": "E não vão estar em contato direto com a água",
+   "words": [
+    {
+     "start": 135.88,
+     "end": 136.1,
+     "word": " E",
+     "p": 0.262
+    },
+    {
+     "start": 136.1,
+     "end": 136.24,
+     "word": " não",
+     "p": 0.999
+    },
+    {
+     "start": 136.24,
+     "end": 136.46,
+     "word": " vão",
+     "p": 1.0
+    },
+    {
+     "start": 136.46,
+     "end": 136.78,
+     "word": " estar",
+     "p": 1.0
+    },
+    {
+     "start": 136.78,
+     "end": 137.04,
+     "word": " em",
+     "p": 1.0
+    },
+    {
+     "start": 137.04,
+     "end": 137.6,
+     "word": " contato",
+     "p": 1.0
+    },
+    {
+     "start": 137.6,
+     "end": 138.06,
+     "word": " direto",
+     "p": 0.999
+    },
+    {
+     "start": 138.06,
+     "end": 138.2,
+     "word": " com",
+     "p": 0.997
+    },
+    {
+     "start": 138.2,
+     "end": 138.38,
+     "word": " a",
+     "p": 0.999
+    },
+    {
+     "start": 138.38,
+     "end": 138.8,
+     "word": " água",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 138.8,
+   "end": 141.24,
+   "text": "Mas, como eu já disse, sempre fica de olho",
+   "words": [
+    {
+     "start": 138.8,
+     "end": 139.3,
+     "word": " Mas,",
+     "p": 0.996
+    },
+    {
+     "start": 139.38,
+     "end": 139.6,
+     "word": " como",
+     "p": 1.0
+    },
+    {
+     "start": 139.6,
+     "end": 139.74,
+     "word": " eu",
+     "p": 0.999
+    },
+    {
+     "start": 139.74,
+     "end": 139.82,
+     "word": " já",
+     "p": 1.0
+    },
+    {
+     "start": 139.82,
+     "end": 140.1,
+     "word": " disse,",
+     "p": 1.0
+    },
+    {
+     "start": 140.14,
+     "end": 140.44,
+     "word": " sempre",
+     "p": 1.0
+    },
+    {
+     "start": 140.44,
+     "end": 140.82,
+     "word": " fica",
+     "p": 0.983
+    },
+    {
+     "start": 140.82,
+     "end": 141.02,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 141.02,
+     "end": 141.24,
+     "word": " olho",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 141.24,
+   "end": 144.08,
+   "text": "Caso tenha qualquer tipo de alteração",
+   "words": [
+    {
+     "start": 141.24,
+     "end": 141.92,
+     "word": " Caso",
+     "p": 0.96
+    },
+    {
+     "start": 141.92,
+     "end": 142.14,
+     "word": " tenha",
+     "p": 1.0
+    },
+    {
+     "start": 142.14,
+     "end": 142.52,
+     "word": " qualquer",
+     "p": 1.0
+    },
+    {
+     "start": 142.52,
+     "end": 142.98,
+     "word": " tipo",
+     "p": 1.0
+    },
+    {
+     "start": 142.98,
+     "end": 143.34,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 143.34,
+     "end": 144.08,
+     "word": " alteração",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 144.08,
+   "end": 146.2,
+   "text": "De cor, de cheiro, de textura",
+   "words": [
+    {
+     "start": 144.08,
+     "end": 144.4,
+     "word": " De",
+     "p": 0.502
+    },
+    {
+     "start": 144.4,
+     "end": 144.82,
+     "word": " cor,",
+     "p": 1.0
+    },
+    {
+     "start": 144.94,
+     "end": 145.04,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 145.04,
+     "end": 145.42,
+     "word": " cheiro,",
+     "p": 1.0
+    },
+    {
+     "start": 145.46,
+     "end": 145.52,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 145.52,
+     "end": 146.2,
+     "word": " textura",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 146.2,
+   "end": 148.06,
+   "text": "Que você ache estranho",
+   "words": [
+    {
+     "start": 146.2,
+     "end": 146.62,
+     "word": " Que",
+     "p": 0.986
+    },
+    {
+     "start": 146.62,
+     "end": 146.84,
+     "word": " você",
+     "p": 1.0
+    },
+    {
+     "start": 146.84,
+     "end": 147.24,
+     "word": " ache",
+     "p": 0.995
+    },
+    {
+     "start": 147.24,
+     "end": 148.06,
+     "word": " estranho",
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "start": 148.06,
+   "end": 152.62,
+   "text": "E que possivelmente está indicando que é hora de descartar aquilo ali",
+   "words": [
+    {
+     "start": 148.06,
+     "end": 148.24,
+     "word": " E",
+     "p": 0.892
+    },
+    {
+     "start": 148.24,
+     "end": 148.36,
+     "word": " que",
+     "p": 1.0
+    },
+    {
+     "start": 148.36,
+     "end": 150.02,
+     "word": " possivelmente",
+     "p": 0.991
+    },
+    {
+     "start": 150.02,
+     "end": 150.24,
+     "word": " está",
+     "p": 0.958
+    },
+    {
+     "start": 150.24,
+     "end": 150.72,
+     "word": " indicando",
+     "p": 1.0
+    },
+    {
+     "start": 150.72,
+     "end": 150.92,
+     "word": " que",
+     "p": 0.496
+    },
+    {
+     "start": 150.92,
+     "end": 151.0,
+     "word": " é",
+     "p": 1.0
+    },
+    {
+     "start": 151.0,
+     "end": 151.2,
+     "word": " hora",
+     "p": 0.969
+    },
+    {
+     "start": 151.2,
+     "end": 151.44,
+     "word": " de",
+     "p": 1.0
+    },
+    {
+     "start": 151.44,
+     "end": 152.12,
+     "word": " descartar",
+     "p": 1.0
+    },
+    {
+     "start": 152.12,
+     "end": 152.38,
+     "word": " aquilo",
+     "p": 0.999
+    },
+    {
+     "start": 152.38,
+     "end": 152.62,
+     "word": " ali",
+     "p": 0.997
+    }
+   ]
+  }
+ ]
+}

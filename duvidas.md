@@ -157,3 +157,23 @@ Montagem: apresentação na mesa (4650) → utensílios (4651) → pesagem, mist
 4. **Ação em silêncio mantida (encurtada):** derramar os emolientes, amassar o pigmento, misturar, passar pelo funil, agitar o frasco no dia seguinte e espalhar na pele (3 a 8 s cada).
 5. **Legenda:** o "funilzinho" (final ~7:07) a transcrição ouviu como "punhozinho". Corrigi pela imagem.
 6. Rotação: mesa 0,9° no dia 1. Fechamento (4653) sem rotação, como os closes.
+
+## M3-10 Conservação (bruto IMG_4667 a partir de 2:39 → final ~2:33)
+
+1. **Data no exemplo da validade:** "um cosmético em novembro de 2026, teoricamente ele tem uma validade até **dezembro** de 2027" (final ~0:39). Com validade de 1 ano, seria novembro de 2027. Não há outra tomada dessa frase, então deixei como foi dito. → Quer cortar ou regravar?
+2. **Refeitas removidas:**
+   - "Queria…" (dito 3x);
+   - "sempre mantenho os produtos fechados" (ficou "mantenham");
+   - "Sempre que você estiver trabalhando com olhos" (refeita logo depois como "óleos").
+3. **Fim:** "…de textura que você ache estranho e que… e que possivelmente está indicando que é hora de descartar aquilo ali" (final ~2:25). A emenda exata no "e que" repetido não ficou segura, então mantive a repetição como você falou.
+4. Não tem processo nem legenda: a aula toda é falada para a câmera. Rotação 0,9°.
+
+## M3-11 Próximos passos (bruto IMG_4668 → final ~3:03)
+
+1. **Pausas longas cortadas:** entre quase todas as frases havia 5 a 10 s de pausa (pensando). Todas foram cortadas para o ritmo normal.
+2. **Refeitas removidas:**
+   - "Experimentem outras cores, outros acabamentos" (ficou a versão curta, "Experimentem outras cores. Outras combinações de pigmentos.");
+   - "Seja para fazer… / Ou então também como uma…";
+   - "Então se você quer continuar nessa jornada comigo, eu vou deixar o link do…" (ficou "Eu vou deixar o link do curso aqui embaixo").
+3. **Frase incompleta mantida:** "Então… existe uma certa distância entre o impacto do meu trabalho" (final ~1:12). Você recomeça com "Então eu te peço de todo o coração…" e não há versão completa. → Ok manter ou prefere cortar essa frase?
+4. Sem legenda (a aula toda é falada para a câmera). Rotação 1,2°.

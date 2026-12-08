@@ -34,3 +34,5 @@ mesmos índices mapeados pela EDL; o deslocamento esperado é 0.
 - Download do Drive por curl: `https://drive.usercontent.google.com/download?id=<ID>&export=download&confirm=t`.
 - `legenda_processos.py`: `maxrate = limite_MB·8/duração − 0,25` Mbit/s, bufsize 2×, crf 18; o `.ass` fica ao lado
   da saída.
+- **Fila de renders:** não espere outro render com `while pgrep -f "editar.py X"`: o próprio `bash -c` contém esse
+  texto e o laço nunca termina. Encadeie com `&&` num único script, ou espere pelo PID (`wait`/`tail --pid`).
