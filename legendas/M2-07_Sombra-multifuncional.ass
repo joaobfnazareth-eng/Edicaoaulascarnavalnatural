@@ -11,19 +11,54 @@ Style: Default,DejaVu Sans,11,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:05:41.08,0:05:45.00,Default,,0,0,0,,Trouxe aqui, então, a minha misturinha\Npra colocar em banho-maria.
-Dialogue: 0,0:05:45.07,0:05:51.44,Default,,0,0,0,,E eu vou esperar até que todas essas\Nbolinhas de cera estejam derretidas,
-Dialogue: 0,0:05:51.51,0:05:56.51,Default,,0,0,0,,pra que a gente consiga\Nuniformizar bem essa mistura.
-Dialogue: 0,0:05:57.29,0:05:59.80,Default,,0,0,0,,Aqui já tá fervendo,\Njá começou a derreter.
-Dialogue: 0,0:05:59.87,0:06:03.72,Default,,0,0,0,,Cuidado na hora de pegar\Npor causa do vapor quente.
-Dialogue: 0,0:06:03.79,0:06:09.32,Default,,0,0,0,,Aqui já temos praticamente\Na mistura totalmente derretida.
-Dialogue: 0,0:06:09.39,0:06:13.26,Default,,0,0,0,,A gente dá uma mexidinha\Npra ficar bem uniforme.
-Dialogue: 0,0:06:13.33,0:06:17.60,Default,,0,0,0,,Vou diminuir o fogo, porque não tem\Nmais necessidade dele tão forte.
-Dialogue: 0,0:06:17.67,0:06:30.30,Default,,0,0,0,,E vou incorporar aqui nosso\Npigmento junto com o amido.
-Dialogue: 0,0:06:30.37,0:06:35.54,Default,,0,0,0,,Aqui a gente vai mexer\Nmuito bem essa mistura,
-Dialogue: 0,0:06:35.61,0:06:38.62,Default,,0,0,0,,sempre pressionando contra as bordas,
-Dialogue: 0,0:06:38.69,0:06:44.91,Default,,0,0,0,,pra evitar ficar qualquer\Ntipo de bolinha indesejada.
-Dialogue: 0,0:06:44.98,0:06:47.18,Default,,0,0,0,,Mistura muito bem.
-Dialogue: 0,0:06:48.30,0:06:57.58,Default,,0,0,0,,E aí, com a nossa mistura ainda líquida,\Neu vou colocar no pote.
-Dialogue: 0,0:07:05.30,0:07:08.80,Default,,0,0,0,,Agora eu vou esperar isso aqui esfriar\Nem temperatura ambiente mesmo
-Dialogue: 0,0:07:08.87,0:07:10.76,Default,,0,0,0,,e eu já mostro pra vocês.
+Dialogue: 0,0:05:40.65,0:05:43.04,Default,,0,0,0,,Bom, vou começar pesando meus óleos.
+Dialogue: 0,0:05:48.93,0:05:51.52,Default,,0,0,0,,Eu vou pesar junto, mas eu recomendo
+Dialogue: 0,0:05:51.59,0:05:56.90,Default,,0,0,0,,que você pese separado para não ter\Nnenhum tipo de erro na pesagem, tá?
+Dialogue: 0,0:05:56.97,0:05:59.61,Default,,0,0,0,,E depois misture,\Nmas eu já vou colocar eles juntos.
+Dialogue: 0,0:05:59.68,0:06:05.26,Default,,0,0,0,,O óleo de rícino é bem grosso,\Nentão a gente tem que ir com delicadeza.
+Dialogue: 0,0:06:05.33,0:06:07.18,Default,,0,0,0,,Ele é pesado, né?
+Dialogue: 0,0:06:07.25,0:06:10.28,Default,,0,0,0,,Então 3 gramas é bem pouquinho.
+Dialogue: 0,0:06:10.95,0:06:15.35,Default,,0,0,0,,Eu vou pesar aqui agora,\Nentão, minha cera.
+Dialogue: 0,0:06:20.21,0:06:22.20,Default,,0,0,0,,Meu amido.
+Dialogue: 0,0:06:29.13,0:06:30.66,Default,,0,0,0,,E o meu pigmento.
+Dialogue: 0,0:06:30.73,0:06:34.04,Default,,0,0,0,,E aí, vocês vão ver que a gente\Nvai usar uma quantidade alta
+Dialogue: 0,0:06:34.11,0:06:35.64,Default,,0,0,0,,de pigmento nessa fórmula.
+Dialogue: 0,0:06:35.71,0:06:39.68,Default,,0,0,0,,Que pode variar um pouquinho,\Ndependendo do que você esteja usando.
+Dialogue: 0,0:06:39.75,0:06:43.72,Default,,0,0,0,,Então, eu tô usando\Nessa mica perolada aqui,
+Dialogue: 0,0:06:43.79,0:06:45.98,Default,,0,0,0,,eu quero a minha sombra bem pigmentada,
+Dialogue: 0,0:06:46.05,0:06:50.82,Default,,0,0,0,,então eu tô fazendo ela\Ncom 20%, que são 6 gramas.
+Dialogue: 0,0:06:50.89,0:06:53.95,Default,,0,0,0,,Mas isso pode variar um pouco aí,
+Dialogue: 0,0:06:54.02,0:06:58.65,Default,,0,0,0,,dependendo do resultado final que você\Nqueira e de qual cor que você tá usando.
+Dialogue: 0,0:06:58.72,0:07:02.42,Default,,0,0,0,,Eu fiz também uma outra azul, que eu vou\Nmostrar pra você com ultramarino,
+Dialogue: 0,0:07:02.49,0:07:07.08,Default,,0,0,0,,no final eu mostro,\Nque ficou bem pigmentada.
+Dialogue: 0,0:07:07.15,0:07:12.05,Default,,0,0,0,,Achei que esses 20%\Nfuncionaram bastante bem.
+Dialogue: 0,0:07:16.96,0:07:19.44,Default,,0,0,0,,E foi o resto do meu potinho inteiro.
+Dialogue: 0,0:07:19.51,0:07:20.82,Default,,0,0,0,,E aqui, como sempre,
+Dialogue: 0,0:07:20.89,0:07:27.04,Default,,0,0,0,,né, tinha falado pra vocês,\Na gente aperta bem essa mica.
+Dialogue: 0,0:07:27.11,0:07:31.87,Default,,0,0,0,,Aqui eu já tô misturando ela junto\Ncom o próprio amido, tranquilo.
+Dialogue: 0,0:07:31.94,0:07:36.72,Default,,0,0,0,,É bom também ver se ele não tá\Ncom nenhum pedacinho, nenhum gruminho.
+Dialogue: 0,0:07:36.79,0:07:39.93,Default,,0,0,0,,Aperta bem contra as paredes.
+Dialogue: 0,0:07:46.18,0:07:49.37,Default,,0,0,0,,E eu vou então colocar a cera
+Dialogue: 0,0:07:54.29,0:07:59.81,Default,,0,0,0,,junto com os óleos no meu pote\Nque vai para o banho-maria.
+Dialogue: 0,0:07:59.88,0:08:03.53,Default,,0,0,0,,Aqui eu não tinha misturado os óleos\Nainda, posso dar uma misturada.
+Dialogue: 0,0:08:03.60,0:08:06.17,Default,,0,0,0,,Vou misturar isso melhor depois também.
+Dialogue: 0,0:08:12.33,0:08:14.37,Default,,0,0,0,,Pego qualquer restinho que sobrou.
+Dialogue: 0,0:08:14.44,0:08:15.62,Default,,0,0,0,,Tento raspar ao máximo.
+Dialogue: 0,0:08:15.69,0:08:19.68,Default,,0,0,0,,Se você tiver uma daquelas\Nespátulas de silicone,
+Dialogue: 0,0:08:19.75,0:08:23.43,Default,,0,0,0,,às vezes facilita bastante também.
+Dialogue: 0,0:08:24.55,0:08:28.47,Default,,0,0,0,,Trouxe aqui, então, a minha misturinha\Npra colocar em banho-maria.
+Dialogue: 0,0:08:28.54,0:08:34.91,Default,,0,0,0,,E eu vou esperar até que todas essas\Nbolinhas de cera estejam derretidas,
+Dialogue: 0,0:08:34.98,0:08:39.98,Default,,0,0,0,,pra que a gente consiga\Nuniformizar bem essa mistura.
+Dialogue: 0,0:08:40.76,0:08:43.27,Default,,0,0,0,,Aqui já tá fervendo,\Njá começou a derreter.
+Dialogue: 0,0:08:43.34,0:08:47.19,Default,,0,0,0,,Cuidado na hora de pegar\Npor causa do vapor quente.
+Dialogue: 0,0:08:50.20,0:08:52.79,Default,,0,0,0,,Aqui já temos praticamente\Na mistura totalmente derretida.
+Dialogue: 0,0:08:52.86,0:08:56.73,Default,,0,0,0,,A gente dá uma mexidinha\Npra ficar bem uniforme.
+Dialogue: 0,0:08:56.80,0:09:01.07,Default,,0,0,0,,Vou diminuir o fogo, porque não tem\Nmais necessidade dele tão forte.
+Dialogue: 0,0:09:01.14,0:09:13.77,Default,,0,0,0,,E vou incorporar aqui nosso\Npigmento junto com o amido.
+Dialogue: 0,0:09:13.84,0:09:19.01,Default,,0,0,0,,Aqui a gente vai mexer\Nmuito bem essa mistura,
+Dialogue: 0,0:09:19.08,0:09:22.09,Default,,0,0,0,,sempre pressionando contra as bordas,
+Dialogue: 0,0:09:22.16,0:09:26.30,Default,,0,0,0,,pra evitar ficar qualquer\Ntipo de bolinha indesejada.
+Dialogue: 0,0:09:28.45,0:09:30.65,Default,,0,0,0,,Mistura muito bem.
+Dialogue: 0,0:09:31.77,0:09:41.05,Default,,0,0,0,,E aí, com a nossa mistura ainda líquida,\Neu vou colocar no pote.
+Dialogue: 0,0:09:48.77,0:09:52.27,Default,,0,0,0,,Agora eu vou esperar isso aqui esfriar\Nem temperatura ambiente mesmo
+Dialogue: 0,0:09:52.34,0:09:54.23,Default,,0,0,0,,e eu já mostro pra vocês.
