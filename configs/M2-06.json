@@ -1,0 +1,1081 @@
+{
+ "saida": "M2-06_Bioglitter.mp4",
+ "cabeca": 0.15,
+ "cauda": 0.6,
+ "partes": [
+  {
+   "fonte": "brutos3/IMG_4629.MOV",
+   "rotacao": 0,
+   "falas": [
+    [
+     23.54,
+     34.88,
+     "junta"
+    ],
+    [
+     40.62,
+     53.64,
+     "junta"
+    ],
+    [
+     54.16,
+     58.22,
+     "frase"
+    ],
+    [
+     65.14,
+     67.52,
+     "frase"
+    ],
+    [
+     73.46,
+     79.34,
+     "frase"
+    ],
+    [
+     79.72,
+     84.14,
+     "junta"
+    ],
+    [
+     84.46,
+     89.22,
+     "frase"
+    ],
+    [
+     98.64,
+     100.52,
+     "junta"
+    ],
+    [
+     100.82,
+     107.5,
+     "frase"
+    ],
+    [
+     107.92,
+     114.82,
+     "frase"
+    ],
+    [
+     115.14,
+     119.4,
+     "junta"
+    ],
+    [
+     119.76,
+     120.48,
+     "frase"
+    ],
+    [
+     124.52,
+     134.56,
+     "junta"
+    ],
+    [
+     134.94,
+     136.94,
+     "frase"
+    ],
+    [
+     148.06,
+     155.36,
+     "junta"
+    ],
+    [
+     155.72,
+     156.72,
+     "junta"
+    ],
+    [
+     157.04,
+     190.58,
+     "frase"
+    ],
+    [
+     203.4,
+     215.18,
+     "frase"
+    ],
+    [
+     215.54,
+     218.72,
+     "frase"
+    ],
+    [
+     219.04,
+     226.54,
+     "junta"
+    ],
+    [
+     226.84,
+     229.18,
+     "junta"
+    ],
+    [
+     229.82,
+     232.5,
+     "frase"
+    ],
+    [
+     237.22,
+     247.64,
+     "frase"
+    ],
+    [
+     248.04,
+     251.24,
+     "frase"
+    ],
+    [
+     260.58,
+     265.62,
+     "frase"
+    ],
+    [
+     272.6,
+     281.78,
+     "frase"
+    ],
+    [
+     337.18,
+     351.58,
+     "frase"
+    ],
+    [
+     362.2,
+     364.78,
+     "frase"
+    ],
+    [
+     365.18,
+     371.9,
+     "frase"
+    ],
+    [
+     372.54,
+     376.84,
+     "junta"
+    ],
+    [
+     377.3,
+     384.76,
+     "frase"
+    ],
+    [
+     389.12,
+     405.66,
+     "junta"
+    ],
+    [
+     409.32,
+     413.04,
+     "frase"
+    ],
+    [
+     418.6,
+     423.26,
+     "frase"
+    ],
+    [
+     423.76,
+     429.04,
+     "frase"
+    ],
+    [
+     429.48,
+     440.84,
+     "frase"
+    ],
+    [
+     442.88,
+     449.04,
+     "junta"
+    ],
+    [
+     449.4,
+     461.02,
+     "junta"
+    ],
+    [
+     461.4,
+     464.12,
+     "frase"
+    ],
+    [
+     464.48,
+     471.24,
+     "frase"
+    ],
+    [
+     483.82,
+     489.46,
+     "fim"
+    ]
+   ],
+   "remocoes": [
+    {
+     "inicio": 289.9,
+     "fim": 329.96,
+     "tipo": "pedido da cliente",
+     "justificativa": "toda a explicação da glicerina sai (pedido: pular a glicerina)",
+     "texto": "Depois a gente vai ter a nossa glicerina vegetal, ela faz parte dessa fórmula como um plastificante... e não tão rígida."
+    },
+    {
+     "inicio": 69.62,
+     "fim": 71.34,
+     "tipo": "refeita",
+     "justificativa": "falso início",
+     "texto": "Vamos falar então dos..."
+    },
+    {
+     "inicio": 232.86,
+     "fim": 236.28,
+     "tipo": "falso início",
+     "justificativa": "'Mas... mais pressa' abandonado",
+     "texto": "Mas... Mais pressa."
+    },
+    {
+     "inicio": 258.08,
+     "fim": 260.1,
+     "tipo": "refeita",
+     "justificativa": "1ª versão",
+     "texto": "Se for usar polvilho, só garante."
+    },
+    {
+     "inicio": 353.46,
+     "fim": 354.58,
+     "tipo": "refeita",
+     "justificativa": "final repetido; a frase anterior já está completa",
+     "texto": "A que você quiser."
+    },
+    {
+     "inicio": 385.4,
+     "fim": 387.8,
+     "tipo": "refeita",
+     "justificativa": "recomeçada",
+     "texto": "Inclusive eu já tenho uma..."
+    },
+    {
+     "inicio": 477.24,
+     "fim": 482.06,
+     "tipo": "refeita",
+     "justificativa": "1ª versão",
+     "texto": "E vou mostrar agora para vocês então quais são os utensílios que a gente vai usar."
+    }
+   ]
+  },
+  {
+   "fonte": "brutos3/IMG_4630.MOV",
+   "rotacao": 0,
+   "falas": [
+    [
+     0.5,
+     8.32,
+     "frase"
+    ],
+    [
+     30.64,
+     36.74,
+     "frase"
+    ],
+    [
+     38.96,
+     42.6,
+     "junta"
+    ],
+    [
+     43.0,
+     44.8,
+     "junta"
+    ],
+    [
+     45.16,
+     59.84,
+     "junta"
+    ],
+    [
+     60.2,
+     63.18,
+     "frase"
+    ],
+    [
+     65.7,
+     69.48,
+     "junta"
+    ],
+    [
+     77.68,
+     90.1,
+     "junta"
+    ],
+    [
+     90.52,
+     97.52,
+     "junta"
+    ],
+    [
+     100.22,
+     102.34,
+     "frase"
+    ],
+    [
+     102.76,
+     109.16,
+     "fim"
+    ]
+   ],
+   "remocoes": [
+    {
+     "inicio": 9.3,
+     "fim": 27.72,
+     "tipo": "refeita",
+     "justificativa": "1ª versão da panelinha + 'pense numa panelinha que não tem problema usar' (abandonado); mantida a refeita",
+     "texto": "A gente tem também uma panelinha... Então, pense em uma panelinha que você pode usar... Então, pensa numa panelinha que não tem problema usar. Com..."
+    },
+    {
+     "inicio": 98.1,
+     "fim": 99.24,
+     "tipo": "refeita",
+     "justificativa": "'De uma...' repetido",
+     "texto": "De uma..."
+    }
+   ]
+  },
+  {
+   "fonte": "brutos3/IMG_4631.MOV",
+   "rotacao": 0,
+   "falas": [
+    [
+     0.0,
+     6.48,
+     "junta"
+    ],
+    [
+     6.82,
+     8.24,
+     "junta"
+    ],
+    [
+     11.62,
+     12.66,
+     "frase"
+    ],
+    [
+     12.96,
+     20.92,
+     "junta"
+    ],
+    [
+     21.32,
+     24.6,
+     "frase"
+    ],
+    [
+     24.9,
+     26.84,
+     "frase",
+     0.1
+    ],
+    [
+     29.68,
+     32.12,
+     "junta"
+    ],
+    [
+     33.9,
+     42.04,
+     "junta"
+    ],
+    [
+     42.56,
+     45.76,
+     "junta"
+    ],
+    [
+     46.4,
+     53.1,
+     "frase"
+    ],
+    [
+     53.48,
+     63.5,
+     "junta"
+    ],
+    [
+     64.08,
+     68.2,
+     "frase"
+    ],
+    [
+     68.66,
+     72.56,
+     "frase"
+    ],
+    [
+     76.26,
+     83.8,
+     "junta"
+    ],
+    [
+     84.22,
+     87.68,
+     "fim"
+    ]
+   ],
+   "remocoes": [
+    {
+     "inicio": 9.82,
+     "fim": 11.02,
+     "tipo": "falso início",
+     "justificativa": "'Nessa...' corrigido para 'Dessa forma'",
+     "texto": "Nessa..."
+    },
+    {
+     "inicio": 26.84,
+     "fim": 28.96,
+     "tipo": "refeita",
+     "justificativa": "'E eu separei também...' recomeçado",
+     "texto": "E eu separei também..."
+    }
+   ]
+  },
+  {
+   "fonte": "brutos3/IMG_4633.MOV",
+   "rotacao": 0,
+   "falas": [
+    [
+     0.0,
+     4.28,
+     "frase"
+    ],
+    [
+     42.62,
+     47.0,
+     "junta"
+    ],
+    [
+     47.64,
+     49.0,
+     "junta"
+    ],
+    [
+     49.52,
+     54.2,
+     "frase"
+    ],
+    [
+     55.64,
+     58.94,
+     "frase"
+    ],
+    [
+     59.26,
+     60.36,
+     "frase"
+    ],
+    [
+     61.04,
+     62.76,
+     "frase"
+    ],
+    [
+     63.34,
+     68.88,
+     "junta"
+    ],
+    [
+     69.6,
+     71.94,
+     "frase"
+    ],
+    [
+     78.12,
+     79.94,
+     "junta"
+    ],
+    [
+     82.66,
+     85.1,
+     "frase"
+    ],
+    [
+     85.54,
+     87.62,
+     "junta"
+    ],
+    [
+     88.66,
+     90.42,
+     "frase"
+    ],
+    [
+     105.58,
+     111.72,
+     "frase"
+    ],
+    [
+     112.48,
+     116.1,
+     "frase"
+    ],
+    [
+     118.94,
+     121.28,
+     "frase"
+    ],
+    [
+     122.08,
+     124.68,
+     "junta"
+    ],
+    [
+     125.5,
+     128.88,
+     "frase"
+    ],
+    [
+     132.1,
+     133.74,
+     "junta"
+    ],
+    [
+     135.62,
+     139.38,
+     "fim"
+    ]
+   ],
+   "manter_trechos": [
+    [
+     10.0,
+     15.5
+    ],
+    [
+     90.5,
+     96.5
+    ]
+   ],
+   "remocoes": [
+    {
+     "inicio": 116.66,
+     "fim": 118.62,
+     "tipo": "refeita",
+     "justificativa": "'eu vou mexer bem' repetido",
+     "texto": "eu vou mexer bem"
+    },
+    {
+     "inicio": 129.54,
+     "fim": 131.62,
+     "tipo": "comentário à parte",
+     "justificativa": "comentário consigo mesma",
+     "texto": "Tá, mas aqui tá misturado."
+    }
+   ]
+  },
+  {
+   "fonte": "brutos3/IMG_4634.MOV",
+   "rotacao": 0,
+   "falas": [
+    [
+     3.72,
+     13.18,
+     "junta"
+    ],
+    [
+     13.58,
+     19.76,
+     "frase"
+    ],
+    [
+     20.62,
+     24.46,
+     "junta"
+    ],
+    [
+     24.76,
+     29.94,
+     "junta"
+    ],
+    [
+     30.46,
+     36.06,
+     "frase"
+    ],
+    [
+     37.22,
+     41.08,
+     "frase"
+    ],
+    [
+     41.86,
+     46.04,
+     "junta"
+    ],
+    [
+     46.46,
+     48.38,
+     "junta"
+    ],
+    [
+     49.54,
+     52.08,
+     "junta"
+    ],
+    [
+     52.64,
+     57.62,
+     "frase"
+    ],
+    [
+     58.44,
+     65.5,
+     "fim"
+    ]
+   ],
+   "manter_trechos": [
+    [
+     0.3,
+     3.6
+    ]
+   ]
+  },
+  {
+   "fonte": "brutos3/IMG_4683.MOV",
+   "rotacao": 0,
+   "falas": [
+    [
+     0.1,
+     2.78,
+     "junta"
+    ],
+    [
+     3.4,
+     10.46,
+     "frase"
+    ],
+    [
+     17.38,
+     24.56,
+     "junta"
+    ],
+    [
+     25.08,
+     26.6,
+     "frase",
+     0.1
+    ],
+    [
+     29.66,
+     31.68,
+     "frase"
+    ],
+    [
+     31.98,
+     35.68,
+     "junta"
+    ],
+    [
+     36.0,
+     37.38,
+     "junta"
+    ],
+    [
+     39.42,
+     49.64,
+     "frase"
+    ],
+    [
+     51.1,
+     52.38,
+     "frase"
+    ],
+    [
+     53.02,
+     55.28,
+     "frase"
+    ],
+    [
+     58.0,
+     60.04,
+     "frase"
+    ],
+    [
+     61.12,
+     64.16,
+     "junta"
+    ],
+    [
+     64.58,
+     68.4,
+     "frase"
+    ],
+    [
+     71.78,
+     75.44,
+     "frase"
+    ],
+    [
+     76.78,
+     78.04,
+     "junta"
+    ],
+    [
+     79.36,
+     80.62,
+     "junta"
+    ],
+    [
+     81.0,
+     83.72,
+     "frase"
+    ],
+    [
+     85.26,
+     88.12,
+     "frase"
+    ],
+    [
+     90.08,
+     101.12,
+     "junta"
+    ],
+    [
+     101.68,
+     112.22,
+     "frase"
+    ],
+    [
+     130.3,
+     131.46,
+     "frase"
+    ],
+    [
+     131.78,
+     134.78,
+     "junta"
+    ],
+    [
+     135.7,
+     145.34,
+     "junta"
+    ],
+    [
+     145.64,
+     165.48,
+     "frase"
+    ],
+    [
+     193.16,
+     195.66,
+     "junta"
+    ],
+    [
+     196.58,
+     205.68,
+     "frase"
+    ],
+    [
+     209.88,
+     212.7,
+     "fim"
+    ]
+   ],
+   "manter_trechos": [
+    [
+     112.3,
+     117.5
+    ],
+    [
+     186.0,
+     191.0
+    ]
+   ],
+   "remocoes": [
+    {
+     "inicio": 11.24,
+     "fim": 12.06,
+     "tipo": "hesitação",
+     "texto": "É..."
+    },
+    {
+     "inicio": 26.6,
+     "fim": 29.04,
+     "tipo": "refeita",
+     "justificativa": "'A gente quer...' recomeçado depois",
+     "texto": "A gente quer..."
+    },
+    {
+     "inicio": 37.76,
+     "fim": 38.74,
+     "tipo": "comentário à parte",
+     "texto": "Pronto."
+    },
+    {
+     "inicio": 69.08,
+     "fim": 71.2,
+     "tipo": "falso início",
+     "texto": "E aí o que eu vou fazer é que eu vou..."
+    }
+   ]
+  },
+  {
+   "fonte": "brutos3/IMG_4684.MOV",
+   "rotacao": 0,
+   "falas": [
+    [
+     21.6,
+     23.36,
+     "junta"
+    ],
+    [
+     24.2,
+     26.28,
+     "junta"
+    ],
+    [
+     27.04,
+     28.38,
+     "junta"
+    ],
+    [
+     28.68,
+     31.28,
+     "frase"
+    ],
+    [
+     31.6,
+     35.8,
+     "frase"
+    ],
+    [
+     36.64,
+     37.5,
+     "frase"
+    ],
+    [
+     39.42,
+     47.36,
+     "junta"
+    ],
+    [
+     47.88,
+     49.28,
+     "frase"
+    ],
+    [
+     49.8,
+     51.78,
+     "frase"
+    ],
+    [
+     52.2,
+     56.66,
+     "frase"
+    ],
+    [
+     57.36,
+     59.24,
+     "junta"
+    ],
+    [
+     60.12,
+     61.84,
+     "junta"
+    ],
+    [
+     63.18,
+     65.56,
+     "frase"
+    ],
+    [
+     71.88,
+     75.24,
+     "frase"
+    ],
+    [
+     76.52,
+     80.72,
+     "frase"
+    ],
+    [
+     81.86,
+     87.0,
+     "frase"
+    ],
+    [
+     88.3,
+     89.56,
+     "frase"
+    ],
+    [
+     100.84,
+     102.24,
+     "junta"
+    ],
+    [
+     102.86,
+     110.14,
+     "frase"
+    ],
+    [
+     111.82,
+     114.38,
+     "junta"
+    ],
+    [
+     114.96,
+     116.22,
+     "junta"
+    ],
+    [
+     117.24,
+     118.64,
+     "fim"
+    ]
+   ],
+   "manter_trechos": [
+    [
+     89.6,
+     94.0
+    ]
+   ],
+   "remocoes": [
+    {
+     "inicio": 97.38,
+     "fim": 99.58,
+     "tipo": "refeita",
+     "justificativa": "recomeçada",
+     "texto": "E aí vocês vão perceber que se você..."
+    }
+   ]
+  },
+  {
+   "fonte": "brutos3/IMG_4695.MOV",
+   "rotacao": 0,
+   "falas": [
+    [
+     0.88,
+     8.96,
+     "junta"
+    ],
+    [
+     9.3,
+     17.16,
+     "junta"
+    ],
+    [
+     17.72,
+     21.16,
+     "junta"
+    ],
+    [
+     21.6,
+     24.1,
+     "frase"
+    ],
+    [
+     25.1,
+     26.86,
+     "junta"
+    ],
+    [
+     27.36,
+     28.84,
+     "fim"
+    ]
+   ]
+  },
+  {
+   "fonte": "brutos3/1208.mp4",
+   "rotacao": 0,
+   "falas": [
+    [
+     0.06,
+     10.22,
+     "junta"
+    ],
+    [
+     10.68,
+     12.86,
+     "junta"
+    ],
+    [
+     13.26,
+     26.16,
+     "junta"
+    ],
+    [
+     26.66,
+     31.72,
+     "junta"
+    ],
+    [
+     32.26,
+     34.04,
+     "junta"
+    ],
+    [
+     34.42,
+     40.04,
+     "junta"
+    ],
+    [
+     40.46,
+     42.68,
+     "frase"
+    ],
+    [
+     43.54,
+     46.2,
+     "frase"
+    ],
+    [
+     46.68,
+     54.84,
+     "junta"
+    ],
+    [
+     55.44,
+     58.74,
+     "junta"
+    ],
+    [
+     59.28,
+     65.7,
+     "frase"
+    ],
+    [
+     66.22,
+     69.08,
+     "frase"
+    ],
+    [
+     69.72,
+     71.36,
+     "junta"
+    ],
+    [
+     71.74,
+     79.88,
+     "junta"
+    ],
+    [
+     80.36,
+     83.76,
+     "junta"
+    ],
+    [
+     84.2,
+     87.48,
+     "junta"
+    ],
+    [
+     87.94,
+     89.42,
+     "fim"
+    ]
+   ],
+   "hdr": false
+  }
+ ]
+}

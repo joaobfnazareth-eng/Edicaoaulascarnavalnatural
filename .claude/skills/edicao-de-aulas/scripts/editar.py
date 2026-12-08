@@ -149,7 +149,7 @@ def edl(cfg, quadros, dur_fonte):
         ov = [x for x in anot if x["inicio"] < b and x["fim"] > a]
         if ov:
             tipo = "; ".join(sorted({x["tipo"] for x in ov}))
-            just = " | ".join(x["justificativa"] for x in ov)
+            just = " | ".join(x.get("justificativa", x["tipo"]) for x in ov)
             texto = " | ".join(x.get("texto", "") for x in ov if x.get("texto"))
         else:
             tipo, just, texto = "pausa", f"pausa de {b-a:.2f}s encurtada (sem fala)", ""

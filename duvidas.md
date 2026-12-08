@@ -184,3 +184,21 @@ Montagem: apresentação na mesa (4650) → utensílios (4651) → pesagem, mist
    - "Então se você quer continuar nessa jornada comigo, eu vou deixar o link do…" (ficou "Eu vou deixar o link do curso aqui embaixo").
 3. **Frase incompleta mantida:** "Então… existe uma certa distância entre o impacto do meu trabalho" (final ~1:12). Você recomeça com "Então eu te peço de todo o coração…" e não há versão completa. → Ok manter ou prefere cortar essa frase?
 4. Sem legenda (a aula toda é falada para a câmera). Rotação 1,2°.
+
+## M2-06 Bioglitter (brutos IMG_4629, 4630, 4631, 4633, 4634, 4683, 4684, 4695 + 1208.mp4 → final ~14:29)
+
+Montagem: apresentação na mesa (4629) → utensílios (4630, 4631) → pesagem da mica, ágar-ágar na panela, amido na água fria (4633, 4634) → cozimento com o pigmento (4683, dia 24/11) → espalhar na forma (4684) → seco, 3 dias depois (4695) → quebrar em escamas, moedor e dica de uso (1208.mp4). Legenda pequena só nos trechos sem rosto.
+
+1. **Glicerina (seu pedido):**
+   - Saiu toda a explicação da glicerina na abertura (bruto 4629 4:49–5:30): "Depois a gente vai ter a nossa glicerina vegetal… plastificante… e não tão rígida."
+   - Não encontrei glicerina sendo colocada na mistura em nenhum arquivo da pasta. No cozimento que entrou (4683, de 24/11) só entram a água com ágar-ágar, a água com amido e o pigmento.
+   - Na pasta faltam o IMG_4632 e os IMG_4640–4642, que devem ter a glicerina do dia 23. Esses não entraram.
+   - Também não há nenhuma menção à glicerina em outro ponto da aula.
+2. **Cozimento gravado duas vezes:** no dia 23/11 (4635–4639) o cozimento termina no gel, sem pigmento e sem espalhar. No dia 24/11 (4683) você refez tudo com o pigmento. Usei o do dia 24, que é a última versão e está completo. → Por isso, no meio da aula, a roupa muda de verde para azul escuro (só aparecem as mãos).
+3. **Abertura:** você diz que vai "trocar a cor para no final mostrar a mistura dos dois bioglitters". Essa mistura não aparece no final (o 1208.mp4 mostra só um). → Tem um clipe disso, ou corto essa promessa?
+4. **1208.mp4:** é um vídeo vertical, então ficou com faixas pretas dos lados. Ele não é HDR como os outros, mas a cor ficou natural.
+5. **Emendas para escutar:**
+   - "Vai ser muito rápido. / Já estava começando a ferver" (corte antes de "a gente quer…", que você recomeça logo depois);
+   - "Não tem problema se for novinho. / Separei também algumas colheres".
+6. **Utensílios:** a explicação da panelinha foi refeita. Ficou a 2ª versão ("A gente tem também uma panelinha… ela vai direto no fogo"). Saiu "pensa numa panelinha que não tem problema usar", que tinha sido abandonada no meio.
+7. Na transcrição automática, o ágar-ágar aparece como "HH". Na legenda está corrigido.
