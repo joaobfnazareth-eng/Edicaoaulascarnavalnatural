@@ -1,0 +1,62 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 512
+PlayResY: 288
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,11,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,0.8,0.4,2,20,20,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:04:00.70,0:04:04.88,Default,,0,0,0,,Para falar aqui rapidamente sobre\Nos utensílios que eu estou usando,
+Dialogue: 0,0:04:04.95,0:04:11.76,Default,,0,0,0,,a balancinha de sempre, um pote, dois\Npotinhos para conseguir fazer as pesagens,
+Dialogue: 0,0:04:11.83,0:04:15.12,Default,,0,0,0,,colher para misturar e aqui\Neu vou usar também um funil
+Dialogue: 0,0:04:15.19,0:04:19.74,Default,,0,0,0,,que é para me auxiliar a colocar\No óleo dentro do vidro, só isso.
+Dialogue: 0,0:04:19.81,0:04:25.36,Default,,0,0,0,,Eu vou usar esse vidro aqui como\Nembalagem, que é um conta-gota,
+Dialogue: 0,0:04:25.43,0:04:31.40,Default,,0,0,0,,porque eu acho que ele facilita\Nna aplicação do iluminador corporal.
+Dialogue: 0,0:04:32.06,0:04:35.34,Default,,0,0,0,,Então, bora lá pesar\Nos nossos ingredientes.
+Dialogue: 0,0:04:35.41,0:04:41.11,Default,,0,0,0,,Vou começar com o TACC, óleo\Nde coco fracionado, esse aqui.
+Dialogue: 0,0:04:48.21,0:04:49.70,Default,,0,0,0,,Passou um pouquinho, mas não tem problema.
+Dialogue: 0,0:04:49.77,0:04:55.17,Default,,0,0,0,,Agora eu vou pesar o meu coco caprilato.
+Dialogue: 0,0:05:01.08,0:05:03.92,Default,,0,0,0,,Ele é visivelmente mais levinho.
+Dialogue: 0,0:05:03.99,0:05:09.87,Default,,0,0,0,,Agora eu já posso até misturar aqui\Nos dois só pesei separado pra caso tivesse
+Dialogue: 0,0:05:09.94,0:05:17.64,Default,,0,0,0,,algum erro eu já vou aproveitar esse\Npotinho mesmo pra pesar o pigmento
+Dialogue: 0,0:05:23.72,0:05:27.44,Default,,0,0,0,,mais uma vez quando a gente tá\Ntrabalhando com pigmento vocês vão ver
+Dialogue: 0,0:05:27.51,0:05:33.08,Default,,0,0,0,,que tudo depende muito de qual\Né o pigmento que a gente tá usando aqui ó,
+Dialogue: 0,0:05:33.15,0:05:35.36,Default,,0,0,0,,que eu sempre falo sobre\Nas pedrinhas, tá vendo?
+Dialogue: 0,0:05:35.43,0:05:36.72,Default,,0,0,0,,Aqui dá pra ver bem.
+Dialogue: 0,0:05:36.79,0:05:41.82,Default,,0,0,0,,A gente vai esmagar bem essas pedrinhas\Npra não ficar dentro do nosso óleo.
+Dialogue: 0,0:05:41.89,0:05:44.60,Default,,0,0,0,,Aqui eu tô usando\Numa quantidade alta de pigmento,
+Dialogue: 0,0:05:44.67,0:05:48.04,Default,,0,0,0,,porque eu quero\Num iluminador bem brilhante.
+Dialogue: 0,0:05:48.11,0:05:52.74,Default,,0,0,0,,Mas caso você queira fazer\Nalgo mais suave, sem problemas,
+Dialogue: 0,0:05:52.81,0:05:56.46,Default,,0,0,0,,é só diminuir a quantidade de pigmento\Nque você tá adicionando, tá bom?
+Dialogue: 0,0:05:56.53,0:05:59.96,Default,,0,0,0,,E aí eu vou, com a minha colher,\Napertar isso bem.
+Dialogue: 0,0:06:00.03,0:06:02.00,Default,,0,0,0,,Como eu reaproveitei o pote,
+Dialogue: 0,0:06:02.07,0:06:05.80,Default,,0,0,0,,esse pote já tem um pouquinho\Nde emoliente no fundo,
+Dialogue: 0,0:06:05.87,0:06:10.62,Default,,0,0,0,,aí não tem problema,\Na gente aperta bem e mistura aqui.
+Dialogue: 0,0:06:11.86,0:06:15.35,Default,,0,0,0,,Talvez fosse mais fácil\Nfazer o contrário, tá?
+Dialogue: 0,0:06:15.79,0:06:18.63,Default,,0,0,0,,Colocar o óleo aqui dentro ao invés de...
+Dialogue: 0,0:06:18.75,0:06:23.88,Default,,0,0,0,,Assim eu consigo aproveitar ainda\Nmais qualquer gotinha de pigmento.
+Dialogue: 0,0:06:23.95,0:06:26.98,Default,,0,0,0,,Essa mica dourada\Neu acho ela super bonita.
+Dialogue: 0,0:06:27.05,0:06:28.78,Default,,0,0,0,,E agora é misturar, tá?
+Dialogue: 0,0:06:28.85,0:06:32.42,Default,,0,0,0,,Quebrar qualquer bolinha que tenha.
+Dialogue: 0,0:06:32.49,0:06:34.38,Default,,0,0,0,,Olha que efeito lindo que já está.
+Dialogue: 0,0:06:34.45,0:06:41.34,Default,,0,0,0,,O que a gente está fazendo aqui é uma\Ndispersão desses pigmentos no emoliente.
+Dialogue: 0,0:06:41.41,0:06:44.58,Default,,0,0,0,,Então quanto melhor\Na gente dispersar, melhor.
+Dialogue: 0,0:06:44.65,0:06:51.66,Default,,0,0,0,,Mas vocês vão ver também, vou mostrar,\Nque com o tempo vai separar um pouquinho.
+Dialogue: 0,0:06:51.73,0:06:55.32,Default,,0,0,0,,É uma característica dessa fórmula,\Neu quis manter ela bem simples.
+Dialogue: 0,0:06:55.39,0:06:57.42,Default,,0,0,0,,Então vai separar um pouquinho,
+Dialogue: 0,0:06:57.49,0:07:04.75,Default,,0,0,0,,mas é só a gente agitar esse óleo\Nantes de usar e pronto, tá feito.
+Dialogue: 0,0:07:04.82,0:07:06.58,Default,,0,0,0,,Só isso, muito fácil, né?
+Dialogue: 0,0:07:06.65,0:07:11.78,Default,,0,0,0,,E aí eu vou usar o meu funilzinho,\Nsenão seria impossível de fazer isso.
+Dialogue: 0,0:07:15.42,0:07:16.42,Default,,0,0,0,,Pra...
+Dialogue: 0,0:07:24.52,0:07:30.37,Default,,0,0,0,,Raspa bem, que a gente quer\Naproveitar o máximo tudo aqui.
+Dialogue: 0,0:07:32.56,0:07:35.70,Default,,0,0,0,,Uma pequena cagadinha, sempre normal.
+Dialogue: 0,0:07:35.77,0:07:37.18,Default,,0,0,0,,Certinho nesse vidro.
+Dialogue: 0,0:07:37.25,0:07:38.06,Default,,0,0,0,,Maravilhoso.
+Dialogue: 0,0:09:46.74,0:09:50.80,Default,,0,0,0,,Se eu quiser eu posso ir\Nconstruindo esse brilho em camadas.
+Dialogue: 0,0:10:38.62,0:10:40.26,Default,,0,0,0,,Olha esse efeito, que bonito.
+Dialogue: 0,0:10:40.33,0:10:42.38,Default,,0,0,0,,Na luz agora eu tô dando pra ver bem.

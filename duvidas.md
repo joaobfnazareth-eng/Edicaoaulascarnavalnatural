@@ -140,6 +140,20 @@ Montagem: apresentação dos ingredientes na mesa (4655) → utensílios e embal
    - "Se você já fez a sombra…" foi dito 3 vezes; ficou a última (~0:42).
 7. **Legenda:** confira duas palavras que não deu para entender bem:
    - "vai bem devagar na hora de [colocar]" (final ~7:50);
-   - "às vezes entra um pouco de ar e faz essas [bolhinhas]" (final ~12:24).
-   Na fala da pesagem, "TCM" está escrito como sigla.
+   - "às vezes entra um pouco de ar e faz essas cagadinhas" (final ~12:24). Deixei como você falou; no M2-08 você usa a mesma palavra.
+   O ingrediente está escrito "TACC", como você soletra no iluminador.
 8. Rotação: mesa 1,6°; closes de processo sem rotação; complemento (4667) 0,9°.
+
+## M2-08 Iluminador corporal líquido (brutos IMG_4650, 4651, 4652, 4653, 4666, 4676 → final ~10:59)
+
+Montagem: apresentação na mesa (4650) → utensílios (4651) → pesagem, mistura e funil (4652) → fechamento na mesa (4653) → "voltando no dia seguinte", frasco separado e agitado (4666) → efeito na pele, dourado e prateado (4676). Legenda pequena só nos trechos sem rosto (final 4:01–7:39 e pedaços da demonstração na pele, ~9:39–10:42).
+
+1. **Pode estar faltando parte da aula:**
+   - **IMG_4651 começa no meio da frase:** "…para falar aqui rapidamente sobre os utensílios…". No final o trecho funciona (vem logo depois de "não tem muito mistério"), mas pode ter havido uma introdução dos utensílios antes.
+   - **Números que não estão em nenhuma pasta:** IMG_4654, 4665, 4670, 4671, 4672, 4674, 4675 e 4677. → Algum desses é do iluminador, do gloss ou da sombra (ex.: a pesagem da sombra, IMG_4644/4645)?
+   - **Fim:** a aula termina na demonstração na pele ("…o dourado com essa mica específica que eu usei, eu achei ele menos brilhantinho, é isso"). Não achei uma fala de fechamento depois disso. → Está ok terminar assim?
+2. **IMG_4678 (6 s) não entrou:** a fala é ininteligível e parece ser só a câmera desligando.
+3. **Abertura:** na frase "…pode ser usado em qualquer outra ocasião que você queira dar um destaque", usei a 1ª versão. A 2ª ("…ocasião em que você queira ficar, sair…") estava truncada.
+4. **Ação em silêncio mantida (encurtada):** derramar os emolientes, amassar o pigmento, misturar, passar pelo funil, agitar o frasco no dia seguinte e espalhar na pele (3 a 8 s cada).
+5. **Legenda:** o "funilzinho" (final ~7:07) a transcrição ouviu como "punhozinho". Corrigi pela imagem.
+6. Rotação: mesa 0,9° no dia 1. Fechamento (4653) sem rotação, como os closes.
