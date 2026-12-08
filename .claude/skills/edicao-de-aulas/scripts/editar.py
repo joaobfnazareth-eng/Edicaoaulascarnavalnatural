@@ -7,6 +7,10 @@ Config:
          rotulos: "manter" (não mexe na pausa), "meio" (dentro da frase), "virgula", "frase"
   cabeca, cauda: folga antes da primeira / depois da última fala (s)
   remocoes: lista de {inicio, fim, tipo, justificativa, texto} para anotar a EDL
+  partes: (opcional) aula montada de vários brutos, em ordem: [{fonte, falas, rotacao?, ...}, ...];
+          cada parte herda cabeca/cauda/rotacao/hdr/sem_comprimir do topo. Junção entre partes = corte seco.
+  manter_trechos: (opcional, por parte) [[ini, fim], ...] mantidos inteiros, sem compressão de silêncio
+          (processo em silêncio que o aluno precisa ver). Entram na ordem do tempo junto com as falas.
 """
 import sys, json, csv, os, subprocess, wave
 import numpy as np
@@ -50,9 +54,11 @@ def refinar(falas, wav16, frac=0.45):
     out = []
     for f in falas:
         A, B = f[0], f[1]
-        ia, ib = int((A - 0.1) * 100), min(int((B + 0.1) * 100), n)
+        ia, ib = max(0, int((A - 0.1) * 100)), min(int((B + 0.1) * 100), n)
         idx = np.where(on[ia:ib])[0]
         g = list(f)
+        if len(f) > 4 and f[4] == "silencio":
+            out.append(g); continue
         if len(idx):
             g[0] = max(A - 0.1, (ia + idx[0]) / 100)
             if len(f) <= 3:   # fim marcado à mão (corte exato) não é mexido
@@ -63,7 +69,7 @@ def refinar(falas, wav16, frac=0.45):
 def montar_trechos(cfg, wav16=None):
     falas = refinar(cfg["falas"], wav16) if wav16 else cfg["falas"]
     trechos = []
-    ini = falas[0][0] - cfg.get("cabeca", 0.25)
+    ini = max(0.0, falas[0][0] - cfg.get("cabeca", 0.25))
     for i, f in enumerate(falas):
         a, b, rot = f[0], f[1], f[2]
         pos_max = f[3] if len(f) > 3 else None  # corte exato no fim da fala (emenda no meio de tomada)
@@ -247,33 +253,83 @@ def video(fonte, quadros, tmp, cfg):
     print(f"video: {cur_len} quadros, {sum(dis)} dissolves")
     return o
 
+HERDA = ("cabeca", "cauda", "rotacao", "hdr", "dissolve", "largura", "altura", "sem_comprimir", "remocoes")
+
+def partes_da_cfg(cfg):
+    """Uma aula pode juntar vários brutos: cfg["partes"] = [{fonte, falas, ...}, ...] em ordem.
+    Cada parte herda cabeca/cauda/rotacao/hdr... do topo, salvo se definir o seu (ex.: close de
+    processo com "rotacao": 0). Sem "partes", a própria cfg é a única parte."""
+    if "partes" not in cfg:
+        return [cfg]
+    out = []
+    for p in cfg["partes"]:
+        q_ = {k: cfg[k] for k in HERDA if k in cfg}
+        q_.update(p)
+        out.append(q_)
+    return out
+
+def preparar_parte(p, raiz):
+    fonte = os.path.join(raiz, p["fonte"])
+    dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                         "-of", "csv=p=0", fonte]))
+    wav16 = os.path.join(raiz, "audio", os.path.splitext(os.path.basename(p["fonte"]))[0] + ".wav")
+    if p.get("manter_trechos"):
+        p = dict(p)
+        extra = [[a, b, "frase", 0.0, "silencio"] for a, b in p["manter_trechos"]]
+        p["falas"] = sorted(list(p.get("falas", [])) + extra, key=lambda f: f[0])
+        p["sem_comprimir"] = list(p.get("sem_comprimir", [])) + [list(x) for x in p["manter_trechos"]]
+    quadros = montar_trechos(p, wav16)
+    quadros = comprimir(p, quadros, wav16)
+    keep, linhas = edl(p, quadros, dur)
+    return fonte, dur, quadros, keep, linhas
+
 def main():
     cfg = json.load(open(sys.argv[1]))
     base = os.path.dirname(os.path.abspath(sys.argv[1]))
     # raiz do projeto: cfg["raiz"] ou a pasta acima de configs/
     raiz = cfg.get("raiz") or os.path.dirname(base)
-    fonte = os.path.join(raiz, cfg["fonte"])
-    dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
-                                         "-of", "csv=p=0", fonte]))
-    wav16 = os.path.join(raiz, "audio", os.path.splitext(os.path.basename(cfg["fonte"]))[0] + ".wav")
-    quadros = montar_trechos(cfg, wav16)
-    quadros = comprimir(cfg, quadros, wav16)
-    keep, linhas = edl(cfg, quadros, dur)
     nome = os.path.splitext(cfg["saida"])[0]
-    json.dump({"fonte": cfg["fonte"], "duracao_fonte": round(dur, 3),
-               "duracao_final": round(sum(b - a for a, b in keep), 3),
-               "trechos_mantidos": [{"inicio": round(a, 3), "fim": round(b, 3),
-                                     "inicio_tc": tc(a), "fim_tc": tc(b)} for a, b in keep],
-               "remocoes": linhas}, open(os.path.join(raiz, "cortes", nome + ".edl.json"), "w"),
+    partes = partes_da_cfg(cfg)
+    prep = [preparar_parte(p, raiz) for p in partes]
+    linhas_tot, mantidos, t_final = [], [], 0.0
+    for p, (fonte, dur, quadros, keep, linhas) in zip(partes, prep):
+        for l in linhas:
+            l2 = {"fonte": p["fonte"]}; l2.update(l); linhas_tot.append(l2)
+        for a, b in keep:
+            mantidos.append({"fonte": p["fonte"], "inicio": round(a, 3), "fim": round(b, 3),
+                             "inicio_tc": tc(a), "fim_tc": tc(b), "no_final": tc(t_final)})
+            t_final += b - a
+        print(f"{p['fonte']}: {dur:.1f}s -> {sum(b-a for a,b in keep):.1f}s em {len(keep)} trechos")
+    dur_fontes = sum(x[1] for x in prep)
+    json.dump({"fontes": [p["fonte"] for p in partes], "duracao_fonte": round(dur_fontes, 3),
+               "duracao_final": round(t_final, 3), "trechos_mantidos": mantidos,
+               "remocoes": linhas_tot}, open(os.path.join(raiz, "cortes", nome + ".edl.json"), "w"),
               ensure_ascii=False, indent=1)
     with open(os.path.join(raiz, "cortes", nome + ".edl.csv"), "w", newline="") as fh:
-        wcsv = csv.DictWriter(fh, fieldnames=list(linhas[0].keys())); wcsv.writeheader(); wcsv.writerows(linhas)
-    print(f"fonte {dur:.1f}s -> final {sum(b-a for a,b in keep):.1f}s em {len(keep)} trechos, {len(linhas)} remoções")
+        wcsv = csv.DictWriter(fh, fieldnames=list(linhas_tot[0].keys())); wcsv.writeheader(); wcsv.writerows(linhas_tot)
+    print(f"total: fontes {dur_fontes:.1f}s -> final {t_final:.1f}s ({len(mantidos)} trechos, {len(linhas_tot)} remoções)")
     if "--so-edl" in sys.argv:
         return
     tmp = os.path.join(raiz, "tmp", nome); os.makedirs(tmp, exist_ok=True)
-    a = audio(fonte, quadros, tmp)
-    v = video(fonte, quadros, tmp, cfg)
+    auds, vids = [], []
+    for k, (p, (fonte, dur, quadros, keep, linhas)) in enumerate(zip(partes, prep)):
+        tk = os.path.join(tmp, f"parte{k:02d}") if len(partes) > 1 else tmp
+        os.makedirs(tk, exist_ok=True)
+        auds.append(audio(fonte, quadros, tk))
+        vids.append(video(fonte, quadros, tk, p))
+    if len(partes) > 1:
+        lst = os.path.join(tmp, "partes.txt")
+        open(lst, "w").write("".join(f"file '{v}'\n" for v in vids))
+        v = os.path.join(tmp, "video_total.mp4")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", v], check=True)
+        xs = []
+        for a_ in auds:
+            w = wave.open(a_); xs.append(np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16))
+        a = os.path.join(tmp, "editado_total.wav")
+        ww = wave.open(a, "w"); ww.setnchannels(2); ww.setsampwidth(2); ww.setframerate(SR)
+        ww.writeframes(np.concatenate(xs).tobytes()); ww.close()
+    else:
+        a, v = auds[0], vids[0]
     final = os.path.join(raiz, "finais", cfg["saida"])
     af = "loudnorm=I=-16:TP=-1.5:LRA=11" if cfg.get("normalizar", True) else "anull"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", v, "-i", a, "-map", "0:v", "-map", "1:a",

@@ -109,3 +109,19 @@ Aula com muitas refeitas (mais de 20). Regra aplicada em todas: fica a última v
 3. **Pausas cortadas** (bruto 09:58, 10:22, 13:40, 14:26): ela gesticulando ou pensando, sem demonstração.
 4. **Fechamento:** mantive a última versão ("Acho que com isso vocês já conseguem ter uma base melhor sobre os pigmentos e a gente já consegue finalmente começar a praticar."). A anterior terminava com "colocar a mão na massa".
 5. **"mica sintética":** a transcrição automática ouviu "micossintética", mas é só grafia, e o áudio está normal.
+
+## M2-07 Sombra multifuncional (brutos IMG_4643, 4646, 4648, 4649, 4673 → final ~8:40)
+
+Montagem: abertura na mesa (4643) → processo em close (4646 derretendo, 4648 pigmento + amido, 4649 colocando no pote) → demonstração no rosto (4673). Legenda pequena só no trecho sem rosto (final 5:40–7:11).
+
+1. **Pode estar faltando parte da aula:**
+   - **Pesagem:** a abertura termina em "Então bora lá começar!" e o clipe seguinte já começa com "Trouxe aqui então a minha misturinha…". Os números IMG_4644 e IMG_4645 (gravados entre 15:05 e 15:16 do dia 23/11) não estão na pasta. → Era a pesagem? Se sim, suba esses arquivos que eu encaixo.
+   - **Fechamento:** o roteiro termina com "nossa sombra multifuncional está pronta… mandem fotos lá no grupo", mas não achei essa fala. A aula termina em "Ficou super bonito." (4673). → Tem um clipe de fechamento?
+2. **IMG_4647 não entrou:** é a mesma fala de IMG_4648 ("Aqui já começou a derreter"), gravada 30 s antes. Usei a 4648, que é mais completa.
+3. **IMG_4663** estava na pasta da Sombra, mas é do Gloss (cera, pigmento vermelho/dourado, seringa, "está feito o nosso gloss"). Vai para a M2-09.
+4. **Emendas para escutar:**
+   - "E já o de rícino, / ele vai ajudar na aderência da cor…" (final ~1:18; bruto 4643 3:06 → 3:26);
+   - "…um amido de grau cosmético / também pode ser usado aqui" (final ~3:21; bruto 6:37 → 6:40).
+5. **Ação em silêncio mantida (encurtada):** derramar no pote (~8 s, final ~6:58), aplicar a sombra no olho (~6 s) e esfumar (~5 s), aplicar a perolada na bochecha (~5 s) e passar por cima do azul (~5 s). O resto das esperas foi cortado.
+6. Ela sai do quadro duas vezes na abertura (bruto 1:54 e 6:09, para buscar coisas). Cortei esses momentos.
+7. Rotação: na mesa, 0,7° (outro dia de gravação, medido de novo). Nos closes e na selfie, sem rotação.

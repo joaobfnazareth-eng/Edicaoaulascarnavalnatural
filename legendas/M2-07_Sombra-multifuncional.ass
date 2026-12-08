@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 512
+PlayResY: 288
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,11,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,0.8,0.4,2,20,20,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:05:41.08,0:05:45.00,Default,,0,0,0,,Trouxe aqui, então, a minha misturinha\Npra colocar em banho-maria.
+Dialogue: 0,0:05:45.07,0:05:51.44,Default,,0,0,0,,E eu vou esperar até que todas essas\Nbolinhas de cera estejam derretidas,
+Dialogue: 0,0:05:51.51,0:05:56.51,Default,,0,0,0,,pra que a gente consiga\Nuniformizar bem essa mistura.
+Dialogue: 0,0:05:57.29,0:05:59.80,Default,,0,0,0,,Aqui já tá fervendo,\Njá começou a derreter.
+Dialogue: 0,0:05:59.87,0:06:03.72,Default,,0,0,0,,Cuidado na hora de pegar\Npor causa do vapor quente.
+Dialogue: 0,0:06:03.79,0:06:09.32,Default,,0,0,0,,Aqui já temos praticamente\Na mistura totalmente derretida.
+Dialogue: 0,0:06:09.39,0:06:13.26,Default,,0,0,0,,A gente dá uma mexidinha\Npra ficar bem uniforme.
+Dialogue: 0,0:06:13.33,0:06:17.60,Default,,0,0,0,,Vou diminuir o fogo, porque não tem\Nmais necessidade dele tão forte.
+Dialogue: 0,0:06:17.67,0:06:30.30,Default,,0,0,0,,E vou incorporar aqui nosso\Npigmento junto com o amido.
+Dialogue: 0,0:06:30.37,0:06:35.54,Default,,0,0,0,,Aqui a gente vai mexer\Nmuito bem essa mistura,
+Dialogue: 0,0:06:35.61,0:06:38.62,Default,,0,0,0,,sempre pressionando contra as bordas,
+Dialogue: 0,0:06:38.69,0:06:44.91,Default,,0,0,0,,pra evitar ficar qualquer\Ntipo de bolinha indesejada.
+Dialogue: 0,0:06:44.98,0:06:47.18,Default,,0,0,0,,Mistura muito bem.
+Dialogue: 0,0:06:48.30,0:06:57.58,Default,,0,0,0,,E aí, com a nossa mistura ainda líquida,\Neu vou colocar no pote.
+Dialogue: 0,0:07:05.30,0:07:08.80,Default,,0,0,0,,Agora eu vou esperar isso aqui esfriar\Nem temperatura ambiente mesmo
+Dialogue: 0,0:07:08.87,0:07:10.76,Default,,0,0,0,,e eu já mostro pra vocês.
