@@ -159,18 +159,9 @@
     ],
     [
      377.3,
-     384.76,
-     "frase"
-    ],
-    [
-     389.12,
-     405.66,
-     "junta"
-    ],
-    [
-     409.32,
-     413.04,
-     "frase"
+     383.27,
+     "frase",
+     0.0
     ],
     [
      418.6,
@@ -262,6 +253,13 @@
      "tipo": "refeita",
      "justificativa": "1ª versão",
      "texto": "E vou mostrar agora para vocês então quais são os utensílios que a gente vai usar."
+    },
+    {
+     "inicio": 383.27,
+     "fim": 413.04,
+     "tipo": "pedido",
+     "justificativa": "promessa de mostrar a mistura de dois bioglitters no final (não acontece) — pedido da cliente",
+     "texto": "Eu vou mostrar isso para vocês. Eu já tenho um bioglitter preparado... e não durante a preparação."
     }
    ]
   },

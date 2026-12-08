@@ -46,3 +46,7 @@ Cada item é uma reclamação real e o ajuste que resolveu. Use como régua.
 - "Pular a glicerina" (M2-06): saiu a explicação inteira. Para achar a ação sem fala, procure a palavra na transcrição **e** olhe os quadros de cada adição na panela. Se o processo foi gravado duas vezes (dias diferentes), compare as duas: a última versão pode já não ter o ingrediente.
 - Filtro de ruído do Whisper: descarte só as regiões que são **exatamente** "E aí"/"Obrigada". Frases reais que começam com "E aí…" estavam sumindo num grep mal feito.
 - Vídeo vertical gravado pelo celular dentro de quadro 16:9 (faixas pretas) e SDR: use `"hdr": false` na parte e deixe as faixas.
+
+### Cortar frase do meio (M2-06, promessa removida)
+- Para tirar uma frase que só promete algo que não acontece, termine a fala anterior num fim de frase e emende na próxima fala mantida com `"frase", 0.0`. Fica natural se a frase anterior fecha o assunto.
+- **Cuidado com a última sílaba antes da pausa:** uma queda de energia curta (~40 ms) dentro de "pron-ta" parecia o fim, e o "-ta" ficou de fora. Confira transcrevendo o pedaço isolado que vai de ~1 s antes até o ponto de corte, e depois até +0,3 s. Se a palavra só aparece inteira no 2º, o corte está cedo. O fim certo é logo antes da subida da próxima palavra.

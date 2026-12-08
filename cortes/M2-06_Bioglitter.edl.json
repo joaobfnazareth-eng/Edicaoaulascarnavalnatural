@@ -11,7 +11,7 @@
   "brutos3/1208.mp4"
  ],
  "duracao_fonte": 1368.751,
- "duracao_final": 869.367,
+ "duracao_final": 847.5,
  "trechos_mantidos": [
   {
    "fonte": "brutos3/IMG_4629.MOV",
@@ -344,34 +344,18 @@
   {
    "fonte": "brutos3/IMG_4629.MOV",
    "inicio": 377.233,
-   "fim": 384.767,
+   "fim": 383.267,
    "inicio_tc": "06:17.233",
-   "fim_tc": "06:24.767",
+   "fim_tc": "06:23.267",
    "no_final": "03:23.100"
   },
   {
    "fonte": "brutos3/IMG_4629.MOV",
-   "inicio": 389.067,
-   "fim": 405.7,
-   "inicio_tc": "06:29.067",
-   "fim_tc": "06:45.700",
-   "no_final": "03:30.633"
-  },
-  {
-   "fonte": "brutos3/IMG_4629.MOV",
-   "inicio": 409.267,
-   "fim": 413.067,
-   "inicio_tc": "06:49.267",
-   "fim_tc": "06:53.067",
-   "no_final": "03:47.267"
-  },
-  {
-   "fonte": "brutos3/IMG_4629.MOV",
-   "inicio": 418.533,
+   "inicio": 418.467,
    "fim": 423.267,
-   "inicio_tc": "06:58.533",
+   "inicio_tc": "06:58.467",
    "fim_tc": "07:03.267",
-   "no_final": "03:51.067"
+   "no_final": "03:29.133"
   },
   {
    "fonte": "brutos3/IMG_4629.MOV",
@@ -379,7 +363,7 @@
    "fim": 429.1,
    "inicio_tc": "07:03.667",
    "fim_tc": "07:09.100",
-   "no_final": "03:55.800"
+   "no_final": "03:33.933"
   },
   {
    "fonte": "brutos3/IMG_4629.MOV",
@@ -387,7 +371,7 @@
    "fim": 440.9,
    "inicio_tc": "07:09.433",
    "fim_tc": "07:20.900",
-   "no_final": "04:01.233"
+   "no_final": "03:39.367"
   },
   {
    "fonte": "brutos3/IMG_4629.MOV",
@@ -395,7 +379,7 @@
    "fim": 449.033,
    "inicio_tc": "07:22.833",
    "fim_tc": "07:29.033",
-   "no_final": "04:12.700"
+   "no_final": "03:50.833"
   },
   {
    "fonte": "brutos3/IMG_4629.MOV",
@@ -403,7 +387,7 @@
    "fim": 457.967,
    "inicio_tc": "07:29.333",
    "fim_tc": "07:37.967",
-   "no_final": "04:18.900"
+   "no_final": "03:57.033"
   },
   {
    "fonte": "brutos3/IMG_4629.MOV",
@@ -411,7 +395,7 @@
    "fim": 461.067,
    "inicio_tc": "07:38.200",
    "fim_tc": "07:41.067",
-   "no_final": "04:27.533"
+   "no_final": "04:05.667"
   },
   {
    "fonte": "brutos3/IMG_4629.MOV",
@@ -419,7 +403,7 @@
    "fim": 461.667,
    "inicio_tc": "07:41.333",
    "fim_tc": "07:41.667",
-   "no_final": "04:30.400"
+   "no_final": "04:08.533"
   },
   {
    "fonte": "brutos3/IMG_4629.MOV",
@@ -427,7 +411,7 @@
    "fim": 464.167,
    "inicio_tc": "07:41.833",
    "fim_tc": "07:44.167",
-   "no_final": "04:30.733"
+   "no_final": "04:08.867"
   },
   {
    "fonte": "brutos3/IMG_4629.MOV",
@@ -435,7 +419,7 @@
    "fim": 471.267,
    "inicio_tc": "07:44.433",
    "fim_tc": "07:51.267",
-   "no_final": "04:33.067"
+   "no_final": "04:11.200"
   },
   {
    "fonte": "brutos3/IMG_4629.MOV",
@@ -443,7 +427,7 @@
    "fim": 485.8,
    "inicio_tc": "08:03.767",
    "fim_tc": "08:05.800",
-   "no_final": "04:39.900"
+   "no_final": "04:18.033"
   },
   {
    "fonte": "brutos3/IMG_4629.MOV",
@@ -451,7 +435,7 @@
    "fim": 490.033,
    "inicio_tc": "08:06.000",
    "fim_tc": "08:10.033",
-   "no_final": "04:41.933"
+   "no_final": "04:20.067"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -459,7 +443,7 @@
    "fim": 3.3,
    "inicio_tc": "00:00.333",
    "fim_tc": "00:03.300",
-   "no_final": "04:45.967"
+   "no_final": "04:24.100"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -467,7 +451,7 @@
    "fim": 8.367,
    "inicio_tc": "00:03.467",
    "fim_tc": "00:08.367",
-   "no_final": "04:48.933"
+   "no_final": "04:27.067"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -475,7 +459,7 @@
    "fim": 36.8,
    "inicio_tc": "00:30.600",
    "fim_tc": "00:36.800",
-   "no_final": "04:53.833"
+   "no_final": "04:31.967"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -483,7 +467,7 @@
    "fim": 40.5,
    "inicio_tc": "00:38.900",
    "fim_tc": "00:40.500",
-   "no_final": "05:00.033"
+   "no_final": "04:38.167"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -491,7 +475,7 @@
    "fim": 42.667,
    "inicio_tc": "00:40.667",
    "fim_tc": "00:42.667",
-   "no_final": "05:01.633"
+   "no_final": "04:39.767"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -499,7 +483,7 @@
    "fim": 44.8,
    "inicio_tc": "00:42.933",
    "fim_tc": "00:44.800",
-   "no_final": "05:03.633"
+   "no_final": "04:41.767"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -507,7 +491,7 @@
    "fim": 50.367,
    "inicio_tc": "00:45.100",
    "fim_tc": "00:50.367",
-   "no_final": "05:05.500"
+   "no_final": "04:43.633"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -515,7 +499,7 @@
    "fim": 54.0,
    "inicio_tc": "00:50.667",
    "fim_tc": "00:54.000",
-   "no_final": "05:10.767"
+   "no_final": "04:48.900"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -523,7 +507,7 @@
    "fim": 59.9,
    "inicio_tc": "00:54.167",
    "fim_tc": "00:59.900",
-   "no_final": "05:14.100"
+   "no_final": "04:52.233"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -531,7 +515,7 @@
    "fim": 63.233,
    "inicio_tc": "01:00.133",
    "fim_tc": "01:03.233",
-   "no_final": "05:19.833"
+   "no_final": "04:57.967"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -539,7 +523,7 @@
    "fim": 68.0,
    "inicio_tc": "01:05.633",
    "fim_tc": "01:08.000",
-   "no_final": "05:22.933"
+   "no_final": "05:01.067"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -547,7 +531,7 @@
    "fim": 69.4,
    "inicio_tc": "01:08.200",
    "fim_tc": "01:09.400",
-   "no_final": "05:25.300"
+   "no_final": "05:03.433"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -555,7 +539,7 @@
    "fim": 82.1,
    "inicio_tc": "01:17.633",
    "fim_tc": "01:22.100",
-   "no_final": "05:26.500"
+   "no_final": "05:04.633"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -563,7 +547,7 @@
    "fim": 86.2,
    "inicio_tc": "01:22.467",
    "fim_tc": "01:26.200",
-   "no_final": "05:30.967"
+   "no_final": "05:09.100"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -571,7 +555,7 @@
    "fim": 90.167,
    "inicio_tc": "01:26.467",
    "fim_tc": "01:30.167",
-   "no_final": "05:34.700"
+   "no_final": "05:12.833"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -579,7 +563,7 @@
    "fim": 95.433,
    "inicio_tc": "01:30.467",
    "fim_tc": "01:35.433",
-   "no_final": "05:38.400"
+   "no_final": "05:16.533"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -587,7 +571,7 @@
    "fim": 97.533,
    "inicio_tc": "01:35.633",
    "fim_tc": "01:37.533",
-   "no_final": "05:43.367"
+   "no_final": "05:21.500"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -595,7 +579,7 @@
    "fim": 102.333,
    "inicio_tc": "01:40.167",
    "fim_tc": "01:42.333",
-   "no_final": "05:45.267"
+   "no_final": "05:23.400"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -603,7 +587,7 @@
    "fim": 105.133,
    "inicio_tc": "01:42.700",
    "fim_tc": "01:45.133",
-   "no_final": "05:47.433"
+   "no_final": "05:25.567"
   },
   {
    "fonte": "brutos3/IMG_4630.MOV",
@@ -611,7 +595,7 @@
    "fim": 109.733,
    "inicio_tc": "01:45.333",
    "fim_tc": "01:49.733",
-   "no_final": "05:49.867"
+   "no_final": "05:28.000"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -619,7 +603,7 @@
    "fim": 3.8,
    "inicio_tc": "00:00.000",
    "fim_tc": "00:03.800",
-   "no_final": "05:54.267"
+   "no_final": "05:32.400"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -627,7 +611,7 @@
    "fim": 6.467,
    "inicio_tc": "00:04.133",
    "fim_tc": "00:06.467",
-   "no_final": "05:58.067"
+   "no_final": "05:36.200"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -635,7 +619,7 @@
    "fim": 8.233,
    "inicio_tc": "00:06.733",
    "fim_tc": "00:08.233",
-   "no_final": "06:00.400"
+   "no_final": "05:38.533"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -643,7 +627,7 @@
    "fim": 12.7,
    "inicio_tc": "00:11.567",
    "fim_tc": "00:12.700",
-   "no_final": "06:01.900"
+   "no_final": "05:40.033"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -651,7 +635,7 @@
    "fim": 21.0,
    "inicio_tc": "00:12.900",
    "fim_tc": "00:21.000",
-   "no_final": "06:03.033"
+   "no_final": "05:41.167"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -659,7 +643,7 @@
    "fim": 24.7,
    "inicio_tc": "00:21.233",
    "fim_tc": "00:24.700",
-   "no_final": "06:11.133"
+   "no_final": "05:49.267"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -667,7 +651,7 @@
    "fim": 26.933,
    "inicio_tc": "00:25.100",
    "fim_tc": "00:26.933",
-   "no_final": "06:14.600"
+   "no_final": "05:52.733"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -675,7 +659,7 @@
    "fim": 32.133,
    "inicio_tc": "00:29.633",
    "fim_tc": "00:32.133",
-   "no_final": "06:16.433"
+   "no_final": "05:54.567"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -683,7 +667,7 @@
    "fim": 35.767,
    "inicio_tc": "00:33.867",
    "fim_tc": "00:35.767",
-   "no_final": "06:18.933"
+   "no_final": "05:57.067"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -691,7 +675,7 @@
    "fim": 42.133,
    "inicio_tc": "00:35.967",
    "fim_tc": "00:42.133",
-   "no_final": "06:20.833"
+   "no_final": "05:58.967"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -699,7 +683,7 @@
    "fim": 45.833,
    "inicio_tc": "00:42.500",
    "fim_tc": "00:45.833",
-   "no_final": "06:27.000"
+   "no_final": "06:05.133"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -707,7 +691,7 @@
    "fim": 53.167,
    "inicio_tc": "00:46.333",
    "fim_tc": "00:53.167",
-   "no_final": "06:30.333"
+   "no_final": "06:08.467"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -715,7 +699,7 @@
    "fim": 63.567,
    "inicio_tc": "00:53.433",
    "fim_tc": "01:03.567",
-   "no_final": "06:37.167"
+   "no_final": "06:15.300"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -723,7 +707,7 @@
    "fim": 65.433,
    "inicio_tc": "01:04.000",
    "fim_tc": "01:05.433",
-   "no_final": "06:47.300"
+   "no_final": "06:25.433"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -731,7 +715,7 @@
    "fim": 68.3,
    "inicio_tc": "01:05.767",
    "fim_tc": "01:08.300",
-   "no_final": "06:48.733"
+   "no_final": "06:26.867"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -739,7 +723,7 @@
    "fim": 72.533,
    "inicio_tc": "01:08.600",
    "fim_tc": "01:12.533",
-   "no_final": "06:51.267"
+   "no_final": "06:29.400"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -747,7 +731,7 @@
    "fim": 83.9,
    "inicio_tc": "01:16.200",
    "fim_tc": "01:23.900",
-   "no_final": "06:55.200"
+   "no_final": "06:33.333"
   },
   {
    "fonte": "brutos3/IMG_4631.MOV",
@@ -755,7 +739,7 @@
    "fim": 88.233,
    "inicio_tc": "01:24.133",
    "fim_tc": "01:28.233",
-   "no_final": "07:02.900"
+   "no_final": "06:41.033"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -763,7 +747,7 @@
    "fim": 4.367,
    "inicio_tc": "00:00.000",
    "fim_tc": "00:04.367",
-   "no_final": "07:07.000"
+   "no_final": "06:45.133"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -771,7 +755,7 @@
    "fim": 15.5,
    "inicio_tc": "00:09.933",
    "fim_tc": "00:15.500",
-   "no_final": "07:11.367"
+   "no_final": "06:49.500"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -779,7 +763,7 @@
    "fim": 47.067,
    "inicio_tc": "00:42.500",
    "fim_tc": "00:47.067",
-   "no_final": "07:16.933"
+   "no_final": "06:55.067"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -787,7 +771,7 @@
    "fim": 48.967,
    "inicio_tc": "00:47.800",
    "fim_tc": "00:48.967",
-   "no_final": "07:21.500"
+   "no_final": "06:59.633"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -795,7 +779,7 @@
    "fim": 49.7,
    "inicio_tc": "00:49.433",
    "fim_tc": "00:49.700",
-   "no_final": "07:22.667"
+   "no_final": "07:00.800"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -803,7 +787,7 @@
    "fim": 54.233,
    "inicio_tc": "00:49.900",
    "fim_tc": "00:54.233",
-   "no_final": "07:22.933"
+   "no_final": "07:01.067"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -811,7 +795,7 @@
    "fim": 59.0,
    "inicio_tc": "00:55.800",
    "fim_tc": "00:59.000",
-   "no_final": "07:27.267"
+   "no_final": "07:05.400"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -819,7 +803,7 @@
    "fim": 60.433,
    "inicio_tc": "00:59.200",
    "fim_tc": "01:00.433",
-   "no_final": "07:30.467"
+   "no_final": "07:08.600"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -827,7 +811,7 @@
    "fim": 62.767,
    "inicio_tc": "01:00.967",
    "fim_tc": "01:02.767",
-   "no_final": "07:31.700"
+   "no_final": "07:09.833"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -835,7 +819,7 @@
    "fim": 63.467,
    "inicio_tc": "01:03.267",
    "fim_tc": "01:03.467",
-   "no_final": "07:33.500"
+   "no_final": "07:11.633"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -843,7 +827,7 @@
    "fim": 68.967,
    "inicio_tc": "01:04.000",
    "fim_tc": "01:08.967",
-   "no_final": "07:33.700"
+   "no_final": "07:11.833"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -851,7 +835,7 @@
    "fim": 69.733,
    "inicio_tc": "01:09.533",
    "fim_tc": "01:09.733",
-   "no_final": "07:38.667"
+   "no_final": "07:16.800"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -859,7 +843,7 @@
    "fim": 71.867,
    "inicio_tc": "01:09.933",
    "fim_tc": "01:11.867",
-   "no_final": "07:38.867"
+   "no_final": "07:17.000"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -867,7 +851,7 @@
    "fim": 79.867,
    "inicio_tc": "01:18.067",
    "fim_tc": "01:19.867",
-   "no_final": "07:40.800"
+   "no_final": "07:18.933"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -875,7 +859,7 @@
    "fim": 85.067,
    "inicio_tc": "01:22.633",
    "fim_tc": "01:25.067",
-   "no_final": "07:42.600"
+   "no_final": "07:20.733"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -883,7 +867,7 @@
    "fim": 87.6,
    "inicio_tc": "01:25.467",
    "fim_tc": "01:27.600",
-   "no_final": "07:45.033"
+   "no_final": "07:23.167"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -891,7 +875,7 @@
    "fim": 96.5,
    "inicio_tc": "01:28.633",
    "fim_tc": "01:36.500",
-   "no_final": "07:47.167"
+   "no_final": "07:25.300"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -899,7 +883,7 @@
    "fim": 107.533,
    "inicio_tc": "01:45.467",
    "fim_tc": "01:47.533",
-   "no_final": "07:55.033"
+   "no_final": "07:33.167"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -907,7 +891,7 @@
    "fim": 111.733,
    "inicio_tc": "01:47.833",
    "fim_tc": "01:51.733",
-   "no_final": "07:57.100"
+   "no_final": "07:35.233"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -915,7 +899,7 @@
    "fim": 116.1,
    "inicio_tc": "01:52.433",
    "fim_tc": "01:56.100",
-   "no_final": "08:01.000"
+   "no_final": "07:39.133"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -923,7 +907,7 @@
    "fim": 121.333,
    "inicio_tc": "01:58.867",
    "fim_tc": "02:01.333",
-   "no_final": "08:04.667"
+   "no_final": "07:42.800"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -931,7 +915,7 @@
    "fim": 124.767,
    "inicio_tc": "02:02.000",
    "fim_tc": "02:04.767",
-   "no_final": "08:07.133"
+   "no_final": "07:45.267"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -939,7 +923,7 @@
    "fim": 128.933,
    "inicio_tc": "02:05.433",
    "fim_tc": "02:08.933",
-   "no_final": "08:09.900"
+   "no_final": "07:48.033"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -947,7 +931,7 @@
    "fim": 133.733,
    "inicio_tc": "02:12.033",
    "fim_tc": "02:13.733",
-   "no_final": "08:13.400"
+   "no_final": "07:51.533"
   },
   {
    "fonte": "brutos3/IMG_4633.MOV",
@@ -955,7 +939,7 @@
    "fim": 139.933,
    "inicio_tc": "02:15.567",
    "fim_tc": "02:19.933",
-   "no_final": "08:15.100"
+   "no_final": "07:53.233"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -963,7 +947,7 @@
    "fim": 7.1,
    "inicio_tc": "00:00.133",
    "fim_tc": "00:07.100",
-   "no_final": "08:19.467"
+   "no_final": "07:57.600"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -971,7 +955,7 @@
    "fim": 11.8,
    "inicio_tc": "00:07.633",
    "fim_tc": "00:11.800",
-   "no_final": "08:26.433"
+   "no_final": "08:04.567"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -979,7 +963,7 @@
    "fim": 13.233,
    "inicio_tc": "00:12.000",
    "fim_tc": "00:13.233",
-   "no_final": "08:30.600"
+   "no_final": "08:08.733"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -987,7 +971,7 @@
    "fim": 19.833,
    "inicio_tc": "00:13.500",
    "fim_tc": "00:19.833",
-   "no_final": "08:31.833"
+   "no_final": "08:09.967"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -995,7 +979,7 @@
    "fim": 23.367,
    "inicio_tc": "00:20.567",
    "fim_tc": "00:23.367",
-   "no_final": "08:38.167"
+   "no_final": "08:16.300"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -1003,7 +987,7 @@
    "fim": 24.5,
    "inicio_tc": "00:23.533",
    "fim_tc": "00:24.500",
-   "no_final": "08:40.967"
+   "no_final": "08:19.100"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -1011,7 +995,7 @@
    "fim": 30.0,
    "inicio_tc": "00:24.667",
    "fim_tc": "00:30.000",
-   "no_final": "08:41.933"
+   "no_final": "08:20.067"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -1019,7 +1003,7 @@
    "fim": 36.133,
    "inicio_tc": "00:30.400",
    "fim_tc": "00:36.133",
-   "no_final": "08:47.267"
+   "no_final": "08:25.400"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -1027,7 +1011,7 @@
    "fim": 41.1,
    "inicio_tc": "00:37.200",
    "fim_tc": "00:41.100",
-   "no_final": "08:53.000"
+   "no_final": "08:31.133"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -1035,7 +1019,7 @@
    "fim": 46.033,
    "inicio_tc": "00:41.800",
    "fim_tc": "00:46.033",
-   "no_final": "08:56.900"
+   "no_final": "08:35.033"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -1043,7 +1027,7 @@
    "fim": 48.333,
    "inicio_tc": "00:46.400",
    "fim_tc": "00:48.333",
-   "no_final": "09:01.133"
+   "no_final": "08:39.267"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -1051,7 +1035,7 @@
    "fim": 52.033,
    "inicio_tc": "00:49.500",
    "fim_tc": "00:52.033",
-   "no_final": "09:03.067"
+   "no_final": "08:41.200"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -1059,7 +1043,7 @@
    "fim": 52.767,
    "inicio_tc": "00:52.567",
    "fim_tc": "00:52.767",
-   "no_final": "09:05.600"
+   "no_final": "08:43.733"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -1067,7 +1051,7 @@
    "fim": 53.2,
    "inicio_tc": "00:52.933",
    "fim_tc": "00:53.200",
-   "no_final": "09:05.800"
+   "no_final": "08:43.933"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -1075,7 +1059,7 @@
    "fim": 55.767,
    "inicio_tc": "00:53.400",
    "fim_tc": "00:55.767",
-   "no_final": "09:06.067"
+   "no_final": "08:44.200"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -1083,7 +1067,7 @@
    "fim": 57.4,
    "inicio_tc": "00:56.167",
    "fim_tc": "00:57.400",
-   "no_final": "09:08.433"
+   "no_final": "08:46.567"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -1091,7 +1075,7 @@
    "fim": 58.6,
    "inicio_tc": "00:58.400",
    "fim_tc": "00:58.600",
-   "no_final": "09:09.667"
+   "no_final": "08:47.800"
   },
   {
    "fonte": "brutos3/IMG_4634.MOV",
@@ -1099,7 +1083,7 @@
    "fim": 66.1,
    "inicio_tc": "00:58.900",
    "fim_tc": "01:06.100",
-   "no_final": "09:09.867"
+   "no_final": "08:48.000"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1107,7 +1091,7 @@
    "fim": 2.833,
    "inicio_tc": "00:00.000",
    "fim_tc": "00:02.833",
-   "no_final": "09:17.067"
+   "no_final": "08:55.200"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1115,7 +1099,7 @@
    "fim": 10.533,
    "inicio_tc": "00:03.333",
    "fim_tc": "00:10.533",
-   "no_final": "09:19.900"
+   "no_final": "08:58.033"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1123,7 +1107,7 @@
    "fim": 24.633,
    "inicio_tc": "00:17.333",
    "fim_tc": "00:24.633",
-   "no_final": "09:27.100"
+   "no_final": "09:05.233"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1131,7 +1115,7 @@
    "fim": 26.7,
    "inicio_tc": "00:25.033",
    "fim_tc": "00:26.700",
-   "no_final": "09:34.400"
+   "no_final": "09:12.533"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1139,7 +1123,7 @@
    "fim": 31.667,
    "inicio_tc": "00:29.633",
    "fim_tc": "00:31.667",
-   "no_final": "09:36.067"
+   "no_final": "09:14.200"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1147,7 +1131,7 @@
    "fim": 35.667,
    "inicio_tc": "00:31.933",
    "fim_tc": "00:35.667",
-   "no_final": "09:38.100"
+   "no_final": "09:16.233"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1155,7 +1139,7 @@
    "fim": 37.367,
    "inicio_tc": "00:35.933",
    "fim_tc": "00:37.367",
-   "no_final": "09:41.833"
+   "no_final": "09:19.967"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1163,7 +1147,7 @@
    "fim": 43.2,
    "inicio_tc": "00:39.400",
    "fim_tc": "00:43.200",
-   "no_final": "09:43.267"
+   "no_final": "09:21.400"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1171,7 +1155,7 @@
    "fim": 49.7,
    "inicio_tc": "00:43.500",
    "fim_tc": "00:49.700",
-   "no_final": "09:47.067"
+   "no_final": "09:25.200"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1179,7 +1163,7 @@
    "fim": 52.4,
    "inicio_tc": "00:51.033",
    "fim_tc": "00:52.400",
-   "no_final": "09:53.267"
+   "no_final": "09:31.400"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1187,7 +1171,7 @@
    "fim": 55.333,
    "inicio_tc": "00:53.133",
    "fim_tc": "00:55.333",
-   "no_final": "09:54.633"
+   "no_final": "09:32.767"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1195,7 +1179,7 @@
    "fim": 60.033,
    "inicio_tc": "00:57.933",
    "fim_tc": "01:00.033",
-   "no_final": "09:56.833"
+   "no_final": "09:34.967"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1203,7 +1187,7 @@
    "fim": 62.6,
    "inicio_tc": "01:01.067",
    "fim_tc": "01:02.600",
-   "no_final": "09:58.933"
+   "no_final": "09:37.067"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1211,7 +1195,7 @@
    "fim": 64.2,
    "inicio_tc": "01:02.800",
    "fim_tc": "01:04.200",
-   "no_final": "10:00.467"
+   "no_final": "09:38.600"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1219,7 +1203,7 @@
    "fim": 68.467,
    "inicio_tc": "01:04.500",
    "fim_tc": "01:08.467",
-   "no_final": "10:01.867"
+   "no_final": "09:40.000"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1227,7 +1211,7 @@
    "fim": 75.533,
    "inicio_tc": "01:11.733",
    "fim_tc": "01:15.533",
-   "no_final": "10:05.833"
+   "no_final": "09:43.967"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1235,7 +1219,7 @@
    "fim": 78.067,
    "inicio_tc": "01:16.733",
    "fim_tc": "01:18.067",
-   "no_final": "10:09.633"
+   "no_final": "09:47.767"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1243,7 +1227,7 @@
    "fim": 80.6,
    "inicio_tc": "01:19.400",
    "fim_tc": "01:20.600",
-   "no_final": "10:10.967"
+   "no_final": "09:49.100"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1251,7 +1235,7 @@
    "fim": 83.733,
    "inicio_tc": "01:20.933",
    "fim_tc": "01:23.733",
-   "no_final": "10:12.167"
+   "no_final": "09:50.300"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1259,7 +1243,7 @@
    "fim": 88.0,
    "inicio_tc": "01:25.200",
    "fim_tc": "01:28.000",
-   "no_final": "10:14.967"
+   "no_final": "09:53.100"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1267,7 +1251,7 @@
    "fim": 98.2,
    "inicio_tc": "01:30.067",
    "fim_tc": "01:38.200",
-   "no_final": "10:17.767"
+   "no_final": "09:55.900"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1275,7 +1259,7 @@
    "fim": 98.767,
    "inicio_tc": "01:38.400",
    "fim_tc": "01:38.767",
-   "no_final": "10:25.900"
+   "no_final": "10:04.033"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1283,7 +1267,7 @@
    "fim": 101.167,
    "inicio_tc": "01:39.000",
    "fim_tc": "01:41.167",
-   "no_final": "10:26.267"
+   "no_final": "10:04.400"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1291,7 +1275,7 @@
    "fim": 102.9,
    "inicio_tc": "01:41.600",
    "fim_tc": "01:42.900",
-   "no_final": "10:28.433"
+   "no_final": "10:06.567"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1299,7 +1283,7 @@
    "fim": 107.5,
    "inicio_tc": "01:43.100",
    "fim_tc": "01:47.500",
-   "no_final": "10:29.733"
+   "no_final": "10:07.867"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1307,7 +1291,7 @@
    "fim": 111.6,
    "inicio_tc": "01:47.900",
    "fim_tc": "01:51.600",
-   "no_final": "10:34.133"
+   "no_final": "10:12.267"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1315,7 +1299,7 @@
    "fim": 117.5,
    "inicio_tc": "01:51.967",
    "fim_tc": "01:57.500",
-   "no_final": "10:37.833"
+   "no_final": "10:15.967"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1323,7 +1307,7 @@
    "fim": 131.5,
    "inicio_tc": "02:10.167",
    "fim_tc": "02:11.500",
-   "no_final": "10:43.367"
+   "no_final": "10:21.500"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1331,7 +1315,7 @@
    "fim": 134.8,
    "inicio_tc": "02:11.700",
    "fim_tc": "02:14.800",
-   "no_final": "10:44.700"
+   "no_final": "10:22.833"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1339,7 +1323,7 @@
    "fim": 139.867,
    "inicio_tc": "02:15.633",
    "fim_tc": "02:19.867",
-   "no_final": "10:47.800"
+   "no_final": "10:25.933"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1347,7 +1331,7 @@
    "fim": 144.867,
    "inicio_tc": "02:20.867",
    "fim_tc": "02:24.867",
-   "no_final": "10:52.033"
+   "no_final": "10:30.167"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1355,7 +1339,7 @@
    "fim": 147.833,
    "inicio_tc": "02:25.133",
    "fim_tc": "02:27.833",
-   "no_final": "10:56.033"
+   "no_final": "10:34.167"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1363,7 +1347,7 @@
    "fim": 152.267,
    "inicio_tc": "02:28.067",
    "fim_tc": "02:32.267",
-   "no_final": "10:58.733"
+   "no_final": "10:36.867"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1371,7 +1355,7 @@
    "fim": 156.667,
    "inicio_tc": "02:32.533",
    "fim_tc": "02:36.667",
-   "no_final": "11:02.933"
+   "no_final": "10:41.067"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1379,7 +1363,7 @@
    "fim": 159.0,
    "inicio_tc": "02:37.267",
    "fim_tc": "02:39.000",
-   "no_final": "11:07.067"
+   "no_final": "10:45.200"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1387,7 +1371,7 @@
    "fim": 160.067,
    "inicio_tc": "02:39.400",
    "fim_tc": "02:40.067",
-   "no_final": "11:08.800"
+   "no_final": "10:46.933"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1395,7 +1379,7 @@
    "fim": 163.533,
    "inicio_tc": "02:40.267",
    "fim_tc": "02:43.533",
-   "no_final": "11:09.467"
+   "no_final": "10:47.600"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1403,7 +1387,7 @@
    "fim": 165.533,
    "inicio_tc": "02:44.400",
    "fim_tc": "02:45.533",
-   "no_final": "11:12.733"
+   "no_final": "10:50.867"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1411,7 +1395,7 @@
    "fim": 191.0,
    "inicio_tc": "03:05.933",
    "fim_tc": "03:11.000",
-   "no_final": "11:13.867"
+   "no_final": "10:52.000"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1419,7 +1403,7 @@
    "fim": 195.7,
    "inicio_tc": "03:13.033",
    "fim_tc": "03:15.700",
-   "no_final": "11:18.933"
+   "no_final": "10:57.067"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1427,7 +1411,7 @@
    "fim": 205.6,
    "inicio_tc": "03:16.500",
    "fim_tc": "03:25.600",
-   "no_final": "11:21.600"
+   "no_final": "10:59.733"
   },
   {
    "fonte": "brutos3/IMG_4683.MOV",
@@ -1435,7 +1419,7 @@
    "fim": 213.267,
    "inicio_tc": "03:29.833",
    "fim_tc": "03:33.267",
-   "no_final": "11:30.700"
+   "no_final": "11:08.833"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1443,7 +1427,7 @@
    "fim": 23.367,
    "inicio_tc": "00:21.467",
    "fim_tc": "00:23.367",
-   "no_final": "11:34.133"
+   "no_final": "11:12.267"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1451,7 +1435,7 @@
    "fim": 26.267,
    "inicio_tc": "00:24.133",
    "fim_tc": "00:26.267",
-   "no_final": "11:36.033"
+   "no_final": "11:14.167"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1459,7 +1443,7 @@
    "fim": 28.4,
    "inicio_tc": "00:26.967",
    "fim_tc": "00:28.400",
-   "no_final": "11:38.167"
+   "no_final": "11:16.300"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1467,7 +1451,7 @@
    "fim": 31.067,
    "inicio_tc": "00:28.600",
    "fim_tc": "00:31.067",
-   "no_final": "11:39.600"
+   "no_final": "11:17.733"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1475,7 +1459,7 @@
    "fim": 35.833,
    "inicio_tc": "00:31.533",
    "fim_tc": "00:35.833",
-   "no_final": "11:42.067"
+   "no_final": "11:20.200"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1483,7 +1467,7 @@
    "fim": 37.5,
    "inicio_tc": "00:36.600",
    "fim_tc": "00:37.500",
-   "no_final": "11:46.367"
+   "no_final": "11:24.500"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1491,7 +1475,7 @@
    "fim": 41.033,
    "inicio_tc": "00:39.367",
    "fim_tc": "00:41.033",
-   "no_final": "11:47.267"
+   "no_final": "11:25.400"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1499,7 +1483,7 @@
    "fim": 42.133,
    "inicio_tc": "00:41.233",
    "fim_tc": "00:42.133",
-   "no_final": "11:48.933"
+   "no_final": "11:27.067"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1507,7 +1491,7 @@
    "fim": 45.233,
    "inicio_tc": "00:42.467",
    "fim_tc": "00:45.233",
-   "no_final": "11:49.833"
+   "no_final": "11:27.967"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1515,7 +1499,7 @@
    "fim": 47.4,
    "inicio_tc": "00:45.467",
    "fim_tc": "00:47.400",
-   "no_final": "11:52.600"
+   "no_final": "11:30.733"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1523,7 +1507,7 @@
    "fim": 49.333,
    "inicio_tc": "00:47.833",
    "fim_tc": "00:49.333",
-   "no_final": "11:54.533"
+   "no_final": "11:32.667"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1531,7 +1515,7 @@
    "fim": 51.767,
    "inicio_tc": "00:49.733",
    "fim_tc": "00:51.767",
-   "no_final": "11:56.033"
+   "no_final": "11:34.167"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1539,7 +1523,7 @@
    "fim": 54.833,
    "inicio_tc": "00:52.167",
    "fim_tc": "00:54.833",
-   "no_final": "11:58.067"
+   "no_final": "11:36.200"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1547,7 +1531,7 @@
    "fim": 56.7,
    "inicio_tc": "00:55.267",
    "fim_tc": "00:56.700",
-   "no_final": "12:00.733"
+   "no_final": "11:38.867"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1555,7 +1539,7 @@
    "fim": 59.333,
    "inicio_tc": "00:57.300",
    "fim_tc": "00:59.333",
-   "no_final": "12:02.167"
+   "no_final": "11:40.300"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1563,7 +1547,7 @@
    "fim": 61.867,
    "inicio_tc": "01:00.167",
    "fim_tc": "01:01.867",
-   "no_final": "12:04.200"
+   "no_final": "11:42.333"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1571,7 +1555,7 @@
    "fim": 65.6,
    "inicio_tc": "01:03.133",
    "fim_tc": "01:05.600",
-   "no_final": "12:05.900"
+   "no_final": "11:44.033"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1579,7 +1563,7 @@
    "fim": 75.267,
    "inicio_tc": "01:11.833",
    "fim_tc": "01:15.267",
-   "no_final": "12:08.367"
+   "no_final": "11:46.500"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1587,7 +1571,7 @@
    "fim": 79.8,
    "inicio_tc": "01:16.467",
    "fim_tc": "01:19.800",
-   "no_final": "12:11.800"
+   "no_final": "11:49.933"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1595,7 +1579,7 @@
    "fim": 80.733,
    "inicio_tc": "01:20.233",
    "fim_tc": "01:20.733",
-   "no_final": "12:15.133"
+   "no_final": "11:53.267"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1603,7 +1587,7 @@
    "fim": 87.033,
    "inicio_tc": "01:21.833",
    "fim_tc": "01:27.033",
-   "no_final": "12:15.633"
+   "no_final": "11:53.767"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1611,7 +1595,7 @@
    "fim": 94.0,
    "inicio_tc": "01:28.233",
    "fim_tc": "01:34.000",
-   "no_final": "12:20.833"
+   "no_final": "11:58.967"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1619,7 +1603,7 @@
    "fim": 102.267,
    "inicio_tc": "01:40.767",
    "fim_tc": "01:42.267",
-   "no_final": "12:26.600"
+   "no_final": "12:04.733"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1627,7 +1611,7 @@
    "fim": 110.2,
    "inicio_tc": "01:42.767",
    "fim_tc": "01:50.200",
-   "no_final": "12:28.100"
+   "no_final": "12:06.233"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1635,7 +1619,7 @@
    "fim": 114.433,
    "inicio_tc": "01:51.767",
    "fim_tc": "01:54.433",
-   "no_final": "12:35.533"
+   "no_final": "12:13.667"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1643,7 +1627,7 @@
    "fim": 116.233,
    "inicio_tc": "01:54.900",
    "fim_tc": "01:56.233",
-   "no_final": "12:38.200"
+   "no_final": "12:16.333"
   },
   {
    "fonte": "brutos3/IMG_4684.MOV",
@@ -1651,7 +1635,7 @@
    "fim": 119.167,
    "inicio_tc": "01:57.200",
    "fim_tc": "01:59.167",
-   "no_final": "12:39.533"
+   "no_final": "12:17.667"
   },
   {
    "fonte": "brutos3/IMG_4695.MOV",
@@ -1659,7 +1643,7 @@
    "fim": 4.933,
    "inicio_tc": "00:00.733",
    "fim_tc": "00:04.933",
-   "no_final": "12:41.500"
+   "no_final": "12:19.633"
   },
   {
    "fonte": "brutos3/IMG_4695.MOV",
@@ -1667,7 +1651,7 @@
    "fim": 9.033,
    "inicio_tc": "00:05.200",
    "fim_tc": "00:09.033",
-   "no_final": "12:45.700"
+   "no_final": "12:23.833"
   },
   {
    "fonte": "brutos3/IMG_4695.MOV",
@@ -1675,7 +1659,7 @@
    "fim": 12.4,
    "inicio_tc": "00:09.233",
    "fim_tc": "00:12.400",
-   "no_final": "12:49.533"
+   "no_final": "12:27.667"
   },
   {
    "fonte": "brutos3/IMG_4695.MOV",
@@ -1683,7 +1667,7 @@
    "fim": 17.233,
    "inicio_tc": "00:12.633",
    "fim_tc": "00:17.233",
-   "no_final": "12:52.700"
+   "no_final": "12:30.833"
   },
   {
    "fonte": "brutos3/IMG_4695.MOV",
@@ -1691,7 +1675,7 @@
    "fim": 21.133,
    "inicio_tc": "00:17.633",
    "fim_tc": "00:21.133",
-   "no_final": "12:57.300"
+   "no_final": "12:35.433"
   },
   {
    "fonte": "brutos3/IMG_4695.MOV",
@@ -1699,7 +1683,7 @@
    "fim": 24.133,
    "inicio_tc": "00:21.533",
    "fim_tc": "00:24.133",
-   "no_final": "13:00.800"
+   "no_final": "12:38.933"
   },
   {
    "fonte": "brutos3/IMG_4695.MOV",
@@ -1707,7 +1691,7 @@
    "fim": 26.933,
    "inicio_tc": "00:25.033",
    "fim_tc": "00:26.933",
-   "no_final": "13:03.400"
+   "no_final": "12:41.533"
   },
   {
    "fonte": "brutos3/IMG_4695.MOV",
@@ -1715,7 +1699,7 @@
    "fim": 29.4,
    "inicio_tc": "00:27.300",
    "fim_tc": "00:29.400",
-   "no_final": "13:05.300"
+   "no_final": "12:43.433"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1723,7 +1707,7 @@
    "fim": 10.267,
    "inicio_tc": "00:00.000",
    "fim_tc": "00:10.267",
-   "no_final": "13:07.400"
+   "no_final": "12:45.533"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1731,7 +1715,7 @@
    "fim": 12.933,
    "inicio_tc": "00:10.600",
    "fim_tc": "00:12.933",
-   "no_final": "13:17.667"
+   "no_final": "12:55.800"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1739,7 +1723,7 @@
    "fim": 16.3,
    "inicio_tc": "00:13.267",
    "fim_tc": "00:16.300",
-   "no_final": "13:20.000"
+   "no_final": "12:58.133"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1747,7 +1731,7 @@
    "fim": 24.133,
    "inicio_tc": "00:16.567",
    "fim_tc": "00:24.133",
-   "no_final": "13:23.033"
+   "no_final": "13:01.167"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1755,7 +1739,7 @@
    "fim": 26.167,
    "inicio_tc": "00:24.400",
    "fim_tc": "00:26.167",
-   "no_final": "13:30.600"
+   "no_final": "13:08.733"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1763,7 +1747,7 @@
    "fim": 28.267,
    "inicio_tc": "00:26.600",
    "fim_tc": "00:28.267",
-   "no_final": "13:32.367"
+   "no_final": "13:10.500"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1771,7 +1755,7 @@
    "fim": 31.767,
    "inicio_tc": "00:28.567",
    "fim_tc": "00:31.767",
-   "no_final": "13:34.033"
+   "no_final": "13:12.167"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1779,7 +1763,7 @@
    "fim": 33.967,
    "inicio_tc": "00:32.200",
    "fim_tc": "00:33.967",
-   "no_final": "13:37.233"
+   "no_final": "13:15.367"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1787,7 +1771,7 @@
    "fim": 40.133,
    "inicio_tc": "00:34.333",
    "fim_tc": "00:40.133",
-   "no_final": "13:39.000"
+   "no_final": "13:17.133"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1795,7 +1779,7 @@
    "fim": 42.733,
    "inicio_tc": "00:40.400",
    "fim_tc": "00:42.733",
-   "no_final": "13:44.800"
+   "no_final": "13:22.933"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1803,7 +1787,7 @@
    "fim": 46.2,
    "inicio_tc": "00:43.467",
    "fim_tc": "00:46.200",
-   "no_final": "13:47.133"
+   "no_final": "13:25.267"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1811,7 +1795,7 @@
    "fim": 52.667,
    "inicio_tc": "00:46.633",
    "fim_tc": "00:52.667",
-   "no_final": "13:49.867"
+   "no_final": "13:28.000"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1819,7 +1803,7 @@
    "fim": 54.9,
    "inicio_tc": "00:53.000",
    "fim_tc": "00:54.900",
-   "no_final": "13:55.900"
+   "no_final": "13:34.033"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1827,7 +1811,7 @@
    "fim": 58.8,
    "inicio_tc": "00:55.367",
    "fim_tc": "00:58.800",
-   "no_final": "13:57.800"
+   "no_final": "13:35.933"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1835,7 +1819,7 @@
    "fim": 65.733,
    "inicio_tc": "00:59.200",
    "fim_tc": "01:05.733",
-   "no_final": "14:01.233"
+   "no_final": "13:39.367"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1843,7 +1827,7 @@
    "fim": 69.167,
    "inicio_tc": "01:06.133",
    "fim_tc": "01:09.167",
-   "no_final": "14:07.767"
+   "no_final": "13:45.900"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1851,7 +1835,7 @@
    "fim": 71.433,
    "inicio_tc": "01:09.633",
    "fim_tc": "01:11.433",
-   "no_final": "14:10.800"
+   "no_final": "13:48.933"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1859,7 +1843,7 @@
    "fim": 79.933,
    "inicio_tc": "01:11.700",
    "fim_tc": "01:19.933",
-   "no_final": "14:12.600"
+   "no_final": "13:50.733"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1867,7 +1851,7 @@
    "fim": 83.833,
    "inicio_tc": "01:20.267",
    "fim_tc": "01:23.833",
-   "no_final": "14:20.833"
+   "no_final": "13:58.967"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1875,7 +1859,7 @@
    "fim": 87.5,
    "inicio_tc": "01:24.133",
    "fim_tc": "01:27.500",
-   "no_final": "14:24.400"
+   "no_final": "14:02.533"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1883,7 +1867,7 @@
    "fim": 89.267,
    "inicio_tc": "01:27.867",
    "fim_tc": "01:29.267",
-   "no_final": "14:27.767"
+   "no_final": "14:05.900"
   },
   {
    "fonte": "brutos3/1208.mp4",
@@ -1891,7 +1875,7 @@
    "fim": 90.0,
    "inicio_tc": "01:29.800",
    "fim_tc": "01:30.000",
-   "no_final": "14:29.167"
+   "no_final": "14:07.300"
   }
  ],
  "remocoes": [
@@ -2359,36 +2343,14 @@
   },
   {
    "fonte": "brutos3/IMG_4629.MOV",
-   "inicio": 384.767,
-   "fim": 389.067,
-   "duracao": 4.3,
-   "inicio_tc": "06:24.767",
-   "fim_tc": "06:29.067",
-   "tipo": "refeita",
-   "justificativa": "recomeçada",
-   "texto_removido": "Inclusive eu já tenho uma..."
-  },
-  {
-   "fonte": "brutos3/IMG_4629.MOV",
-   "inicio": 405.7,
-   "fim": 409.267,
-   "duracao": 3.567,
-   "inicio_tc": "06:45.700",
-   "fim_tc": "06:49.267",
-   "tipo": "pausa",
-   "justificativa": "pausa de 3.57s encurtada (sem fala)",
-   "texto_removido": ""
-  },
-  {
-   "fonte": "brutos3/IMG_4629.MOV",
-   "inicio": 413.067,
-   "fim": 418.533,
-   "duracao": 5.467,
-   "inicio_tc": "06:53.067",
-   "fim_tc": "06:58.533",
-   "tipo": "pausa",
-   "justificativa": "pausa de 5.47s encurtada (sem fala)",
-   "texto_removido": ""
+   "inicio": 383.267,
+   "fim": 418.467,
+   "duracao": 35.2,
+   "inicio_tc": "06:23.267",
+   "fim_tc": "06:58.467",
+   "tipo": "pedido; refeita",
+   "justificativa": "recomeçada | promessa de mostrar a mistura de dois bioglitters no final (não acontece) — pedido da cliente",
+   "texto_removido": "Inclusive eu já tenho uma... | Eu vou mostrar isso para vocês. Eu já tenho um bioglitter preparado... e não durante a preparação."
   },
   {
    "fonte": "brutos3/IMG_4629.MOV",
