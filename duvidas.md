@@ -143,8 +143,9 @@ Montagem: apresentação dos ingredientes na mesa (4655) → utensílios e embal
    - "às vezes entra um pouco de ar e faz essas cagadinhas" (final ~12:24). Deixei como você falou; no M2-08 você usa a mesma palavra.
    O ingrediente está escrito "TACC", como você soletra no iluminador.
 8. Rotação: mesa 1,6°; closes de processo sem rotação; complemento (4667) 0,9°.
+9. **Corrigido (feedback):** em 14:25, "o uso de…" aparecia duas vezes. Agora fica "…deixei como opcional / o uso de óleo essencial…" (corte no silêncio depois de "opcional", bruto 4667 1:14.10).
 
-## M2-08 Iluminador corporal líquido (brutos IMG_4650, 4651, 4652, 4653, 4666, 4676 → final ~10:59)
+## M2-08 Iluminador corporal líquido — APROVADA (brutos IMG_4650, 4651, 4652, 4653, 4666, 4676 → final ~10:59)
 
 Montagem: apresentação na mesa (4650) → utensílios (4651) → pesagem, mistura e funil (4652) → fechamento na mesa (4653) → "voltando no dia seguinte", frasco separado e agitado (4666) → efeito na pele, dourado e prateado (4676). Legenda pequena só nos trechos sem rosto (final 4:01–7:39 e pedaços da demonstração na pele, ~9:39–10:42).
 
@@ -158,7 +159,7 @@ Montagem: apresentação na mesa (4650) → utensílios (4651) → pesagem, mist
 5. **Legenda:** o "funilzinho" (final ~7:07) a transcrição ouviu como "punhozinho". Corrigi pela imagem.
 6. Rotação: mesa 0,9° no dia 1. Fechamento (4653) sem rotação, como os closes.
 
-## M3-10 Conservação (bruto IMG_4667 a partir de 2:39 → final ~2:33)
+## M3-10 Conservação — APROVADA (bruto IMG_4667 a partir de 2:39 → final ~2:33)
 
 1. **Data no exemplo da validade:** "um cosmético em novembro de 2026, teoricamente ele tem uma validade até **dezembro** de 2027" (final ~0:39). Com validade de 1 ano, seria novembro de 2027. Não há outra tomada dessa frase, então deixei como foi dito. → Quer cortar ou regravar?
 2. **Refeitas removidas:**
@@ -168,7 +169,7 @@ Montagem: apresentação na mesa (4650) → utensílios (4651) → pesagem, mist
 3. **Fim:** "…de textura que você ache estranho e que… e que possivelmente está indicando que é hora de descartar aquilo ali" (final ~2:25). A emenda exata no "e que" repetido não ficou segura, então mantive a repetição como você falou.
 4. Não tem processo nem legenda: a aula toda é falada para a câmera. Rotação 0,9°.
 
-## M3-11 Próximos passos (bruto IMG_4668 → final ~3:03)
+## M3-11 Próximos passos — APROVADA (bruto IMG_4668 → final ~3:03)
 
 1. **Pausas longas cortadas:** entre quase todas as frases havia 5 a 10 s de pausa (pensando). Todas foram cortadas para o ritmo normal.
 2. **Refeitas removidas:**

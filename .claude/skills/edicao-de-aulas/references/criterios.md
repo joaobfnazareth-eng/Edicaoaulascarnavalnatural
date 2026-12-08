@@ -36,3 +36,8 @@ Cada item é uma reclamação real e o ajuste que resolveu. Use como régua.
   por número de quadro.
 - Depois de `concat`, normalizar timebase (`settb=1/30`) antes de `xfade`.
 - Editar a config com Python/json, não sed (o JSON é reformatado e o sed falha calado).
+
+## Rodada 2 (M2-07 a M3-11)
+- "No 14:25 a frase está duplicada": a tomada terminava em "…opcional o uso de…" e a seguinte recomeçava em "O uso de óleo essencial". **Toda junção `junta` entre regiões precisa de conferência: o fim da 1ª repete o começo da 2ª?** Se repete, corte a 1ª antes das palavras repetidas (na pausa, com `fronteira.py`).
+- Reenquadrar (zoom fixo para centralizar a pessoa e cortar prateleira): testado e **recusado**, porque "fica mais bonita a prateleira no fundo" e "mudou muito pouco". Mantenha o quadro original (só a rotação).
+- Corrigir só um trecho de uma aula longa: renderize só a parte afetada (config com aquela parte), iguale o volume ao trecho antigo (`ebur128`) e emende na versão sem legenda, depois queime a legenda de novo. Leva ~35 min em vez de ~2 h.

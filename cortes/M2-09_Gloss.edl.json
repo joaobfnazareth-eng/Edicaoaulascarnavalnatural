@@ -13,7 +13,7 @@
   "brutos2/IMG_4667.MOV"
  ],
  "duracao_fonte": 2522.865,
- "duracao_final": 917.633,
+ "duracao_final": 916.3,
  "trechos_mantidos": [
   {
    "fonte": "brutos2/IMG_4655.MOV",
@@ -2210,9 +2210,9 @@
   {
    "fonte": "brutos2/IMG_4667.MOV",
    "inicio": 69.133,
-   "fim": 75.433,
+   "fim": 74.1,
    "inicio_tc": "01:09.133",
-   "fim_tc": "01:15.433",
+   "fim_tc": "01:14.100",
    "no_final": "14:19.233"
   },
   {
@@ -2221,7 +2221,7 @@
    "fim": 81.7,
    "inicio_tc": "01:16.233",
    "fim_tc": "01:21.700",
-   "no_final": "14:25.533"
+   "no_final": "14:24.200"
   },
   {
    "fonte": "brutos2/IMG_4667.MOV",
@@ -2229,7 +2229,7 @@
    "fim": 84.5,
    "inicio_tc": "01:22.267",
    "fim_tc": "01:24.500",
-   "no_final": "14:31.000"
+   "no_final": "14:29.667"
   },
   {
    "fonte": "brutos2/IMG_4667.MOV",
@@ -2237,7 +2237,7 @@
    "fim": 86.233,
    "inicio_tc": "01:24.733",
    "fim_tc": "01:26.233",
-   "no_final": "14:33.233"
+   "no_final": "14:31.900"
   },
   {
    "fonte": "brutos2/IMG_4667.MOV",
@@ -2245,7 +2245,7 @@
    "fim": 94.333,
    "inicio_tc": "01:30.000",
    "fim_tc": "01:34.333",
-   "no_final": "14:34.733"
+   "no_final": "14:33.400"
   },
   {
    "fonte": "brutos2/IMG_4667.MOV",
@@ -2253,7 +2253,7 @@
    "fim": 98.867,
    "inicio_tc": "01:34.533",
    "fim_tc": "01:38.867",
-   "no_final": "14:39.067"
+   "no_final": "14:37.733"
   },
   {
    "fonte": "brutos2/IMG_4667.MOV",
@@ -2261,7 +2261,7 @@
    "fim": 110.533,
    "inicio_tc": "01:39.033",
    "fim_tc": "01:50.533",
-   "no_final": "14:43.400"
+   "no_final": "14:42.067"
   },
   {
    "fonte": "brutos2/IMG_4667.MOV",
@@ -2269,7 +2269,7 @@
    "fim": 112.967,
    "inicio_tc": "01:50.767",
    "fim_tc": "01:52.967",
-   "no_final": "14:54.900"
+   "no_final": "14:53.567"
   },
   {
    "fonte": "brutos2/IMG_4667.MOV",
@@ -2277,7 +2277,7 @@
    "fim": 118.3,
    "inicio_tc": "01:53.467",
    "fim_tc": "01:58.300",
-   "no_final": "14:57.100"
+   "no_final": "14:55.767"
   },
   {
    "fonte": "brutos2/IMG_4667.MOV",
@@ -2285,7 +2285,7 @@
    "fim": 121.533,
    "inicio_tc": "01:58.533",
    "fim_tc": "02:01.533",
-   "no_final": "15:01.933"
+   "no_final": "15:00.600"
   },
   {
    "fonte": "brutos2/IMG_4667.MOV",
@@ -2293,7 +2293,7 @@
    "fim": 123.3,
    "inicio_tc": "02:01.700",
    "fim_tc": "02:03.300",
-   "no_final": "15:04.933"
+   "no_final": "15:03.600"
   },
   {
    "fonte": "brutos2/IMG_4667.MOV",
@@ -2301,7 +2301,7 @@
    "fim": 132.2,
    "inicio_tc": "02:03.533",
    "fim_tc": "02:12.200",
-   "no_final": "15:06.533"
+   "no_final": "15:05.200"
   },
   {
    "fonte": "brutos2/IMG_4667.MOV",
@@ -2309,7 +2309,7 @@
    "fim": 147.033,
    "inicio_tc": "02:24.600",
    "fim_tc": "02:27.033",
-   "no_final": "15:15.200"
+   "no_final": "15:13.867"
   }
  ],
  "remocoes": [
@@ -5439,14 +5439,14 @@
   },
   {
    "fonte": "brutos2/IMG_4667.MOV",
-   "inicio": 75.433,
+   "inicio": 74.1,
    "fim": 76.233,
-   "duracao": 0.8,
-   "inicio_tc": "01:15.433",
+   "duracao": 2.133,
+   "inicio_tc": "01:14.100",
    "fim_tc": "01:16.233",
-   "tipo": "pausa",
-   "justificativa": "pausa de 0.80s encurtada (sem fala)",
-   "texto_removido": ""
+   "tipo": "refeita",
+   "justificativa": "'o uso de...' recomeçado na fala seguinte (cliente apontou duplicado em 14:25)",
+   "texto_removido": "o uso de..."
   },
   {
    "fonte": "brutos2/IMG_4667.MOV",
