@@ -185,7 +185,7 @@ Montagem: apresentação na mesa (4650) → utensílios (4651) → pesagem, mist
 3. **Frase incompleta mantida:** "Então… existe uma certa distância entre o impacto do meu trabalho" (final ~1:12). Você recomeça com "Então eu te peço de todo o coração…" e não há versão completa. → Ok manter ou prefere cortar essa frase?
 4. Sem legenda (a aula toda é falada para a câmera). Rotação 1,2°.
 
-## M2-06 Bioglitter (brutos IMG_4629, 4630, 4631, 4632, 4633, 4634, 4683, 4684, 4695 + 1208.mp4 → final ~17:38)
+## M2-06 Bioglitter — APROVADA (brutos IMG_4629, 4630, 4631, 4632, 4633, 4634, 4683, 4684, 4695 + 1208.mp4 → final ~17:38)
 
 Montagem: apresentação na mesa (4629) → utensílios (4630, 4631) → divisão da água, tara da balança, pesagem do ágar-ágar e do amido (4632) → pesagem da mica, ágar-ágar na panela, amido na água fria (4633, 4634) → cozimento com o pigmento (4683, dia 24/11) → espalhar na forma (4684) → seco, 3 dias depois (4695) → quebrar em escamas, moedor e dica de uso (1208.mp4). Legenda pequena só nos trechos sem rosto.
 
