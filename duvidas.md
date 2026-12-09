@@ -160,11 +160,47 @@ Montagem: apresentação na mesa (4650) → utensílios (4651) → pesagem, mist
    - **Números que não estão em nenhuma pasta:** IMG_4654, 4665, 4670, 4671, 4672, 4674, 4675 e 4677. → Algum desses é do iluminador, do gloss ou da sombra (ex.: a pesagem da sombra, IMG_4644/4645)?
    - **Fim:** a aula termina na demonstração na pele ("…o dourado com essa mica específica que eu usei, eu achei ele menos brilhantinho, é isso"). Não achei uma fala de fechamento depois disso. → Está ok terminar assim?
 2. **IMG_4678 (6 s) não entrou:** a fala é ininteligível e parece ser só a câmera desligando.
-3. **Abertura — RESOLVIDO (rodada 2):** cortei a promessa de "trocar a cor e no final mostrar a mistura dos dois bioglitters" (bruto 4629 6:23–6:53, inclusive "Eu vou mostrar isso para vocês"). Agora fica: "…misturar elas só quando já estiver pronta. / Por fim, eu vou usar também água destilada." A aula ficou ~22 s mais curta.
+3. **Abertura:** na frase "…pode ser usado em qualquer outra ocasião que você queira dar um destaque", usei a 1ª versão. A 2ª ("…ocasião em que você queira ficar, sair…") estava truncada.
+4. **Ação em silêncio mantida (encurtada):** derramar os emolientes, amassar o pigmento, misturar, passar pelo funil, agitar o frasco no dia seguinte e espalhar na pele (3 a 8 s cada).
+5. **Legenda:** o "funilzinho" (final ~7:07) a transcrição ouviu como "punhozinho". Corrigi pela imagem.
+6. Rotação: mesa 0,9° no dia 1. Fechamento (4653) sem rotação, como os closes.
+
+## M3-10 Conservação — APROVADA (bruto IMG_4667 a partir de 2:39 → final ~2:33)
+
+1. **Data no exemplo da validade:** "um cosmético em novembro de 2026, teoricamente ele tem uma validade até **dezembro** de 2027" (final ~0:39). Com validade de 1 ano, seria novembro de 2027. Não há outra tomada dessa frase, então deixei como foi dito. → Quer cortar ou regravar?
+2. **Refeitas removidas:**
+   - "Queria…" (dito 3x);
+   - "sempre mantenho os produtos fechados" (ficou "mantenham");
+   - "Sempre que você estiver trabalhando com olhos" (refeita logo depois como "óleos").
+3. **Fim:** "…de textura que você ache estranho e que… e que possivelmente está indicando que é hora de descartar aquilo ali" (final ~2:25). A emenda exata no "e que" repetido não ficou segura, então mantive a repetição como você falou.
+4. Não tem processo nem legenda: a aula toda é falada para a câmera. Rotação 0,9°.
+
+## M3-11 Próximos passos — APROVADA (bruto IMG_4668 → final ~3:03)
+
+1. **Pausas longas cortadas:** entre quase todas as frases havia 5 a 10 s de pausa (pensando). Todas foram cortadas para o ritmo normal.
+2. **Refeitas removidas:**
+   - "Experimentem outras cores, outros acabamentos" (ficou a versão curta, "Experimentem outras cores. Outras combinações de pigmentos.");
+   - "Seja para fazer… / Ou então também como uma…";
+   - "Então se você quer continuar nessa jornada comigo, eu vou deixar o link do…" (ficou "Eu vou deixar o link do curso aqui embaixo").
+3. **Frase incompleta mantida:** "Então… existe uma certa distância entre o impacto do meu trabalho" (final ~1:12). Você recomeça com "Então eu te peço de todo o coração…" e não há versão completa. → Ok manter ou prefere cortar essa frase?
+4. Sem legenda (a aula toda é falada para a câmera). Rotação 1,2°.
+
+## M2-06 Bioglitter (brutos IMG_4629, 4630, 4631, 4632, 4633, 4634, 4683, 4684, 4695 + 1208.mp4 → final ~17:38)
+
+Montagem: apresentação na mesa (4629) → utensílios (4630, 4631) → divisão da água, tara da balança, pesagem do ágar-ágar e do amido (4632) → pesagem da mica, ágar-ágar na panela, amido na água fria (4633, 4634) → cozimento com o pigmento (4683, dia 24/11) → espalhar na forma (4684) → seco, 3 dias depois (4695) → quebrar em escamas, moedor e dica de uso (1208.mp4). Legenda pequena só nos trechos sem rosto.
+
+1. **Glicerina (seu pedido):**
+   - Saiu toda a explicação da glicerina na abertura (bruto 4629 4:49–5:30): "Depois a gente vai ter a nossa glicerina vegetal… plastificante… e não tão rígida."
+   - Não encontrei glicerina sendo colocada na mistura em nenhum arquivo da pasta. No cozimento que entrou (4683, de 24/11) só entram a água com ágar-ágar, a água com amido e o pigmento.
+   - O IMG_4632 (subido em 09/12) tinha a pesagem da glicerina (bruto 6:13–7:10): saiu. Os IMG_4640–4642 continuam fora da pasta (devem ser o cozimento com glicerina do dia 23).
+   - Também não há nenhuma menção à glicerina em outro ponto da aula.
+2. **Cozimento gravado duas vezes:** no dia 23/11 (4635–4639) o cozimento termina no gel, sem pigmento e sem espalhar. No dia 24/11 (4683) você refez tudo com o pigmento. Usei o do dia 24, que é a última versão e está completo. → Por isso, no meio da aula, a roupa muda de verde para azul escuro (só aparecem as mãos).
+3. **Abertura — RESOLVIDO (rodada 2):** cortei a promessa de "trocar a cor e no final mostrar a mistura dos dois bioglitters" (bruto 4629 6:23–6:53, inclusive "Eu vou mostrar isso para vocês"). Agora fica: "…misturar elas só quando já estiver pronta. / Por fim, eu vou usar também água destilada." (~22 s a menos)
 4. **1208.mp4:** é um vídeo vertical, então ficou com faixas pretas dos lados. Ele não é HDR como os outros, mas a cor ficou natural. → OK pela cliente.
 5. **Emendas para escutar** (lugares onde juntei pedaços da mesma fala; só para conferir se soa natural):
    - 5:54 — "Não tem problema se for novinho. / Separei também algumas colheres";
-   - 9:13 — "Vai ser muito rápido. / Já estava começando a ferver" (corte antes de "a gente quer…", que você recomeça logo depois).
+   - 12:44 — "Vai ser muito rápido. / Já estava começando a ferver" (corte antes de "a gente quer…", que você recomeça logo depois).
    - Troca de roupa (item 2) → OK pela cliente.
-6. **Utensílios:** a explicação da panelinha foi refeita. Ficou a 2ª versão ("A gente tem também uma panelinha… ela vai direto no fogo"). Saiu "pensa numa panelinha que não tem problema usar", que tinha sido abandonada no meio.
-7. Na transcrição automática, o ágar-ágar aparece como "HH". Na legenda está corrigido.
+6. **Rodada 3 — pesagem (IMG_4632) encaixada em 6:45:** a cliente notou o "por fim, eu vou pesar a nossa mica" sem nenhuma pesagem antes. Entrou o IMG_4632: divisão da água (23,8 + 23,8), como tarar a balança, ágar-ágar (0,45) e amido. Saíram a glicerina e a 1ª tentativa da mica + bolinhas (refeitas no 4633; fica a última). Emenda: "existem duas formas de você fazer. / Pra zerar, né?" (bruto 0:20). Com legenda (só aparecem as mãos).
+7. **Utensílios:** a explicação da panelinha foi refeita. Ficou a 2ª versão ("A gente tem também uma panelinha… ela vai direto no fogo"). Saiu "pensa numa panelinha que não tem problema usar", que tinha sido abandonada no meio.
+8. Na transcrição automática, o ágar-ágar aparece como "HH". Na legenda está corrigido.

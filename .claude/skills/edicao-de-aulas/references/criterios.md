@@ -50,3 +50,7 @@ Cada item é uma reclamação real e o ajuste que resolveu. Use como régua.
 ### Cortar frase do meio (M2-06, promessa removida)
 - Para tirar uma frase que só promete algo que não acontece, termine a fala anterior num fim de frase e emende na próxima fala mantida com `"frase", 0.0`. Fica natural se a frase anterior fecha o assunto.
 - **Cuidado com a última sílaba antes da pausa:** uma queda de energia curta (~40 ms) dentro de "pron-ta" parecia o fim, e o "-ta" ficou de fora. Confira transcrevendo o pedaço isolado que vai de ~1 s antes até o ponto de corte, e depois até +0,3 s. Se a palavra só aparece inteira no 2º, o corte está cedo. O fim certo é logo antes da subida da próxima palavra.
+
+### Arquivo faltando na sequência (M2-06, IMG_4632)
+- Se a numeração dos brutos pula (4631 → 4633), desconfie que falta conteúdo, mesmo quando a fala parece fechar. A cliente pegou um "por fim, vou pesar a mica" sem nenhuma pesagem antes. Liste os buracos de numeração em `duvidas.md` já na 1ª entrega e pergunte se existem.
+- Para encaixar um bruto no meio de uma aula pronta: renderize só a parte nova e ache o ponto de inserção pelo `no_final` da EDL. Na emenda, abra o arquivo antigo como **dois inputs** (o 2º com `-ss`), porque usar `[0:v]` duas vezes no `filter_complex` estoura a memória (exit 137). Depois junte as legendas com uma margem de ~0,1 s no ponto de corte, para a primeira legenda depois da emenda não ficar do lado errado.
